@@ -1,0 +1,30 @@
+{"m": 6, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 14, "ngood": 10, "idx": 0, "used": 8}
+{"m": 5, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 14, "ngood": 10, "idx": 1, "used": 8}
+{"m": 7, "Tonly": false, "found_at": 0, "rank": 6, "nbad": 12, "ngood": 4, "rankTonly": 6, "idx": 2, "used": 7}
+{"m": 5, "Tonly": false, "found_at": 62, "rank": 6, "nbad": 11, "ngood": 13, "rankTonly": 4, "idx": 3, "used": 8}
+{"m": 6, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 15, "ngood": 8, "idx": 4, "used": 8}
+{"m": 6, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 17, "ngood": 7, "idx": 5, "used": 8}
+{"m": 6, "Tonly": false, "found_at": 0, "rank": 6, "nbad": 10, "ngood": 5, "rankTonly": 6, "idx": 6, "used": 7}
+{"m": 5, "Tonly": false, "found": false, "rankTonly": 4, "nbad": 11, "ngood": 12, "idx": 7, "used": 8}
+{"m": 5, "Tonly": false, "found_at": 1, "rank": 6, "nbad": 9, "ngood": 8, "rankTonly": 4, "idx": 8, "used": 7}
+{"m": 5, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 11, "ngood": 13, "idx": 9, "used": 8}
+{"m": 7, "Tonly": false, "found_at": 12, "rank": 6, "nbad": 13, "ngood": 3, "rankTonly": 6, "idx": 10, "used": 7}
+{"m": 5, "Tonly": false, "found": false, "rankTonly": 4, "nbad": 11, "ngood": 13, "idx": 11, "used": 8}
+{"m": 5, "Tonly": false, "found_at": 3, "rank": 6, "nbad": 10, "ngood": 6, "rankTonly": 6, "idx": 12, "used": 7}
+{"m": 7, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 14, "ngood": 2, "idx": 13, "used": 7}
+{"m": 4, "Tonly": false, "found": false, "rankTonly": 4, "nbad": 12, "ngood": 13, "idx": 14, "used": 8}
+{"m": 5, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 12, "ngood": 12, "idx": 15, "used": 8}
+{"m": 5, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 14, "ngood": 10, "idx": 16, "used": 8}
+{"m": 5, "Tonly": false, "found_at": 20, "rank": 4, "nbad": 12, "ngood": 5, "rankTonly": 4, "idx": 17, "used": 7}
+{"m": 6, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 14, "ngood": 10, "idx": 18, "used": 8}
+{"m": 5, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 11, "ngood": 12, "idx": 19, "used": 8}
+{"m": 6, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 13, "ngood": 12, "idx": 20, "used": 8}
+{"m": 5, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 13, "ngood": 10, "idx": 21, "used": 8}
+{"m": 6, "Tonly": true, "rank": 4, "nbad": 14, "ngood": 10, "idx": 22, "used": 8}
+{"m": 7, "Tonly": false, "found_at": 6, "rank": 6, "nbad": 13, "ngood": 3, "rankTonly": 6, "idx": 23, "used": 7}
+{"m": 5, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 11, "ngood": 12, "idx": 24, "used": 8}
+{"m": 6, "Tonly": false, "found_at": 4, "rank": 6, "nbad": 11, "ngood": 5, "rankTonly": 6, "idx": 25, "used": 7}
+{"m": 6, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 16, "ngood": 7, "idx": 26, "used": 8}
+{"m": 6, "Tonly": false, "found_at": 17, "rank": 4, "nbad": 15, "ngood": 9, "rankTonly": 4, "idx": 27, "used": 8}
+{"m": 5, "Tonly": false, "found": false, "rankTonly": 6, "nbad": 12, "ngood": 11, "idx": 28, "used": 8}
+{"m": 6, "Tonly": false, "found_at": 1, "rank": 6, "nbad": 10, "ngood": 6, "rankTonly": 6, "idx": 29, "used": 7}

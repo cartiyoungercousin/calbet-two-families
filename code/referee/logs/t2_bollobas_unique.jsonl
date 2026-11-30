@@ -1,0 +1,9 @@
+{"s": 2, "t": 2, "N": 5, "items": 30, "target": 6, "nonunique_solution_exists": false, "sec": 0.0}
+{"s": 2, "t": 2, "N": 6, "items": 90, "target": 6, "nonunique_solution_exists": false, "sec": 0.03}
+{"s": 2, "t": 3, "N": 6, "items": 60, "target": 10, "nonunique_solution_exists": false, "sec": 0.01}
+{"s": 2, "t": 3, "N": 7, "items": 210, "target": 10, "nonunique_solution_exists": false, "sec": 1.6}
+{"s": 2, "t": 4, "N": 7, "items": 105, "target": 15, "nonunique_solution_exists": false, "sec": 0.11}
+{"s": 1, "t": 3, "N": 5, "items": 20, "target": 4, "nonunique_solution_exists": false, "sec": 0.0}
+{"s": 3, "t": 3, "N": 7, "items": 140, "target": 20, "nonunique_solution_exists": false, "sec": 1.05}
+{"s": 2, "t": 5, "N": 8, "items": 168, "target": 21, "nonunique_solution_exists": false, "sec": 0.28}
+{"s": 2, "t": 4, "N": 8, "items": 420, "target": 15, "nonunique_solution_exists": false, "sec": 10.41}

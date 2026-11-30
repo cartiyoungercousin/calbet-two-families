@@ -1,0 +1,5 @@
+orig: m 66 |X| 11 n 9 |U| 10 valid True
+pushed: distinct True valid True |X| 10 |U| 9 U==X False T-graph degrees [1, 2]
+O1 point 10 items with both in- and out-arc: 0
+generic det M != 0: True
+generic det M != 0: True

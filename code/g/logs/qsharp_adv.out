@@ -1,0 +1,4 @@
+data/adv_odd.jsonl 12480 {('OK', 'nonPM', 'odd'): 12480} 35.7
+data/adv_even.jsonl 9047 {('no_pivot', 'PM', 'even'): 4286, ('OK', 'nonPM', 'even'): 4761} 56.4
+data/adv_even2.jsonl 11092 {('no_pivot', 'PM', 'even'): 9018, ('OK', 'nonPM', 'even'): 2074} 66.3
+TOTAL {('OK', 'nonPM', 'odd'): 12480, ('no_pivot', 'PM', 'even'): 13304, ('OK', 'nonPM', 'even'): 6835}

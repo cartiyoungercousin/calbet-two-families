@@ -1,0 +1,4 @@
+lowest coefficient zero at first draw: g/data/adv_pm_only.jsonl#8673 [1, 4] 4 m 3 |Pi|,|al|,|be| = [1, 1, 1] redraws nonzero: [True, True, True, True]
+lowest coefficient zero at first draw: g/data/adv_pm_only.jsonl#9537 [0, 5] 5 m 3 |Pi|,|al|,|be| = [1, 1, 1] redraws nonzero: [True, True, True, True]
+{"fams": 10851, "fams_with_oP_empty": 3985, "tests": 7970, "ok": 7970, "bad": 0, "lowest_nonzero": 7968, "ctrl_tests": 7557, "ctrl_fail": 7557, "split_valid": 15956, "split_invalid": 0}
+secs 88

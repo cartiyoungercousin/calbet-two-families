@@ -1,0 +1,581 @@
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#0", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#1", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#2", "rule": "i", "N": 3, "sys": [[[3, 5, 6, 8], [3, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#2", "rule": "iv", "N": 4, "sys": [[[3, 5, 6, 8], [3, 8]], [[1, 4, 7, 9], [1, 9]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#2", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#3", "rule": "i", "N": 3, "sys": [[[5, 6, 7, 8], [7, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#3", "rule": "iv", "N": 4, "sys": [[[5, 6, 7, 8], [7, 8]], [[4, 5, 7, 8], [7, 8]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#3", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#4", "rule": "i", "N": 2, "sys": [[[1, 8, 9], [1, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#4", "rule": "iv", "N": 3, "sys": [[[1, 8, 9], [1, 9]], [[4, 6, 7], [6, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#4", "rule": "iv", "N": 4, "sys": [[[1, 3, 8, 9], [1, 9]], [[3, 4, 6, 7], [6, 7]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#4", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#5", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#6", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#7", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#8", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#9", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#10", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#11", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#12", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#13", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#14", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#15", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#16", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#17", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#18", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#19", "m": 3, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#20", "rule": "i", "N": 3, "sys": [[[5, 6, 7, 9], [6, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#20", "rule": "iv", "N": 4, "sys": [[[5, 6, 7, 9], [6, 7]], [[4, 5, 6, 8], [5, 6]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#20", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#21", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#22", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#23", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#24", "m": 3, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#25", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#26", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#27", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#28", "rule": "i", "N": 3, "sys": [[[1, 2, 7, 8], [1, 2]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#28", "rule": "iv", "N": 4, "sys": [[[2, 4, 6, 7], [6, 7]], [[1, 2, 7, 8], [1, 2]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#28", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#29", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#30", "rule": "i", "N": 2, "sys": [[[0, 7, 9], [0, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#30", "rule": "iv", "N": 3, "sys": [[[0, 7, 9], [0, 7]], [[3, 5, 8], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#30", "rule": "iv", "N": 4, "sys": [[[0, 6, 7, 9], [0, 7]], [[3, 5, 6, 8], [3, 5]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#30", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#31", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#32", "rule": "i", "N": 2, "sys": [[[3, 5, 7], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#32", "rule": "iv", "N": 3, "sys": [[[3, 7, 8], [3, 7]], [[3, 5, 7], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#32", "rule": "iv", "N": 4, "sys": [[[3, 4, 7, 8], [3, 7]], [[3, 4, 5, 7], [3, 5]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#32", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#33", "m": 6, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#34", "rule": "i", "N": 2, "sys": [[[0, 3, 7], [0, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#34", "rule": "iv", "N": 3, "sys": [[[1, 3, 9], [1, 3]], [[0, 3, 7], [0, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#34", "rule": "iv", "N": 4, "sys": [[[1, 3, 6, 9], [1, 3]], [[0, 3, 6, 7], [0, 7]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#34", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#35", "m": 3, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#36", "rule": "i", "N": 3, "sys": [[[1, 5, 6, 8], [1, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_10.jsonl#36", "rule": "iv", "N": 4, "sys": [[[1, 5, 6, 8], [1, 6]], [[3, 4, 6, 9], [4, 6]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#36", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#37", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#38", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_10.jsonl#39", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#0", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#1", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#2", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#3", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#4", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#5", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#6", "rule": "i", "N": 3, "sys": [[[0, 4, 6, 7], [0, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#6", "rule": "iv", "N": 4, "sys": [[[0, 4, 6, 7], [0, 4]], [[0, 2, 6, 7], [0, 7]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#6", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#7", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#8", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#9", "rule": "i", "N": 3, "sys": [[[3, 5, 6, 7], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#9", "rule": "iv", "N": 4, "sys": [[[3, 5, 6, 7], [3, 5]], [[1, 4, 5, 6], [4, 5]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#9", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#10", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#11", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#12", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#13", "rule": "i", "N": 3, "sys": [[[0, 4, 5, 6], [0, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#13", "rule": "iv", "N": 4, "sys": [[[0, 4, 5, 6], [0, 5]], [[0, 1, 5, 6], [0, 5]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#13", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#14", "rule": "i", "N": 3, "sys": [[[0, 1, 2, 7], [1, 2]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#14", "rule": "iv", "N": 4, "sys": [[[0, 1, 2, 7], [1, 2]], [[0, 1, 3, 6], [0, 3]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#14", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#15", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#16", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#17", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#18", "m": 6, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#19", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#20", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#21", "rule": "i", "N": 2, "sys": [[[1, 4, 6], [4, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#21", "rule": "iv", "N": 3, "sys": [[[1, 4, 6], [4, 6]], [[1, 4, 7], [1, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#21", "rule": "iv", "N": 4, "sys": [[[1, 4, 5, 6], [4, 6]], [[1, 4, 5, 7], [1, 4]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#21", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#22", "m": 5, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#23", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#24", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#25", "rule": "i", "N": 2, "sys": [[[1, 6, 7], [1, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#25", "rule": "iv", "N": 3, "sys": [[[1, 6, 7], [1, 7]], [[4, 5, 6], [4, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#25", "rule": "iv", "N": 4, "sys": [[[1, 3, 6, 7], [1, 7]], [[3, 4, 5, 6], [4, 6]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#25", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#26", "m": 5, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#27", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#28", "rule": "i", "N": 2, "sys": [[[2, 3, 6], [2, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#28", "rule": "iv", "N": 3, "sys": [[[3, 4, 7], [3, 4]], [[2, 3, 6], [2, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_8.jsonl#28", "rule": "iv", "N": 4, "sys": [[[3, 4, 5, 7], [3, 4]], [[2, 3, 5, 6], [2, 6]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#28", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#29", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#30", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#31", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#32", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#33", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#34", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#35", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#36", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#37", "m": 5, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#38", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_8.jsonl#39", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#0", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_9.jsonl#1", "rule": "i", "N": 3, "sys": [[[1, 2, 6, 8], [2, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_9.jsonl#1", "rule": "iv", "N": 4, "sys": [[[1, 2, 4, 5], [1, 2]], [[1, 2, 6, 8], [2, 8]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#1", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#2", "m": 6, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_9.jsonl#3", "rule": "i", "N": 2, "sys": [[[4, 6, 8], [4, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_9.jsonl#3", "rule": "iv", "N": 3, "sys": [[[3, 4, 8], [4, 8]], [[4, 6, 8], [4, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_9.jsonl#3", "rule": "iv", "N": 4, "sys": [[[2, 3, 4, 8], [4, 8]], [[2, 4, 6, 8], [4, 8]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#3", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#4", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#5", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#6", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#7", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#8", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#9", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#10", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#11", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#12", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#13", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#14", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#15", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_9.jsonl#16", "rule": "i", "N": 3, "sys": [[[0, 3, 5, 8], [0, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_9.jsonl#16", "rule": "iv", "N": 4, "sys": [[[3, 5, 6, 7], [5, 7]], [[0, 3, 5, 8], [0, 3]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#16", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#17", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#18", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#19", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#20", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#21", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#22", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#23", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#24", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#25", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#26", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#27", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#28", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#29", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#30", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#31", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#32", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_9.jsonl#33", "rule": "i", "N": 3, "sys": [[[1, 5, 6, 8], [1, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_9.jsonl#33", "rule": "iv", "N": 4, "sys": [[[1, 5, 6, 8], [1, 5]], [[0, 1, 3, 7], [1, 7]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#33", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#34", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#35", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#36", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#37", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#38", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_4_9.jsonl#39", "rule": "i", "N": 3, "sys": [[[0, 2, 4, 8], [0, 2]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_4_9.jsonl#39", "rule": "iv", "N": 4, "sys": [[[0, 2, 4, 8], [0, 2]], [[2, 3, 5, 8], [2, 5]]]}
+{"part": "rec", "name": "d/logs/hard_4_4_9.jsonl#39", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#0", "rule": "i", "N": 3, "sys": [[[0, 1, 2, 8], [1, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#0", "rule": "iv", "N": 4, "sys": [[[0, 1, 2, 8], [1, 8]], [[0, 2, 5, 8], [0, 2]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#0", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#1", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#2", "m": 7, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#3", "rule": "i", "N": 3, "sys": [[[1, 4, 5, 6], [4, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#3", "rule": "iv", "N": 4, "sys": [[[1, 2, 4, 6], [1, 4]], [[1, 4, 5, 6], [4, 5]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#3", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#4", "m": 7, "cert": null}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#5", "rule": "i", "N": 2, "sys": [[[2, 5, 8], [2, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#5", "rule": "iv", "N": 3, "sys": [[[2, 5, 8], [2, 5]], [[1, 7, 8], [1, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#5", "rule": "iv", "N": 4, "sys": [[[2, 5, 6, 8], [2, 5]], [[1, 6, 7, 8], [1, 8]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#5", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#6", "m": 7, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#7", "rule": "i", "N": 3, "sys": [[[1, 2, 5, 7], [1, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#7", "rule": "iv", "N": 4, "sys": [[[1, 2, 5, 7], [1, 5]], [[2, 5, 7, 8], [2, 7]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#7", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#8", "rule": "i", "N": 3, "sys": [[[2, 3, 4, 8], [2, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#8", "rule": "iv", "N": 4, "sys": [[[0, 3, 6, 8], [6, 8]], [[2, 3, 4, 8], [2, 3]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#8", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#9", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#10", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#11", "rule": "i", "N": 3, "sys": [[[1, 2, 5, 8], [1, 2]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#11", "rule": "iv", "N": 4, "sys": [[[0, 2, 3, 8], [0, 2]], [[1, 2, 5, 8], [1, 2]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#11", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#12", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#13", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#14", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#15", "rule": "i", "N": 2, "sys": [[[2, 6, 8], [2, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#15", "rule": "iv", "N": 3, "sys": [[[1, 4, 8], [4, 8]], [[2, 6, 8], [2, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#15", "rule": "iv", "N": 4, "sys": [[[0, 1, 4, 8], [4, 8]], [[0, 2, 6, 8], [2, 8]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#15", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#16", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#17", "m": 7, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#18", "rule": "i", "N": 2, "sys": [[[2, 5, 8], [2, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#18", "rule": "iv", "N": 3, "sys": [[[4, 7, 8], [4, 8]], [[2, 5, 8], [2, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#18", "rule": "i", "N": 3, "sys": [[[2, 4, 5, 7], [5, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#18", "rule": "iv", "N": 4, "sys": [[[1, 4, 7, 8], [4, 8]], [[2, 4, 5, 7], [5, 7]], [[1, 2, 5, 8], [2, 5]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#18", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#19", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#20", "m": 6, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#21", "rule": "i", "N": 2, "sys": [[[0, 2, 5], [0, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#21", "rule": "iv", "N": 3, "sys": [[[0, 2, 5], [0, 5]], [[2, 3, 4], [2, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#21", "rule": "i", "N": 2, "sys": [[[0, 2, 4], [0, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#21", "rule": "i", "N": 2, "sys": [[[0, 2, 3, 4], [2, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#21", "rule": "iv", "N": 3, "sys": [[[0, 2, 3, 4], [2, 3]], [[0, 2, 4, 5], [0, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#21", "rule": "iv", "N": 4, "sys": [[[0, 2, 3, 4], [2, 3]], [[0, 2, 5, 6], [0, 5]], [[0, 2, 4, 5], [0, 4]], [[2, 3, 4, 6], [2, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#21", "rule": "iv", "N": 5, "sys": [[[0, 2, 3, 4], [2, 3]], [[0, 4, 5, 7], [0, 4]], [[2, 4, 6, 7], [4, 6]], [[0, 2, 5, 6], [0, 5]], [[0, 2, 4, 5], [0, 4]], [[2, 3, 4, 6], [2, 3]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#21", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#22", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#23", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#24", "m": 7, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#25", "rule": "i", "N": 3, "sys": [[[0, 5, 6, 8], [6, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#25", "rule": "iv", "N": 4, "sys": [[[0, 5, 6, 8], [6, 8]], [[0, 4, 6, 7], [0, 7]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#25", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#26", "rule": "i", "N": 3, "sys": [[[0, 2, 7, 8], [0, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#26", "rule": "iv", "N": 4, "sys": [[[0, 2, 7, 8], [0, 7]], [[0, 2, 5, 8], [0, 2]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#26", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#27", "m": 7, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#28", "m": 8, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#29", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#30", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#31", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#32", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#33", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#34", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#35", "m": 6, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#36", "rule": "i", "N": 3, "sys": [[[1, 4, 7, 8], [1, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#36", "rule": "iv", "N": 4, "sys": [[[1, 4, 7, 8], [1, 4]], [[1, 3, 7, 8], [1, 7]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#36", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#37", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#38", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#39", "rule": "i", "N": 3, "sys": [[[0, 2, 6, 8], [6, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_5_9.jsonl#39", "rule": "iv", "N": 4, "sys": [[[0, 2, 6, 7], [0, 2]], [[0, 2, 6, 8], [6, 8]]]}
+{"part": "rec", "name": "d/logs/hard_4_5_9.jsonl#39", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#0", "m": 11, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#1", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#2", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#3", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_6_10.jsonl#4", "rule": "i", "N": 3, "sys": [[[2, 5, 7, 9], [5, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_6_10.jsonl#4", "rule": "iv", "N": 4, "sys": [[[2, 5, 7, 9], [5, 7]], [[2, 6, 7, 8], [2, 6]]]}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#4", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#5", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#6", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#7", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#8", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#9", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#10", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#11", "m": 11, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#12", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#13", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#14", "m": 12, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#15", "m": 9, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#16", "m": 8, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#17", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#18", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#19", "m": 11, "cert": null}
+{"part": "node_fail", "name": "d/logs/hard_4_6_10.jsonl#20", "rule": "i", "N": 3, "sys": [[[0, 5, 7, 9], [0, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_6_10.jsonl#20", "rule": "iv", "N": 4, "sys": [[[0, 5, 7, 9], [0, 5]], [[6, 7, 8, 9], [7, 8]]]}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#20", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#21", "m": 8, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#22", "m": 9, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#23", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#24", "m": 11, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_4_6_10.jsonl#25", "rule": "i", "N": 2, "sys": [[[2, 4, 9], [2, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_6_10.jsonl#25", "rule": "i", "N": 2, "sys": [[[2, 3, 4, 9], [3, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_6_10.jsonl#25", "rule": "iv", "N": 3, "sys": [[[0, 2, 4, 9], [2, 9]], [[2, 3, 4, 9], [3, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_4_6_10.jsonl#25", "rule": "iv", "N": 4, "sys": [[[0, 2, 4, 9], [2, 9]], [[0, 4, 8, 9], [0, 4]], [[2, 3, 4, 9], [3, 9]]]}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#25", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#26", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#27", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#28", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#29", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#30", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#31", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#32", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#33", "m": 11, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#34", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#35", "m": 8, "cert": null}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#36", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#37", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#38", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_4_6_10.jsonl#39", "m": 10, "cert": null}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#0", "rule": "i", "N": 3, "sys": [[[0, 3, 8, 9], [0, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#0", "rule": "iv", "N": 4, "sys": [[[0, 5, 6, 9], [0, 6]], [[0, 3, 8, 9], [0, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#0", "rule": "iv", "N": 5, "sys": [[[0, 1, 5, 6, 9], [0, 6]], [[0, 1, 3, 8, 9], [0, 3]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#0", "m": 12, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#1", "m": 13, "cert": null}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#2", "rule": "i", "N": 4, "sys": [[[0, 1, 2, 3, 9], [1, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#2", "rule": "iv", "N": 5, "sys": [[[0, 1, 2, 3, 9], [1, 3]], [[0, 1, 2, 3, 8], [0, 2]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#2", "m": 13, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#3", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#4", "m": 11, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#5", "rule": "i", "N": 3, "sys": [[[0, 3, 8, 9], [0, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#5", "rule": "iv", "N": 4, "sys": [[[0, 4, 5, 8], [5, 8]], [[0, 3, 8, 9], [0, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#5", "rule": "i", "N": 4, "sys": [[[0, 3, 5, 8, 9], [0, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#5", "rule": "iv", "N": 5, "sys": [[[0, 3, 5, 8, 9], [0, 3]], [[1, 3, 5, 7, 8], [5, 8]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#5", "m": 13, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#6", "rule": "i", "N": 3, "sys": [[[3, 4, 5, 8], [3, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#6", "rule": "iv", "N": 4, "sys": [[[3, 5, 8, 9], [5, 8]], [[3, 4, 5, 8], [3, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#6", "rule": "iv", "N": 5, "sys": [[[3, 5, 7, 8, 9], [5, 8]], [[3, 4, 5, 7, 8], [3, 4]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#6", "m": 11, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#7", "rule": "i", "N": 3, "sys": [[[1, 2, 8, 9], [1, 2]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#7", "rule": "iv", "N": 4, "sys": [[[1, 2, 8, 9], [1, 2]], [[2, 6, 7, 8], [2, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#7", "rule": "iv", "N": 5, "sys": [[[1, 2, 5, 8, 9], [1, 2]], [[2, 5, 6, 7, 8], [2, 8]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#7", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#8", "m": 11, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#9", "rule": "i", "N": 3, "sys": [[[2, 4, 6, 9], [2, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#9", "rule": "iv", "N": 4, "sys": [[[1, 4, 5, 9], [4, 9]], [[2, 4, 6, 9], [2, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#9", "rule": "i", "N": 3, "sys": [[[1, 5, 6, 9], [1, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#9", "rule": "i", "N": 3, "sys": [[[1, 4, 5, 6, 9], [1, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#9", "rule": "iv", "N": 4, "sys": [[[1, 4, 5, 6, 9], [1, 5]], [[1, 2, 5, 6, 9], [1, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#9", "rule": "iv", "N": 5, "sys": [[[1, 3, 4, 5, 9], [4, 9]], [[2, 3, 4, 6, 9], [2, 4]], [[1, 4, 5, 6, 9], [1, 5]], [[1, 2, 5, 6, 9], [1, 6]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#9", "m": 12, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#10", "m": 10, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#11", "rule": "i", "N": 3, "sys": [[[1, 5, 8, 9], [5, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#11", "rule": "iv", "N": 4, "sys": [[[1, 3, 7, 8], [1, 3]], [[1, 5, 8, 9], [5, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#11", "rule": "i", "N": 4, "sys": [[[1, 3, 5, 8, 9], [1, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#11", "rule": "iv", "N": 5, "sys": [[[1, 3, 4, 7, 8], [1, 3]], [[1, 4, 5, 8, 9], [5, 8]], [[1, 3, 5, 8, 9], [1, 3]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#11", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#12", "m": 11, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#13", "m": 9, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#14", "rule": "i", "N": 2, "sys": [[[6, 7, 8], [6, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#14", "rule": "iv", "N": 3, "sys": [[[6, 7, 8], [6, 7]], [[5, 7, 8], [7, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#14", "rule": "iv", "N": 4, "sys": [[[4, 6, 7, 8], [6, 7]], [[4, 5, 7, 8], [7, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#14", "rule": "iv", "N": 5, "sys": [[[2, 4, 6, 7, 8], [6, 7]], [[2, 4, 5, 7, 8], [7, 8]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#14", "m": 12, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#15", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#16", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#17", "rule": "i", "N": 3, "sys": [[[4, 6, 8, 9], [6, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#17", "rule": "iv", "N": 4, "sys": [[[4, 6, 8, 9], [6, 9]], [[4, 6, 7, 8], [4, 8]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#17", "m": 12, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#18", "rule": "i", "N": 4, "sys": [[[0, 1, 6, 8, 9], [1, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#18", "rule": "iv", "N": 5, "sys": [[[0, 1, 2, 6, 7], [0, 6]], [[0, 1, 6, 8, 9], [1, 9]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#18", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#19", "m": 10, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#20", "rule": "i", "N": 3, "sys": [[[1, 5, 6, 8], [1, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#20", "rule": "iv", "N": 4, "sys": [[[1, 5, 6, 8], [1, 5]], [[3, 5, 6, 8], [6, 8]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#20", "m": 13, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#21", "rule": "i", "N": 4, "sys": [[[1, 4, 6, 8, 9], [1, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#21", "rule": "iv", "N": 5, "sys": [[[1, 4, 6, 8, 9], [1, 9]], [[1, 4, 5, 7, 8], [4, 7]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#21", "m": 10, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#22", "rule": "i", "N": 3, "sys": [[[0, 2, 5, 8], [0, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#22", "rule": "iv", "N": 4, "sys": [[[0, 2, 7, 8], [2, 8]], [[0, 2, 5, 8], [0, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#22", "rule": "iv", "N": 5, "sys": [[[0, 2, 6, 7, 8], [2, 8]], [[0, 2, 5, 6, 8], [0, 5]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#22", "m": 11, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#23", "rule": "i", "N": 4, "sys": [[[0, 1, 4, 5, 8], [4, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#23", "rule": "iv", "N": 5, "sys": [[[0, 1, 4, 7, 9], [0, 1]], [[0, 1, 4, 5, 8], [4, 5]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#23", "m": 9, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#24", "rule": "i", "N": 4, "sys": [[[2, 5, 6, 7, 9], [2, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#24", "rule": "iv", "N": 5, "sys": [[[2, 4, 6, 8, 9], [2, 9]], [[2, 5, 6, 7, 9], [2, 9]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#24", "m": 12, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#25", "rule": "i", "N": 3, "sys": [[[3, 5, 6, 9], [5, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#25", "rule": "iv", "N": 4, "sys": [[[3, 5, 6, 9], [5, 6]], [[3, 6, 8, 9], [3, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#25", "rule": "i", "N": 3, "sys": [[[1, 2, 4, 9], [1, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#25", "rule": "iv", "N": 4, "sys": [[[2, 4, 8, 9], [2, 4]], [[1, 2, 4, 9], [1, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#25", "rule": "iv", "N": 5, "sys": [[[2, 4, 5, 8, 9], [2, 4]], [[1, 2, 4, 5, 9], [1, 4]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#25", "m": 12, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#26", "m": 11, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#27", "m": 13, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#28", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#29", "m": 10, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#30", "rule": "i", "N": 3, "sys": [[[0, 1, 3, 9], [0, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#30", "rule": "iv", "N": 4, "sys": [[[1, 3, 8, 9], [1, 3]], [[0, 1, 3, 9], [0, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#30", "rule": "i", "N": 4, "sys": [[[0, 1, 3, 8, 9], [0, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#30", "rule": "iv", "N": 5, "sys": [[[1, 3, 7, 8, 9], [1, 3]], [[0, 1, 3, 8, 9], [0, 3]], [[0, 1, 3, 7, 9], [0, 3]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#30", "m": 13, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#31", "rule": "i", "N": 1, "sys": [[[3, 5], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#31", "rule": "i", "N": 1, "sys": [[[3, 4, 5], [4, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#31", "rule": "iv", "N": 2, "sys": [[[3, 4, 5], [4, 5]], [[3, 5, 8], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#31", "rule": "iv", "N": 3, "sys": [[[3, 4, 5, 7], [4, 5]], [[3, 5, 7, 8], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#31", "rule": "iv", "N": 4, "sys": [[[3, 4, 5, 7], [4, 5]], [[0, 3, 5, 8], [3, 8]], [[3, 5, 7, 8], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#31", "rule": "i", "N": 4, "sys": [[[0, 3, 4, 7, 8], [0, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#31", "rule": "iv", "N": 5, "sys": [[[3, 4, 5, 7, 9], [4, 5]], [[0, 3, 5, 8, 9], [3, 8]], [[3, 5, 7, 8, 9], [3, 5]], [[0, 3, 4, 7, 8], [0, 7]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#31", "m": 12, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#32", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#33", "m": 11, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#34", "m": 13, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#35", "rule": "i", "N": 3, "sys": [[[2, 5, 6, 9], [5, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#35", "rule": "iv", "N": 4, "sys": [[[1, 2, 3, 6], [2, 3]], [[2, 5, 6, 9], [5, 6]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#35", "m": 11, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#36", "m": 11, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#37", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#38", "m": 10, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#39", "rule": "i", "N": 3, "sys": [[[1, 7, 8, 9], [1, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#39", "rule": "iv", "N": 4, "sys": [[[4, 6, 7, 9], [4, 7]], [[1, 7, 8, 9], [1, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#39", "rule": "i", "N": 4, "sys": [[[1, 4, 6, 7, 8], [4, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_10.jsonl#39", "rule": "iv", "N": 5, "sys": [[[3, 4, 6, 7, 9], [4, 7]], [[1, 3, 7, 8, 9], [1, 8]], [[1, 4, 6, 7, 8], [4, 7]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_10.jsonl#39", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#0", "m": 9, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#1", "rule": "i", "N": 4, "sys": [[[5, 6, 7, 9, 10], [6, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#1", "rule": "iv", "N": 5, "sys": [[[5, 6, 7, 9, 10], [6, 9]], [[1, 4, 6, 7, 10], [1, 6]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#1", "m": 12, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#2", "rule": "i", "N": 3, "sys": [[[2, 7, 9, 10], [7, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#2", "rule": "iv", "N": 4, "sys": [[[2, 7, 9, 10], [7, 9]], [[2, 5, 7, 8], [2, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#2", "rule": "iv", "N": 5, "sys": [[[2, 6, 7, 9, 10], [7, 9]], [[2, 5, 6, 7, 8], [2, 5]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#2", "m": 9, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#3", "rule": "i", "N": 4, "sys": [[[1, 5, 6, 8, 9], [1, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#3", "rule": "iv", "N": 5, "sys": [[[1, 4, 7, 9, 10], [9, 10]], [[1, 5, 6, 8, 9], [1, 8]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#3", "m": 9, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#4", "rule": "i", "N": 4, "sys": [[[3, 6, 7, 8, 10], [3, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#4", "rule": "iv", "N": 5, "sys": [[[0, 3, 7, 8, 9], [3, 7]], [[3, 6, 7, 8, 10], [3, 7]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#4", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#5", "rule": "i", "N": 4, "sys": [[[4, 5, 6, 7, 9], [7, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#5", "rule": "iv", "N": 5, "sys": [[[4, 5, 6, 7, 9], [7, 9]], [[0, 4, 5, 7, 8], [4, 8]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#5", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#6", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#7", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#8", "rule": "i", "N": 3, "sys": [[[3, 7, 8, 9], [3, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#8", "rule": "iv", "N": 4, "sys": [[[1, 3, 6, 9], [3, 6]], [[3, 7, 8, 9], [3, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#8", "rule": "iv", "N": 5, "sys": [[[0, 1, 3, 6, 9], [3, 6]], [[0, 3, 7, 8, 9], [3, 7]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#8", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#9", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#10", "m": 9, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#11", "rule": "i", "N": 3, "sys": [[[1, 2, 7, 8], [1, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#11", "rule": "iv", "N": 4, "sys": [[[2, 6, 7, 8], [2, 8]], [[1, 2, 7, 8], [1, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#11", "rule": "iv", "N": 5, "sys": [[[2, 3, 6, 7, 8], [2, 8]], [[1, 2, 3, 7, 8], [1, 7]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#11", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#12", "m": 10, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#13", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#14", "rule": "i", "N": 4, "sys": [[[3, 4, 5, 8, 10], [5, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#14", "rule": "iv", "N": 5, "sys": [[[0, 2, 8, 9, 10], [2, 10]], [[3, 4, 5, 8, 10], [5, 8]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#14", "m": 11, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#15", "rule": "i", "N": 3, "sys": [[[2, 4, 8, 10], [2, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#15", "rule": "iv", "N": 4, "sys": [[[2, 4, 8, 10], [2, 4]], [[1, 2, 4, 9], [2, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#15", "rule": "i", "N": 4, "sys": [[[1, 2, 5, 9, 10], [1, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#15", "rule": "iv", "N": 5, "sys": [[[2, 4, 7, 8, 10], [2, 4]], [[1, 2, 5, 9, 10], [1, 5]], [[1, 2, 4, 7, 9], [2, 4]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#15", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#16", "m": 11, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#17", "m": 9, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#18", "rule": "i", "N": 3, "sys": [[[7, 8, 9, 10], [7, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#18", "rule": "iv", "N": 4, "sys": [[[4, 5, 7, 9], [7, 9]], [[7, 8, 9, 10], [7, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#18", "rule": "i", "N": 4, "sys": [[[4, 6, 8, 9, 10], [6, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#18", "rule": "iv", "N": 5, "sys": [[[3, 4, 5, 7, 9], [7, 9]], [[3, 7, 8, 9, 10], [7, 9]], [[4, 6, 8, 9, 10], [6, 9]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#18", "m": 11, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#19", "rule": "i", "N": 4, "sys": [[[1, 5, 7, 9, 10], [1, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#19", "rule": "iv", "N": 5, "sys": [[[0, 4, 7, 8, 10], [4, 10]], [[1, 5, 7, 9, 10], [1, 7]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#19", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#20", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#21", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#22", "m": 9, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#23", "rule": "i", "N": 4, "sys": [[[3, 5, 6, 9, 10], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#23", "rule": "iv", "N": 5, "sys": [[[1, 5, 6, 8, 9], [5, 9]], [[3, 5, 6, 9, 10], [3, 5]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#23", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#24", "rule": "i", "N": 4, "sys": [[[3, 5, 7, 9, 10], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#24", "rule": "iv", "N": 5, "sys": [[[3, 5, 7, 9, 10], [3, 5]], [[3, 4, 5, 6, 10], [5, 6]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#24", "m": 10, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#25", "rule": "i", "N": 3, "sys": [[[2, 5, 6, 10], [5, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#25", "rule": "iv", "N": 4, "sys": [[[2, 7, 8, 9], [2, 9]], [[2, 5, 6, 10], [5, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#25", "rule": "i", "N": 4, "sys": [[[2, 6, 7, 8, 10], [2, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#25", "rule": "iv", "N": 5, "sys": [[[2, 6, 7, 8, 10], [2, 8]], [[2, 4, 7, 8, 9], [2, 9]], [[2, 4, 5, 6, 10], [5, 6]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#25", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#26", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#27", "rule": "i", "N": 2, "sys": [[[0, 2, 8], [0, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#27", "rule": "iv", "N": 3, "sys": [[[0, 2, 8], [0, 8]], [[2, 7, 9], [2, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#27", "rule": "iv", "N": 4, "sys": [[[0, 2, 6, 8], [0, 8]], [[2, 6, 7, 9], [2, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#27", "rule": "iv", "N": 5, "sys": [[[0, 2, 5, 6, 8], [0, 8]], [[2, 5, 6, 7, 9], [2, 7]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#27", "m": 11, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#28", "rule": "i", "N": 3, "sys": [[[0, 1, 7, 10], [0, 1]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#28", "rule": "iv", "N": 4, "sys": [[[1, 4, 7, 9], [7, 9]], [[0, 1, 7, 10], [0, 1]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#28", "rule": "iv", "N": 5, "sys": [[[1, 3, 4, 7, 9], [7, 9]], [[0, 1, 3, 7, 10], [0, 1]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#28", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#29", "rule": "i", "N": 2, "sys": [[[2, 8, 10], [8, 10]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#29", "rule": "i", "N": 2, "sys": [[[2, 4, 8, 9], [4, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#29", "rule": "iv", "N": 3, "sys": [[[1, 2, 8, 10], [8, 10]], [[2, 4, 8, 9], [4, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#29", "rule": "iv", "N": 4, "sys": [[[1, 2, 8, 10], [8, 10]], [[2, 4, 8, 9], [4, 8]], [[1, 2, 7, 8], [1, 2]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#29", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#30", "m": 10, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#31", "rule": "i", "N": 3, "sys": [[[1, 4, 7, 9], [4, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#31", "rule": "iv", "N": 4, "sys": [[[1, 2, 9, 10], [1, 9]], [[1, 4, 7, 9], [4, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#31", "rule": "i", "N": 4, "sys": [[[1, 2, 4, 7, 10], [2, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#31", "rule": "iv", "N": 5, "sys": [[[1, 2, 4, 7, 10], [2, 4]], [[1, 2, 8, 9, 10], [1, 9]], [[1, 4, 7, 8, 9], [4, 7]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#31", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#32", "rule": "i", "N": 3, "sys": [[[3, 8, 9, 10], [8, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#32", "rule": "iv", "N": 4, "sys": [[[3, 6, 7, 9], [3, 7]], [[3, 8, 9, 10], [8, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#32", "rule": "iv", "N": 5, "sys": [[[3, 5, 6, 7, 9], [3, 7]], [[3, 5, 8, 9, 10], [8, 9]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#32", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#33", "m": 7, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#34", "rule": "i", "N": 2, "sys": [[[0, 1, 8], [0, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#34", "rule": "iv", "N": 3, "sys": [[[0, 1, 8], [0, 8]], [[1, 5, 10], [1, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#34", "rule": "iv", "N": 4, "sys": [[[0, 1, 7, 8], [0, 8]], [[1, 5, 7, 10], [1, 5]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#34", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#35", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#36", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#37", "rule": "i", "N": 3, "sys": [[[3, 4, 5, 10], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#37", "rule": "iv", "N": 4, "sys": [[[4, 6, 8, 10], [4, 6]], [[3, 4, 5, 10], [3, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#37", "rule": "i", "N": 3, "sys": [[[3, 5, 8, 9], [5, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#37", "rule": "i", "N": 0, "sys": [[[3, 8], [3, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#37", "rule": "i", "N": 0, "sys": [[[3, 5, 8], [5, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#37", "rule": "iv", "N": 1, "sys": [[[3, 8, 10], [3, 8]], [[3, 5, 8], [5, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#37", "rule": "iv", "N": 2, "sys": [[[3, 8, 9, 10], [3, 8]], [[3, 5, 8, 9], [5, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#37", "rule": "iv", "N": 3, "sys": [[[3, 6, 8, 9, 10], [3, 8]], [[3, 5, 6, 8, 9], [5, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#37", "rule": "iv", "N": 4, "sys": [[[3, 4, 5, 8, 9], [5, 8]], [[3, 6, 8, 9, 10], [3, 8]], [[3, 5, 6, 8, 9], [5, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#37", "rule": "iv", "N": 5, "sys": [[[3, 4, 5, 8, 9], [5, 8]], [[3, 6, 8, 9, 10], [3, 8]], [[2, 4, 6, 8, 10], [4, 6]], [[2, 3, 4, 5, 10], [3, 5]], [[3, 5, 6, 8, 9], [5, 8]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#37", "m": 11, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#38", "m": 8, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#39", "rule": "i", "N": 4, "sys": [[[5, 6, 7, 8, 10], [5, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_5_11.jsonl#39", "rule": "iv", "N": 5, "sys": [[[1, 4, 5, 6, 10], [4, 10]], [[5, 6, 7, 8, 10], [5, 8]]]}
+{"part": "rec", "name": "d/logs/hard_5_5_11.jsonl#39", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#0", "m": 14, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#1", "rule": "i", "N": 3, "sys": [[[0, 2, 4, 10], [0, 10]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#1", "rule": "iv", "N": 4, "sys": [[[2, 3, 7, 10], [2, 7]], [[0, 2, 4, 10], [0, 10]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#1", "rule": "i", "N": 3, "sys": [[[0, 3, 4, 8], [3, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#1", "rule": "iv", "N": 4, "sys": [[[0, 3, 4, 8], [3, 4]], [[0, 4, 8, 10], [0, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#1", "rule": "i", "N": 3, "sys": [[[0, 2, 8, 10], [0, 2]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#1", "rule": "i", "N": 3, "sys": [[[0, 2, 4, 8, 10], [0, 10]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#1", "rule": "iv", "N": 4, "sys": [[[0, 2, 3, 8, 10], [0, 2]], [[0, 2, 4, 8, 10], [0, 10]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#1", "rule": "iv", "N": 5, "sys": [[[0, 2, 3, 8, 10], [0, 2]], [[0, 3, 4, 7, 8], [3, 4]], [[0, 4, 7, 8, 10], [0, 8]], [[0, 2, 4, 8, 10], [0, 10]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#1", "rule": "iv", "N": 6, "sys": [[[2, 3, 7, 9, 10], [2, 7]], [[0, 2, 3, 8, 10], [0, 2]], [[0, 3, 4, 7, 8], [3, 4]], [[2, 3, 4, 8, 9], [3, 4]], [[0, 4, 7, 8, 10], [0, 8]], [[0, 2, 4, 9, 10], [0, 10]], [[0, 2, 4, 8, 10], [0, 10]]]}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#1", "m": 16, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#2", "m": 15, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#3", "m": 17, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#4", "m": 14, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#5", "m": 16, "cert": null}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#6", "rule": "i", "N": 4, "sys": [[[4, 5, 6, 8, 9], [5, 9]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#6", "rule": "iv", "N": 5, "sys": [[[1, 4, 5, 6, 9], [4, 9]], [[4, 5, 6, 8, 9], [5, 9]]]}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#6", "m": 18, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#7", "m": 12, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#8", "m": 15, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#9", "m": 14, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#10", "rule": "i", "N": 3, "sys": [[[4, 7, 8, 9], [4, 8]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#10", "rule": "iv", "N": 4, "sys": [[[4, 7, 8, 9], [4, 8]], [[6, 8, 9, 10], [9, 10]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#10", "rule": "iv", "N": 5, "sys": [[[2, 4, 7, 8, 9], [4, 8]], [[2, 6, 8, 9, 10], [9, 10]]]}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#10", "m": 16, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#11", "m": 14, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#12", "m": 17, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#13", "rule": "i", "N": 4, "sys": [[[3, 6, 8, 9, 10], [3, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#13", "rule": "iv", "N": 5, "sys": [[[1, 2, 6, 9, 10], [2, 10]], [[3, 6, 8, 9, 10], [3, 6]]]}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#13", "m": 11, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#14", "m": 16, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#15", "m": 13, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#16", "rule": "i", "N": 3, "sys": [[[0, 1, 4, 6], [0, 1]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#16", "rule": "iv", "N": 4, "sys": [[[0, 4, 5, 7], [0, 4]], [[0, 1, 4, 6], [0, 1]]]}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#16", "m": 15, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#17", "m": 14, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#18", "m": 14, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#19", "m": 14, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#20", "rule": "i", "N": 4, "sys": [[[0, 2, 6, 7, 9], [2, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#20", "rule": "iv", "N": 5, "sys": [[[0, 2, 6, 7, 9], [2, 6]], [[0, 1, 3, 6, 7], [0, 7]]]}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#20", "m": 14, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#21", "m": 15, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#22", "rule": "i", "N": 3, "sys": [[[0, 4, 5, 10], [0, 5]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#22", "rule": "iv", "N": 4, "sys": [[[0, 4, 5, 10], [0, 5]], [[1, 4, 5, 10], [4, 10]]]}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#22", "m": 12, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#23", "m": 14, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#24", "m": 15, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#25", "m": 12, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#26", "m": 14, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#27", "m": 12, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#28", "m": 12, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#29", "m": 18, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#30", "m": 18, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#31", "rule": "i", "N": 4, "sys": [[[2, 5, 7, 8, 10], [5, 7]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#31", "rule": "iv", "N": 5, "sys": [[[1, 4, 5, 7, 8], [4, 5]], [[2, 5, 7, 8, 10], [5, 7]]]}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#31", "m": 17, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#32", "m": 15, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#33", "rule": "i", "N": 2, "sys": [[[1, 3, 4], [1, 4]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#33", "rule": "iv", "N": 3, "sys": [[[1, 3, 4], [1, 4]], [[0, 3, 10], [0, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#33", "rule": "iv", "N": 4, "sys": [[[1, 3, 4, 6], [1, 4]], [[0, 3, 6, 10], [0, 3]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#33", "rule": "i", "N": 4, "sys": [[[1, 3, 4, 6, 10], [4, 6]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#33", "rule": "iv", "N": 5, "sys": [[[1, 3, 4, 5, 6], [1, 4]], [[0, 3, 5, 6, 10], [0, 3]], [[1, 3, 4, 6, 10], [4, 6]]]}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#33", "m": 16, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#34", "m": 14, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#35", "m": 11, "cert": "iv"}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#36", "rule": "i", "N": 3, "sys": [[[1, 2, 3, 10], [1, 10]]]}
+{"part": "node_fail", "name": "d/logs/hard_5_6_11.jsonl#36", "rule": "iv", "N": 4, "sys": [[[1, 2, 3, 7], [2, 3]], [[1, 2, 3, 10], [1, 10]]]}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#36", "m": 17, "cert": "iv"}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#37", "m": 17, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#38", "m": 15, "cert": null}
+{"part": "rec", "name": "d/logs/hard_5_6_11.jsonl#39", "m": 16, "cert": "iv"}
+{"summary": {"recursion_rec_hard_unguarded": {"fams": 320, "certified": 288, "node_checks": 3187, "node_fail": 260, "i_oversize": 0, "top_crank_fail": 0, "by_rule": {"iv": 288}}, "secs": 1}}

@@ -1,0 +1,3 @@
+{"mode": "t1", "jobs": 1}
+{"O": [[14, 513, 240]], "status": "UNKNOWN", "obj": null, "bound": 75}
+{"a": 5, "b": 6, "mode": "t1", "f": 75, "upper_bound_hist": {"76": 1}, "best_found": null, "unfinished": 1, "secs": 6001.1}

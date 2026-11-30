@@ -1,0 +1,3 @@
+after stored cores: {"fams": 45, "Ks": 45, "j5_entries": 553, "j5_bad": 0, "j5_det_bad": 0, "nonJ_bad": 0, "blocks": 21, "one_hyp": 4692, "one_fail": 0, "one_nontri": 0, "tri_hyp": 112, "tri_fail": 0, "two_hyp": 1286, "two_fail": 0, "blocks_one": 21, "blocks_tri": 0, "blocks_two": 0, "blocks_none": 0, "ctrl_fail": 1, "ctrl_tests": 43, "block_generic_zero": 0}
+{"fams": 1667, "Ks": 1042, "j5_entries": 28689, "j5_bad": 0, "j5_det_bad": 0, "nonJ_bad": 0, "blocks": 1118, "one_hyp": 202930, "one_fail": 0, "one_nontri": 0, "tri_hyp": 4120, "tri_fail": 0, "two_hyp": 70518, "two_fail": 0, "blocks_one": 1118, "blocks_tri": 0, "blocks_two": 0, "blocks_none": 0, "ctrl_fail": 134, "ctrl_tests": 2278, "block_generic_zero": 0}
+secs 150

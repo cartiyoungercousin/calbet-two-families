@@ -1,0 +1,2 @@
+K3_5_8_m79 (5,8) m=79 pass 11/12; fail at x1(p=38)
+SUMMARY dprime_fail_maxT_maxsplit_5_8.jsonl: pm families 1, with a passing x 1; histogram #failing points: {1: 1}

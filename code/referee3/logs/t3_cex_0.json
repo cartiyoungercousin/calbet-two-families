@@ -1,0 +1,1 @@
+{"set": "cex", "shard": 0, "np1UX": 4, "invalid": 0, "pm": 4, "free": 1, "saturated": 3, "qplus_iff_fail": 0, "qplus_special_fail": 0, "qplus_generic_zero": 0, "mu_found": 4, "sat_no_mu": 0, "C_fail": 0, "C_zero": 0, "literal": 1, "literal_fail": 0, "nonpm": 0, "nonpm_C_hyp": 0, "nonpm_C_fail": 0, "sat_types": {"5,6": 1, "5,8": 1, "6,7": 1}, "secs": 0.1, "bad": []}

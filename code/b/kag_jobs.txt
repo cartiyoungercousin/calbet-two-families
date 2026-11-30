@@ -1,0 +1,4 @@
+5 5 9 49 39000 --solver cadical153 --out k0.json
+5 5 9 48 39000 --norestrict --solver cadical153 --out k1.json
+5 5 10 49 39000 --out k2.json
+5 6 10 76 39000 --out k3.json

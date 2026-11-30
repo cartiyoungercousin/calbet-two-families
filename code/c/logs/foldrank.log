@@ -1,0 +1,27 @@
+{"file": "cyc_a4_b4_N8_m3_L3.json", "idx": 0, "m": 3, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "cyc_a5_b5_N9_m3_L3.json", "idx": 0, "m": 3, "used": 9, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "cyc_a5_b5_N10_m3_L3.json", "idx": 0, "m": 3, "used": 10, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "fams_a4_b4_N8.json", "idx": 0, "m": 9, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "fams_a4_b4_N8.json", "idx": 1, "m": 9, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "fams_a4_b4_N8.json", "idx": 2, "m": 9, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "fams_a4_b4_N8.json", "idx": 3, "m": 9, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "fams_a4_b4_N8.json", "idx": 4, "m": 8, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "fams_a4_b4_N8.json", "idx": 5, "m": 9, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "fams_a4_b4_N8.json", "idx": 6, "m": 9, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "fams_a4_b4_N8.json", "idx": 9, "m": 8, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 0, "m": 10, "used": 7, "rainbow": true, "full": true, "folds_tried": 1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 1, "m": 7, "used": 7, "rainbow": true, "full": true, "folds_tried": 1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 2, "m": 8, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 4, "m": 8, "used": 7, "rainbow": true, "full": true, "folds_tried": 1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 5, "m": 10, "used": 7, "rainbow": true, "full": true, "folds_tried": 1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 6, "m": 8, "used": 7, "rainbow": true, "full": true, "folds_tried": 1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 7, "m": 11, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 9, "m": 10, "used": 7, "rainbow": true, "full": true, "folds_tried": 1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 11, "m": 6, "used": 8, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 12, "m": 6, "used": 8, "rainbow": true, "full": true, "folds_tried": 1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 14, "m": 8, "used": 7, "rainbow": true, "full": true, "folds_tried": 1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 16, "m": 7, "used": 7, "rainbow": true, "full": true, "folds_tried": 1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 17, "m": 8, "used": 7, "rainbow": true, "full": true, "folds_tried": 1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 18, "m": 7, "used": 7, "rainbow": false, "full": false, "folds_tried": 0, "best": -1}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 19, "m": 8, "used": 7, "rainbow": true, "full": true, "folds_tried": 1}
+TOTAL (rainbow?, full?): {(False, False): 15, (True, True): 11}

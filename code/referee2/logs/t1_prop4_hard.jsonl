@@ -1,0 +1,481 @@
+{"name": "d/logs/hard_4_4_10.jsonl#0", "m": 4, "a": 4, "b": 4, "X": 10, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#1", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#2", "m": 4, "a": 4, "b": 4, "X": 10, "U": 4, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#3", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#4", "m": 4, "a": 4, "b": 4, "X": 10, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#5", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#6", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#7", "m": 6, "a": 4, "b": 4, "X": 8, "U": 4, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#8", "m": 6, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_10.jsonl#9", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#10", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#11", "m": 5, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_10.jsonl#12", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#13", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_10.jsonl#14", "m": 4, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#15", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#16", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#17", "m": 4, "a": 4, "b": 4, "X": 10, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#18", "m": 4, "a": 4, "b": 4, "X": 10, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#19", "m": 3, "a": 4, "b": 4, "X": 10, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 3}
+{"name": "d/logs/hard_4_4_10.jsonl#20", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#21", "m": 5, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_10.jsonl#22", "m": 5, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_10.jsonl#23", "m": 5, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#24", "m": 3, "a": 4, "b": 4, "X": 10, "U": 4, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 3, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#25", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 4, "ghosts": 2, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#26", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#27", "m": 5, "a": 4, "b": 4, "X": 9, "U": 4, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#28", "m": 5, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_10.jsonl#29", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#30", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#31", "m": 4, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#32", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#33", "m": 6, "a": 4, "b": 4, "X": 8, "U": 4, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#34", "m": 5, "a": 4, "b": 4, "X": 8, "U": 4, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_10.jsonl#35", "m": 3, "a": 4, "b": 4, "X": 10, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 3}
+{"name": "d/logs/hard_4_4_10.jsonl#36", "m": 4, "a": 4, "b": 4, "X": 10, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#37", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#38", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#39", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#40", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_10.jsonl#41", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#42", "m": 5, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#43", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#44", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#45", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#46", "m": 4, "a": 4, "b": 4, "X": 10, "U": 4, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#47", "m": 5, "a": 4, "b": 4, "X": 9, "U": 5, "d": 2, "ghosts": 4, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#48", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#49", "m": 5, "a": 4, "b": 4, "X": 9, "U": 4, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#50", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#51", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 2, "ghosts": 2, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#52", "m": 5, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_10.jsonl#53", "m": 3, "a": 4, "b": 4, "X": 10, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 3, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#54", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_10.jsonl#55", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#56", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#57", "m": 3, "a": 4, "b": 4, "X": 10, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 3, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_10.jsonl#58", "m": 6, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_10.jsonl#59", "m": 4, "a": 4, "b": 4, "X": 10, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#0", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#1", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#2", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_8.jsonl#3", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#4", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#5", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_8.jsonl#6", "m": 4, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_8.jsonl#7", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#8", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#9", "m": 7, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#10", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#11", "m": 6, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#12", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#13", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#14", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#15", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#16", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#17", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#18", "m": 6, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_8.jsonl#19", "m": 6, "a": 4, "b": 4, "X": 8, "U": 4, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#20", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_8.jsonl#21", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#22", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#23", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#24", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#25", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#26", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#27", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 4, "ghosts": 2, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#28", "m": 6, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_8.jsonl#29", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#30", "m": 6, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_8.jsonl#31", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#32", "m": 6, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#33", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#34", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#35", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#36", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#37", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#38", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#39", "m": 6, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_8.jsonl#40", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#41", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_8.jsonl#42", "m": 6, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_8.jsonl#43", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_8.jsonl#44", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#45", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#46", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#47", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#48", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#49", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_8.jsonl#50", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#51", "m": 7, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#52", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#53", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#54", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#55", "m": 4, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_8.jsonl#56", "m": 6, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_8.jsonl#57", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_8.jsonl#58", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_8.jsonl#59", "m": 6, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_9.jsonl#0", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#1", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#2", "m": 6, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#3", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_9.jsonl#4", "m": 6, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_9.jsonl#5", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#6", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#7", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#8", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_9.jsonl#9", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#10", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_9.jsonl#11", "m": 5, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#12", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#13", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#14", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_9.jsonl#15", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#16", "m": 5, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_9.jsonl#17", "m": 6, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_9.jsonl#18", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#19", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#20", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#21", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#22", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#23", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#24", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#25", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#26", "m": 6, "a": 4, "b": 4, "X": 8, "U": 4, "d": 4, "ghosts": 2, "tri": true, "diag": true, "rankM": 6, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#27", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#28", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#29", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#30", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#31", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#32", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#33", "m": 5, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_9.jsonl#34", "m": 5, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#35", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#36", "m": 5, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_9.jsonl#37", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#38", "m": 4, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#39", "m": 5, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_9.jsonl#40", "m": 4, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#41", "m": 5, "a": 4, "b": 4, "X": 9, "U": 4, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#42", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#43", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#44", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#45", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#46", "m": 4, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#47", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_9.jsonl#48", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#49", "m": 4, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#50", "m": 5, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_9.jsonl#51", "m": 6, "a": 4, "b": 4, "X": 8, "U": 4, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#52", "m": 4, "a": 4, "b": 4, "X": 8, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#53", "m": 6, "a": 4, "b": 4, "X": 8, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_4_9.jsonl#54", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_4_9.jsonl#55", "m": 5, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5}
+{"name": "d/logs/hard_4_4_9.jsonl#56", "m": 5, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#57", "m": 5, "a": 4, "b": 4, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 5, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#58", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_4_9.jsonl#59", "m": 4, "a": 4, "b": 4, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 4}
+{"name": "d/logs/hard_4_5_9.jsonl#0", "m": 7, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#1", "m": 7, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_5_9.jsonl#2", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#3", "m": 9, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_5_9.jsonl#4", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#5", "m": 6, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_5_9.jsonl#6", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#7", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#8", "m": 9, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_5_9.jsonl#9", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#10", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#11", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#12", "m": 8, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#13", "m": 7, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#14", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#15", "m": 7, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#16", "m": 7, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#17", "m": 7, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#18", "m": 9, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_5_9.jsonl#19", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 1, "tri": true, "diag": true, "rankM": 8, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_5_9.jsonl#20", "m": 6, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_5_9.jsonl#21", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#22", "m": 9, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 1, "tri": true, "diag": true, "rankM": 9, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_5_9.jsonl#23", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#24", "m": 7, "a": 4, "b": 5, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#25", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#26", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#27", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#28", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#29", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#30", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 1, "tri": true, "diag": true, "rankM": 7, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_5_9.jsonl#31", "m": 7, "a": 4, "b": 5, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#32", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#33", "m": 6, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_5_9.jsonl#34", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#35", "m": 6, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 1, "tri": true, "diag": true, "rankM": 6, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_5_9.jsonl#36", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#37", "m": 7, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#38", "m": 8, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#39", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#40", "m": 7, "a": 4, "b": 5, "X": 9, "U": 5, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#41", "m": 8, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#42", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#43", "m": 6, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_5_9.jsonl#44", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#45", "m": 9, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_5_9.jsonl#46", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#47", "m": 6, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_5_9.jsonl#48", "m": 8, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#49", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#50", "m": 7, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#51", "m": 6, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_5_9.jsonl#52", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#53", "m": 6, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_5_9.jsonl#54", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#55", "m": 7, "a": 4, "b": 5, "X": 9, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_5_9.jsonl#56", "m": 6, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_5_9.jsonl#57", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#58", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_5_9.jsonl#59", "m": 8, "a": 4, "b": 5, "X": 9, "U": 7, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#0", "m": 11, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_4_6_10.jsonl#1", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#2", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#3", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#4", "m": 10, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_4_6_10.jsonl#5", "m": 6, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 6}
+{"name": "d/logs/hard_4_6_10.jsonl#6", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#7", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#8", "m": 8, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#9", "m": 9, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#10", "m": 10, "a": 4, "b": 6, "X": 10, "U": 6, "d": 6, "ghosts": 1, "tri": true, "diag": true, "rankM": 10, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_6_10.jsonl#11", "m": 11, "a": 4, "b": 6, "X": 10, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_4_6_10.jsonl#12", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#13", "m": 8, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_6_10.jsonl#14", "m": 12, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_4_6_10.jsonl#15", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#16", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#17", "m": 9, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_4_6_10.jsonl#18", "m": 9, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#19", "m": 11, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_4_6_10.jsonl#20", "m": 9, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#21", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#22", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#23", "m": 9, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#24", "m": 11, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_4_6_10.jsonl#25", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#26", "m": 9, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#27", "m": 7, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_6_10.jsonl#28", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#29", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#30", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#31", "m": 10, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_4_6_10.jsonl#32", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#33", "m": 11, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_4_6_10.jsonl#34", "m": 10, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_4_6_10.jsonl#35", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#36", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#37", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#38", "m": 10, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_4_6_10.jsonl#39", "m": 10, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_4_6_10.jsonl#40", "m": 9, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#41", "m": 9, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#42", "m": 11, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_4_6_10.jsonl#43", "m": 7, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_4_6_10.jsonl#44", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#45", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#46", "m": 10, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_4_6_10.jsonl#47", "m": 10, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_4_6_10.jsonl#48", "m": 9, "a": 4, "b": 6, "X": 10, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#49", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#50", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#51", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#52", "m": 10, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_4_6_10.jsonl#53", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#54", "m": 9, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#55", "m": 10, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_4_6_10.jsonl#56", "m": 8, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#57", "m": 9, "a": 4, "b": 6, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_4_6_10.jsonl#58", "m": 8, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_4_6_10.jsonl#59", "m": 10, "a": 4, "b": 6, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#0", "m": 12, "a": 5, "b": 5, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_5_10.jsonl#1", "m": 13, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_5_10.jsonl#2", "m": 13, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_5_10.jsonl#3", "m": 10, "a": 5, "b": 5, "X": 10, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#4", "m": 11, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#5", "m": 13, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_5_10.jsonl#6", "m": 11, "a": 5, "b": 5, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#7", "m": 9, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_10.jsonl#8", "m": 11, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#9", "m": 12, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_5_10.jsonl#10", "m": 10, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#11", "m": 9, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_10.jsonl#12", "m": 11, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#13", "m": 9, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_10.jsonl#14", "m": 12, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_5_10.jsonl#15", "m": 9, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_10.jsonl#16", "m": 8, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_10.jsonl#17", "m": 12, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_5_10.jsonl#18", "m": 10, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#19", "m": 10, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#20", "m": 13, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_5_10.jsonl#21", "m": 10, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#22", "m": 11, "a": 5, "b": 5, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#23", "m": 9, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_10.jsonl#24", "m": 12, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_5_10.jsonl#25", "m": 12, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_5_10.jsonl#26", "m": 11, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#27", "m": 13, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_5_10.jsonl#28", "m": 10, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#29", "m": 10, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#30", "m": 13, "a": 5, "b": 5, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_5_10.jsonl#31", "m": 12, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_5_10.jsonl#32", "m": 9, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_10.jsonl#33", "m": 11, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#34", "m": 13, "a": 5, "b": 5, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_5_10.jsonl#35", "m": 11, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#36", "m": 11, "a": 5, "b": 5, "X": 10, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_10.jsonl#37", "m": 10, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#38", "m": 10, "a": 5, "b": 5, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#39", "m": 10, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#40", "m": 13, "a": 5, "b": 5, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_5_10.jsonl#41", "m": 8, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_10.jsonl#42", "m": 11, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#43", "m": 11, "a": 5, "b": 5, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#44", "m": 10, "a": 5, "b": 5, "X": 10, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#45", "m": 14, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_5_10.jsonl#46", "m": 12, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_5_10.jsonl#47", "m": 14, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_5_10.jsonl#48", "m": 11, "a": 5, "b": 5, "X": 10, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#49", "m": 10, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#50", "m": 10, "a": 5, "b": 5, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#51", "m": 9, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_10.jsonl#52", "m": 12, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_5_10.jsonl#53", "m": 9, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_10.jsonl#54", "m": 11, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_10.jsonl#55", "m": 10, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#56", "m": 9, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_10.jsonl#57", "m": 10, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_10.jsonl#58", "m": 13, "a": 5, "b": 5, "X": 10, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_5_10.jsonl#59", "m": 11, "a": 5, "b": 5, "X": 10, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_11.jsonl#0", "m": 9, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#1", "m": 12, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#2", "m": 9, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#3", "m": 9, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#4", "m": 8, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#5", "m": 8, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#6", "m": 10, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_11.jsonl#7", "m": 8, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#8", "m": 10, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_11.jsonl#9", "m": 9, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#10", "m": 9, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#11", "m": 9, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#12", "m": 10, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_11.jsonl#13", "m": 8, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#14", "m": 11, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_11.jsonl#15", "m": 8, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#16", "m": 11, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_11.jsonl#17", "m": 9, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#18", "m": 11, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_11.jsonl#19", "m": 8, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#20", "m": 7, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 7, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#21", "m": 8, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#22", "m": 9, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#23", "m": 8, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#24", "m": 10, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_11.jsonl#25", "m": 9, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#26", "m": 8, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#27", "m": 11, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_11.jsonl#28", "m": 8, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#29", "m": 8, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#30", "m": 10, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#31", "m": 8, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#32", "m": 9, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#33", "m": 7, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_5_5_11.jsonl#34", "m": 9, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#35", "m": 9, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#36", "m": 8, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#37", "m": 11, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_11.jsonl#38", "m": 8, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#39", "m": 9, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#40", "m": 9, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#41", "m": 8, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#42", "m": 10, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_11.jsonl#43", "m": 9, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#44", "m": 9, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9}
+{"name": "d/logs/hard_5_5_11.jsonl#45", "m": 10, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#46", "m": 8, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#47", "m": 8, "a": 5, "b": 5, "X": 11, "U": 6, "d": 6, "ghosts": 0, "tri": true, "diag": true, "rankM": 8, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#48", "m": 11, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#49", "m": 7, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_5_5_11.jsonl#50", "m": 11, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_5_11.jsonl#51", "m": 8, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#52", "m": 8, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#53", "m": 8, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#54", "m": 9, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 9, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#55", "m": 8, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 8}
+{"name": "d/logs/hard_5_5_11.jsonl#56", "m": 10, "a": 5, "b": 5, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 10}
+{"name": "d/logs/hard_5_5_11.jsonl#57", "m": 7, "a": 5, "b": 5, "X": 11, "U": 7, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 7}
+{"name": "d/logs/hard_5_5_11.jsonl#58", "m": 11, "a": 5, "b": 5, "X": 11, "U": 6, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_5_11.jsonl#59", "m": 7, "a": 5, "b": 5, "X": 11, "U": 5, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 7, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_6_11.jsonl#0", "m": 14, "a": 5, "b": 6, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_6_11.jsonl#1", "m": 16, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 16}
+{"name": "d/logs/hard_5_6_11.jsonl#2", "m": 15, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 15}
+{"name": "d/logs/hard_5_6_11.jsonl#3", "m": 17, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 17}
+{"name": "d/logs/hard_5_6_11.jsonl#4", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#5", "m": 16, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 16}
+{"name": "d/logs/hard_5_6_11.jsonl#6", "m": 18, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 18}
+{"name": "d/logs/hard_5_6_11.jsonl#7", "m": 12, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_6_11.jsonl#8", "m": 15, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 15}
+{"name": "d/logs/hard_5_6_11.jsonl#9", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#10", "m": 16, "a": 5, "b": 6, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 16}
+{"name": "d/logs/hard_5_6_11.jsonl#11", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#12", "m": 17, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 17}
+{"name": "d/logs/hard_5_6_11.jsonl#13", "m": 11, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_6_11.jsonl#14", "m": 16, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 16}
+{"name": "d/logs/hard_5_6_11.jsonl#15", "m": 13, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_6_11.jsonl#16", "m": 15, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 15}
+{"name": "d/logs/hard_5_6_11.jsonl#17", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#18", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#19", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#20", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#21", "m": 15, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 15}
+{"name": "d/logs/hard_5_6_11.jsonl#22", "m": 12, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_6_11.jsonl#23", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#24", "m": 15, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 15}
+{"name": "d/logs/hard_5_6_11.jsonl#25", "m": 12, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_6_11.jsonl#26", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#27", "m": 12, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_6_11.jsonl#28", "m": 12, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_6_11.jsonl#29", "m": 18, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 18}
+{"name": "d/logs/hard_5_6_11.jsonl#30", "m": 18, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 18}
+{"name": "d/logs/hard_5_6_11.jsonl#31", "m": 17, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 17}
+{"name": "d/logs/hard_5_6_11.jsonl#32", "m": 15, "a": 5, "b": 6, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 15}
+{"name": "d/logs/hard_5_6_11.jsonl#33", "m": 16, "a": 5, "b": 6, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 16}
+{"name": "d/logs/hard_5_6_11.jsonl#34", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#35", "m": 11, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 11}
+{"name": "d/logs/hard_5_6_11.jsonl#36", "m": 17, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 17}
+{"name": "d/logs/hard_5_6_11.jsonl#37", "m": 17, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 17}
+{"name": "d/logs/hard_5_6_11.jsonl#38", "m": 15, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 15}
+{"name": "d/logs/hard_5_6_11.jsonl#39", "m": 16, "a": 5, "b": 6, "X": 11, "U": 8, "d": 8, "ghosts": 1, "tri": true, "diag": true, "rankM": 16, "onlyW_ok_ab": true}
+{"name": "d/logs/hard_5_6_11.jsonl#40", "m": 13, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_6_11.jsonl#41", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#42", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#43", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#44", "m": 16, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 16}
+{"name": "d/logs/hard_5_6_11.jsonl#45", "m": 12, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 12}
+{"name": "d/logs/hard_5_6_11.jsonl#46", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#47", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#48", "m": 14, "a": 5, "b": 6, "X": 11, "U": 8, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#49", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#50", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#51", "m": 16, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 16}
+{"name": "d/logs/hard_5_6_11.jsonl#52", "m": 16, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 16}
+{"name": "d/logs/hard_5_6_11.jsonl#53", "m": 16, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 16}
+{"name": "d/logs/hard_5_6_11.jsonl#54", "m": 13, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 13}
+{"name": "d/logs/hard_5_6_11.jsonl#55", "m": 15, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 15}
+{"name": "d/logs/hard_5_6_11.jsonl#56", "m": 16, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 16}
+{"name": "d/logs/hard_5_6_11.jsonl#57", "m": 15, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 15}
+{"name": "d/logs/hard_5_6_11.jsonl#58", "m": 14, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 14}
+{"name": "d/logs/hard_5_6_11.jsonl#59", "m": 17, "a": 5, "b": 6, "X": 11, "U": 9, "d": 8, "ghosts": 0, "tri": true, "diag": true, "rankM": 17}
+{"summary": {"fams": 480, "remark5_viol": 0, "cert": 480, "e2e_fail": 0, "onlyW_nonzero": 87, "onlyW_tests": 87, "laplace_viol": 0, "secs": 2}}

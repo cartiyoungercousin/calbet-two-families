@@ -1,0 +1,6 @@
+hsv#0:gen_5_5_10_s102_12 m 38 K=U [0, 1, 2, 3, 4, 5, 6, 7] blocks [[19, 20]] generic det N_K != 0: True
+   block [19, 20] z 8 support [0, 2] triangular + nonzero diagonal + det != 0: True
+hsv#1:gen_5_5_10_s300_11 m 36 K=U [0, 1, 2, 3, 4, 5, 6, 7] blocks [[20, 21]] generic det N_K != 0: True
+   block [20, 21] z 8 support [2, 4] triangular + nonzero diagonal + det != 0: True
+hsv#2:gen_5_5_10_s300_15 m 36 K=U [0, 1, 2, 3, 4, 5, 6, 7] blocks [[19, 20, 21]] generic det N_K != 0: True
+   block [19, 20, 21] z 8 support [1, 6] triangular + nonzero diagonal + det != 0: True

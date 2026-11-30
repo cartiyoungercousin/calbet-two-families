@@ -1,0 +1,1 @@
+run ended with a logging bug in the main loop (list printed as dict); worker output that was written is flattened into data/gen_cores_run*.jsonl

@@ -1,0 +1,9 @@
+b2_5_6_2_pm.jsonl m (33, 64) {'fam': 811, 'generic_nonzero': 811, 'p6': 54, 'isofree some K bad': 0, 'isofree NO K good': 0, 'isofree all good': 811}
+b2_5_6_3_random.jsonl m (14, 58) {'fam': 18191, 'generic_nonzero': 18191, 'p6': 593, 'isofree some K bad': 17833, 'isofree NO K good': 0, 'isofree all good': 358}
+b2_5_7_2_pm.jsonl m (50, 99) {'fam': 278, 'generic_nonzero': 278, 'p6': 0, 'isofree some K bad': 0, 'isofree NO K good': 0, 'isofree all good': 278}
+b2_6_6_2_pm.jsonl m (58, 150) {'fam': 127, 'generic_nonzero': 127, 'p6': 5, 'isofree some K bad': 0, 'isofree NO K good': 0, 'isofree all good': 127}
+b2_6_7_2_pmx1.jsonl m (77, 188) {'fam': 2430, 'generic_nonzero': 2430, 'p6': 0, 'isofree some K bad': 2405, 'isofree NO K good': 0, 'isofree all good': 25}
+b2_6_8_2_pmx1.jsonl m (174, 250) {'fam': 5, 'generic_nonzero': 5, 'p6': 0, 'isofree some K bad': 0, 'isofree NO K good': 0, 'isofree all good': 5}
+b3_5_6_2_pmx2.jsonl m (20, 37) {'fam': 1165, 'generic_nonzero': 1165, 'p6': 1, 'L2 certified (some K)': 1130, 'L2 none': 35}
+b3_5_7_2_random.jsonl m (29, 56) {'fam': 545, 'generic_nonzero': 545, 'p6': 0, 'L2 certified (some K)': 493, 'L2 none': 52}
+b3_6_6_2_pmx1.jsonl m (40, 76) {'fam': 579, 'generic_nonzero': 579, 'p6': 1, 'L2 certified (some K)': 202, 'L2 none': 377}

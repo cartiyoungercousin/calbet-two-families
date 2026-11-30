@@ -1,0 +1,545 @@
+m 34 comps [12] bk_good 32 generic True 5
+m 39 comps [2, 10] bk_good 16 generic True 8
+m 42 comps [2, 2, 2, 2, 4] bk_good 0 generic True 9
+m 41 comps [2, 2, 2, 6] bk_good 3 generic True 11
+m 40 comps [12] bk_good 31 generic True 18
+m 37 comps [2, 2, 8] bk_good 3 generic True 20
+m 31 comps [12] bk_good 20 generic True 22
+m 34 comps [2, 2, 4, 4] bk_good 3 generic True 23
+m 35 comps [2, 2, 2, 6] bk_good 1 generic True 26
+m 46 comps [2, 2, 2, 2, 4] bk_good 0 generic True 29
+m 37 comps [2, 10] bk_good 17 generic True 33
+m 38 comps [2, 10] bk_good 23 generic True 36
+m 46 comps [2, 2, 2, 2, 4] bk_good 0 generic True 39
+m 40 comps [2, 2, 8] bk_good 10 generic True 42
+m 41 comps [2, 2, 8] bk_good 6 generic True 47
+m 33 comps [12] bk_good 22 generic True 50
+m 42 comps [2, 10] bk_good 10 generic True 54
+m 37 comps [4, 8] bk_good 9 generic True 57
+m 39 comps [2, 10] bk_good 7 generic True 63
+m 30 comps [2, 10] bk_good 17 generic True 65
+m 35 comps [2, 4, 6] bk_good 11 generic True 67
+m 42 comps [2, 2, 2, 6] bk_good 2 generic True 71
+m 38 comps [2, 10] bk_good 4 generic True 76
+m 39 comps [2, 2, 2, 6] bk_good 4 generic True 78
+m 43 comps [2, 2, 4, 4] bk_good 7 generic True 81
+m 42 comps [2, 2, 2, 6] bk_good 2 generic True 84
+m 39 comps [2, 4, 6] bk_good 10 generic True 87
+m 41 comps [2, 2, 8] bk_good 5 generic True 91
+m 39 comps [2, 2, 8] bk_good 5 generic True 94
+m 45 comps [2, 2, 2, 6] bk_good 1 generic True 99
+m 40 comps [2, 2, 4, 4] bk_good 7 generic True 101
+m 38 comps [2, 2, 2, 2, 4] bk_good 0 generic True 102
+m 37 comps [2, 2, 8] bk_good 10 generic True 104
+m 42 comps [2, 2, 2, 6] bk_good 0 generic True 105
+m 51 comps [2, 2, 2, 2, 4] bk_good 1 generic True 112
+m 33 comps [12] bk_good 21 generic True 113
+m 33 comps [4, 8] bk_good 15 generic True 116
+m 42 comps [2, 2, 8] bk_good 13 generic True 118
+m 45 comps [2, 2, 8] bk_good 4 generic True 124
+m 38 comps [12] bk_good 26 generic True 126
+m 46 comps [2, 2, 2, 2, 4] bk_good 1 generic True 129
+m 38 comps [2, 10] bk_good 15 generic True 133
+m 48 comps [2, 2, 2, 2, 4] bk_good 1 generic True 136
+m 38 comps [2, 2, 2, 2, 4] bk_good 0 generic True 136
+m 47 comps [2, 4, 6] bk_good 9 generic True 144
+m 32 comps [2, 10] bk_good 21 generic True 145
+m 40 comps [12] bk_good 16 generic True 153
+m 40 comps [2, 2, 2, 2, 4] bk_good 0 generic True 153
+m 38 comps [2, 10] bk_good 18 generic True 156
+m 42 comps [2, 2, 8] bk_good 4 generic True 159
+m 35 comps [2, 10] bk_good 26 generic True 160
+m 49 comps [2, 2, 2, 2, 4] bk_good 1 generic True 164
+m 41 comps [2, 2, 2, 2, 4] bk_good 0 generic True 164
+m 38 comps [2, 10] bk_good 14 generic True 169
+m 40 comps [2, 4, 6] bk_good 6 generic True 172
+m 43 comps [2, 2, 8] bk_good 4 generic True 177
+m 39 comps [2, 4, 6] bk_good 6 generic True 181
+m 35 comps [2, 2, 2, 6] bk_good 3 generic True 183
+m 49 comps [2, 2, 2, 6] bk_good 1 generic True 194
+m 31 comps [2, 10] bk_good 18 generic True 195
+m 34 comps [2, 10] bk_good 19 generic True 197
+m 50 comps [2, 2, 2, 6] bk_good 1 generic True 204
+m 47 comps [2, 2, 2, 6] bk_good 1 generic True 209
+m 42 comps [2, 2, 4, 4] bk_good 8 generic True 211
+m 34 comps [2, 10] bk_good 11 generic True 213
+m 34 comps [2, 10] bk_good 10 generic True 216
+m 37 comps [4, 8] bk_good 16 generic True 217
+m 36 comps [12] bk_good 26 generic True 219
+m 42 comps [2, 2, 2, 2, 4] bk_good 0 generic True 219
+m 38 comps [2, 2, 8] bk_good 5 generic True 224
+m 40 comps [2, 2, 2, 2, 4] bk_good 0 generic True 225
+m 39 comps [2, 4, 6] bk_good 7 generic True 227
+m 36 comps [12] bk_good 21 generic True 230
+m 41 comps [2, 2, 2, 2, 4] bk_good 1 generic True 231
+m 38 comps [2, 2, 2, 6] bk_good 2 generic True 234
+m 39 comps [2, 10] bk_good 23 generic True 236
+m 41 comps [2, 2, 2, 2, 4] bk_good 1 generic True 238
+m 37 comps [2, 2, 8] bk_good 13 generic True 240
+m 40 comps [2, 2, 8] bk_good 6 generic True 244
+m 41 comps [2, 10] bk_good 10 generic True 247
+m 36 comps [2, 2, 8] bk_good 5 generic True 248
+m 51 comps [2, 2, 4, 4] bk_good 6 generic True 252
+m 43 comps [2, 2, 2, 2, 4] bk_good 1 generic True 255
+m 40 comps [2, 2, 8] bk_good 8 generic True 258
+m 38 comps [12] bk_good 14 generic True 262
+m 42 comps [2, 2, 4, 4] bk_good 5 generic True 264
+m 36 comps [12] bk_good 35 generic True 266
+m 39 comps [4, 8] bk_good 14 generic True 268
+m 35 comps [4, 4, 4] bk_good 17 generic True 270
+m 37 comps [2, 10] bk_good 10 generic True 275
+m 41 comps [2, 4, 6] bk_good 15 generic True 278
+m 34 comps [2, 10] bk_good 13 generic True 280
+m 41 comps [4, 8] bk_good 17 generic True 284
+m 38 comps [12] bk_good 20 generic True 291
+m 31 comps [12] bk_good 27 generic True 293
+m 52 comps [2, 2, 2, 2, 4] bk_good 1 generic True 300
+m 44 comps [2, 2, 2, 2, 4] bk_good 1 generic True 303
+m 40 comps [2, 10] bk_good 12 generic True 306
+m 34 comps [12] bk_good 34 generic True 310
+m 35 comps [2, 10] bk_good 14 generic True 315
+m 39 comps [4, 8] bk_good 19 generic True 317
+m 45 comps [2, 2, 2, 2, 4] bk_good 1 generic True 321
+m 34 comps [2, 2, 8] bk_good 8 generic True 322
+m 37 comps [2, 4, 6] bk_good 14 generic True 326
+m 41 comps [2, 2, 2, 2, 4] bk_good 2 generic True 328
+m 38 comps [2, 2, 4, 4] bk_good 2 generic True 330
+m 45 comps [2, 2, 8] bk_good 8 generic True 334
+m 40 comps [2, 10] bk_good 11 generic True 339
+m 38 comps [2, 2, 2, 6] bk_good 7 generic True 340
+m 38 comps [2, 2, 4, 4] bk_good 7 generic True 344
+m 36 comps [2, 10] bk_good 18 generic True 346
+m 40 comps [2, 2, 8] bk_good 1 generic True 350
+m 41 comps [2, 2, 4, 4] bk_good 4 generic True 353
+m 37 comps [2, 10] bk_good 16 generic True 355
+m 36 comps [2, 2, 2, 6] bk_good 2 generic True 357
+m 40 comps [2, 2, 2, 6] bk_good 1 generic True 361
+m 46 comps [2, 2, 2, 2, 4] bk_good 1 generic True 366
+m 40 comps [4, 8] bk_good 15 generic True 369
+m 36 comps [2, 10] bk_good 11 generic True 370
+m 41 comps [12] bk_good 34 generic True 375
+m 34 comps [2, 10] bk_good 11 generic True 376
+m 43 comps [2, 2, 2, 6] bk_good 3 generic True 380
+m 46 comps [2, 2, 2, 6] bk_good 2 generic True 383
+m 41 comps [2, 2, 4, 4] bk_good 6 generic True 386
+m 38 comps [12] bk_good 19 generic True 389
+m 38 comps [4, 8] bk_good 18 generic True 392
+m 35 comps [2, 2, 8] bk_good 6 generic True 394
+m 39 comps [2, 4, 6] bk_good 15 generic True 396
+m 37 comps [2, 2, 8] bk_good 13 generic True 400
+m 38 comps [2, 10] bk_good 13 generic True 404
+m 38 comps [2, 2, 8] bk_good 4 generic True 407
+m 38 comps [4, 8] bk_good 18 generic True 409
+m 36 comps [2, 10] bk_good 10 generic True 410
+m 38 comps [2, 10] bk_good 15 generic True 415
+m 37 comps [2, 4, 6] bk_good 11 generic True 417
+m 36 comps [12] bk_good 20 generic True 420
+m 45 comps [2, 2, 4, 4] bk_good 2 generic True 424
+m 38 comps [2, 10] bk_good 12 generic True 426
+m 33 comps [12] bk_good 22 generic True 429
+m 37 comps [2, 10] bk_good 19 generic True 431
+m 34 comps [2, 2, 2, 6] bk_good 3 generic True 431
+m 33 comps [2, 10] bk_good 14 generic True 432
+m 48 comps [2, 2, 2, 2, 4] bk_good 1 generic True 436
+m 39 comps [2, 2, 4, 4] bk_good 4 generic True 438
+m 35 comps [12] bk_good 22 generic True 441
+m 37 comps [2, 10] bk_good 18 generic True 445
+m 42 comps [2, 2, 8] bk_good 13 generic True 448
+m 44 comps [2, 2, 2, 2, 4] bk_good 0 generic True 449
+m 45 comps [2, 2, 2, 2, 4] bk_good 1 generic True 451
+m 38 comps [2, 10] bk_good 6 generic True 454
+m 35 comps [2, 10] bk_good 15 generic True 456
+m 36 comps [2, 10] bk_good 13 generic True 461
+m 33 comps [2, 10] bk_good 22 generic True 462
+m 38 comps [2, 4, 6] bk_good 11 generic True 465
+m 44 comps [2, 2, 2, 2, 4] bk_good 2 generic True 467
+m 42 comps [2, 2, 8] bk_good 2 generic True 473
+m 38 comps [2, 10] bk_good 12 generic True 476
+m 38 comps [2, 2, 2, 2, 4] bk_good 0 generic True 476
+m 43 comps [2, 2, 4, 4] bk_good 8 generic True 479
+m 41 comps [2, 2, 4, 4] bk_good 4 generic True 481
+m 29 comps [2, 10] bk_good 21 generic True 483
+m 30 comps [2, 10] bk_good 19 generic True 484
+m 40 comps [2, 10] bk_good 12 generic True 489
+m 37 comps [4, 8] bk_good 18 generic True 491
+m 37 comps [12] bk_good 32 generic True 496
+m 38 comps [12] bk_good 16 generic True 500
+m 35 comps [2, 10] bk_good 10 generic True 503
+m 37 comps [2, 10] bk_good 14 generic True 505
+m 34 comps [12] bk_good 17 generic True 508
+m 42 comps [2, 2, 8] bk_good 10 generic True 510
+m 47 comps [2, 2, 2, 2, 4] bk_good 1 generic True 514
+m 39 comps [2, 10] bk_good 18 generic True 520
+m 42 comps [2, 2, 2, 2, 4] bk_good 0 generic True 522
+m 36 comps [2, 2, 8] bk_good 12 generic True 524
+m 39 comps [2, 2, 8] bk_good 6 generic True 526
+m 36 comps [2, 10] bk_good 9 generic True 528
+m 42 comps [2, 2, 2, 6] bk_good 2 generic True 530
+m 35 comps [2, 4, 6] bk_good 7 generic True 533
+m 39 comps [2, 4, 6] bk_good 8 generic True 536
+m 45 comps [2, 2, 2, 2, 4] bk_good 0 generic True 538
+m 33 comps [2, 10] bk_good 18 generic True 540
+m 43 comps [2, 2, 2, 2, 4] bk_good 0 generic True 540
+m 43 comps [2, 2, 8] bk_good 1 generic True 544
+m 40 comps [2, 2, 8] bk_good 2 generic True 549
+m 41 comps [2, 4, 6] bk_good 9 generic True 552
+m 37 comps [4, 8] bk_good 23 generic True 554
+m 42 comps [2, 2, 8] bk_good 3 generic True 557
+m 36 comps [2, 2, 8] bk_good 13 generic True 559
+m 45 comps [2, 2, 4, 4] bk_good 6 generic True 562
+m 40 comps [2, 10] bk_good 14 generic True 564
+m 32 comps [2, 10] bk_good 22 generic True 565
+m 35 comps [2, 10] bk_good 22 generic True 568
+m 45 comps [6, 6] bk_good 13 generic True 573
+m 41 comps [2, 2, 4, 4] bk_good 2 generic True 576
+m 42 comps [2, 2, 2, 2, 4] bk_good 0 generic True 578
+m 51 comps [2, 2, 2, 2, 4] bk_good 1 generic True 583
+m 34 comps [4, 8] bk_good 21 generic True 585
+m 38 comps [2, 10] bk_good 19 generic True 589
+m 38 comps [12] bk_good 18 generic True 593
+m 36 comps [2, 10] bk_good 16 generic True 595
+m 35 comps [4, 8] bk_good 18 generic True 597
+m 37 comps [6, 6] bk_good 27 generic True 599
+m 50 comps [2, 2, 2, 2, 4] bk_good 1 generic True 603
+m 43 comps [2, 2, 2, 2, 4] bk_good 0 generic True 605
+m 42 comps [2, 2, 2, 2, 4] bk_good 1 generic True 608
+m 40 comps [2, 2, 2, 2, 4] bk_good 0 generic True 608
+m 42 comps [2, 2, 2, 6] bk_good 3 generic True 611
+m 34 comps [2, 2, 2, 6] bk_good 2 generic True 612
+m 36 comps [2, 2, 2, 6] bk_good 3 generic True 614
+m 39 comps [2, 2, 2, 6] bk_good 0 generic True 616
+m 35 comps [4, 8] bk_good 12 generic True 619
+m 37 comps [2, 10] bk_good 22 generic True 621
+m 47 comps [2, 2, 2, 2, 4] bk_good 2 generic True 623
+m 41 comps [2, 2, 2, 2, 4] bk_good 0 generic True 624
+m 37 comps [2, 10] bk_good 12 generic True 626
+m 37 comps [2, 10] bk_good 12 generic True 628
+m 37 comps [12] bk_good 25 generic True 631
+m 37 comps [2, 2, 4, 4] bk_good 2 generic True 633
+m 39 comps [2, 2, 2, 6] bk_good 3 generic True 636
+m 39 comps [2, 2, 8] bk_good 10 generic True 637
+m 47 comps [2, 2, 2, 6] bk_good 1 generic True 643
+m 39 comps [2, 2, 2, 2, 4] bk_good 0 generic True 644
+m 39 comps [4, 4, 4] bk_good 13 generic True 646
+m 32 comps [12] bk_good 17 generic True 647
+m 38 comps [4, 4, 4] bk_good 13 generic True 649
+m 36 comps [2, 2, 8] bk_good 11 generic True 651
+m 39 comps [4, 8] bk_good 15 generic True 655
+m 35 comps [2, 2, 8] bk_good 12 generic True 657
+m 39 comps [2, 10] bk_good 10 generic True 660
+m 32 comps [12] bk_good 26 generic True 661
+m 38 comps [2, 2, 2, 2, 4] bk_good 0 generic True 661
+m 38 comps [2, 10] bk_good 18 generic True 665
+m 34 comps [2, 10] bk_good 16 generic True 666
+m 40 comps [2, 2, 8] bk_good 5 generic True 668
+m 40 comps [2, 2, 2, 2, 4] bk_good 0 generic True 668
+m 44 comps [6, 6] bk_good 15 generic True 672
+m 40 comps [2, 2, 8] bk_good 4 generic True 678
+m 37 comps [12] bk_good 13 generic True 683
+m 40 comps [2, 10] bk_good 4 generic True 688
+m 48 comps [2, 2, 2, 2, 4] bk_good 2 generic True 691
+m 40 comps [2, 2, 2, 2, 4] bk_good 0 generic True 691
+m 39 comps [2, 10] bk_good 13 generic True 695
+m 41 comps [2, 2, 2, 2, 4] bk_good 1 generic True 697
+m 33 comps [2, 10] bk_good 16 generic True 698
+m 42 comps [2, 4, 6] bk_good 6 generic True 703
+m 37 comps [2, 10] bk_good 3 generic True 707
+m 30 comps [2, 2, 2, 6] bk_good 12 generic True 708
+m 44 comps [2, 2, 8] bk_good 4 generic True 712
+m 40 comps [2, 2, 2, 2, 4] bk_good 1 generic True 714
+m 34 comps [2, 10] bk_good 22 generic True 715
+m 41 comps [4, 8] bk_good 11 generic True 720
+m 42 comps [2, 2, 2, 6] bk_good 1 generic True 724
+m 39 comps [12] bk_good 20 generic True 727
+m 42 comps [2, 2, 4, 4] bk_good 4 generic True 730
+m 41 comps [2, 2, 2, 2, 4] bk_good 0 generic True 733
+m 40 comps [2, 2, 2, 6] bk_good 1 generic True 736
+m 36 comps [2, 4, 6] bk_good 3 generic True 738
+m 35 comps [2, 10] bk_good 17 generic True 740
+m 34 comps [12] bk_good 20 generic True 743
+m 45 comps [2, 2, 2, 6] bk_good 4 generic True 745
+m 35 comps [2, 2, 8] bk_good 10 generic True 748
+m 43 comps [2, 2, 2, 2, 4] bk_good 1 generic True 750
+m 39 comps [12] bk_good 19 generic True 753
+m 39 comps [2, 2, 2, 2, 4] bk_good 1 generic True 755
+m 41 comps [2, 2, 8] bk_good 2 generic True 759
+m 48 comps [2, 2, 2, 2, 4] bk_good 0 generic True 761
+m 39 comps [2, 10] bk_good 8 generic True 765
+m 41 comps [2, 2, 8] bk_good 4 generic True 768
+m 40 comps [2, 2, 4, 4] bk_good 5 generic True 771
+m 36 comps [4, 8] bk_good 19 generic True 776
+m 37 comps [4, 8] bk_good 19 generic True 778
+m 42 comps [2, 2, 2, 6] bk_good 1 generic True 782
+m 37 comps [12] bk_good 17 generic True 784
+m 36 comps [4, 8] bk_good 22 generic True 786
+m 36 comps [2, 2, 8] bk_good 10 generic True 787
+m 41 comps [2, 2, 4, 4] bk_good 4 generic True 789
+m 31 comps [12] bk_good 26 generic True 790
+m 37 comps [2, 10] bk_good 13 generic True 793
+m 36 comps [2, 2, 2, 2, 4] bk_good 0 generic True 794
+m 42 comps [2, 4, 6] bk_good 13 generic True 796
+m 45 comps [2, 2, 8] bk_good 5 generic True 800
+m 50 comps [2, 2, 2, 2, 4] bk_good 0 generic True 802
+m 47 comps [2, 2, 2, 2, 4] bk_good 1 generic True 804
+m 37 comps [2, 10] bk_good 18 generic True 806
+m 38 comps [2, 2, 8] bk_good 7 generic True 810
+m 40 comps [2, 2, 2, 6] bk_good 2 generic True 811
+m 36 comps [12] bk_good 16 generic True 814
+m 40 comps [2, 4, 6] bk_good 13 generic True 815
+m 41 comps [2, 4, 6] bk_good 12 generic True 817
+m 40 comps [2, 10] bk_good 22 generic True 822
+m 37 comps [2, 4, 6] bk_good 8 generic True 824
+m 32 comps [2, 2, 8] bk_good 10 generic True 828
+m 42 comps [2, 2, 8] bk_good 5 generic True 831
+m 39 comps [2, 2, 8] bk_good 6 generic True 834
+m 40 comps [2, 2, 2, 2, 4] bk_good 0 generic True 834
+m 41 comps [2, 10] bk_good 8 generic True 841
+m 38 comps [12] bk_good 19 generic True 847
+m 43 comps [2, 2, 4, 4] bk_good 0 generic True 850
+m 33 comps [12] bk_good 29 generic True 852
+m 46 comps [2, 2, 2, 6] bk_good 1 generic True 859
+m 38 comps [2, 10] bk_good 20 generic True 862
+m 31 comps [12] bk_good 26 generic True 863
+m 38 comps [2, 4, 6] bk_good 11 generic True 865
+m 40 comps [2, 4, 6] bk_good 6 generic True 868
+m 37 comps [2, 2, 8] bk_good 6 generic True 870
+m 39 comps [4, 8] bk_good 32 generic True 873
+m 41 comps [2, 2, 8] bk_good 1 generic True 877
+m 48 comps [2, 2, 2, 2, 4] bk_good 1 generic True 881
+m 46 comps [2, 2, 4, 4] bk_good 5 generic True 887
+m 36 comps [4, 8] bk_good 19 generic True 890
+m 40 comps [2, 4, 6] bk_good 10 generic True 891
+m 51 comps [2, 2, 2, 2, 4] bk_good 1 generic True 896
+m 40 comps [12] bk_good 9 generic True 904
+m 40 comps [12] bk_good 18 generic True 907
+m 43 comps [2, 2, 2, 2, 4] bk_good 0 generic True 907
+m 35 comps [2, 2, 8] bk_good 5 generic True 909
+m 34 comps [2, 2, 4, 4] bk_good 6 generic True 910
+m 32 comps [2, 10] bk_good 14 generic True 912
+m 37 comps [2, 10] bk_good 18 generic True 913
+m 33 comps [2, 10] bk_good 19 generic True 915
+m 38 comps [2, 2, 4, 4] bk_good 6 generic True 917
+m 37 comps [2, 10] bk_good 20 generic True 920
+m 38 comps [2, 2, 4, 4] bk_good 6 generic True 921
+m 35 comps [2, 2, 8] bk_good 6 generic True 926
+m 49 comps [2, 2, 2, 2, 4] bk_good 2 generic True 928
+m 44 comps [2, 2, 2, 6] bk_good 2 generic True 933
+m 30 comps [2, 10] bk_good 20 generic True 934
+m 32 comps [2, 10] bk_good 16 generic True 937
+m 46 comps [2, 2, 2, 6] bk_good 0 generic True 941
+m 40 comps [2, 10] bk_good 13 generic True 944
+m 42 comps [2, 10] bk_good 14 generic True 950
+m 37 comps [2, 10] bk_good 13 generic True 954
+m 39 comps [6, 6] bk_good 17 generic True 958
+m 42 comps [2, 2, 2, 6] bk_good 4 generic True 962
+m 32 comps [2, 2, 8] bk_good 11 generic True 963
+m 35 comps [2, 2, 2, 2, 4] bk_good 0 generic True 963
+m 35 comps [2, 4, 6] bk_good 11 generic True 965
+m 36 comps [2, 2, 8] bk_good 3 generic True 969
+m 41 comps [2, 2, 2, 2, 4] bk_good 1 generic True 971
+m 40 comps [4, 4, 4] bk_good 9 generic True 974
+m 33 comps [2, 2, 8] bk_good 9 generic True 976
+m 33 comps [12] bk_good 25 generic True 977
+m 35 comps [2, 2, 8] bk_good 6 generic True 979
+m 35 comps [12] bk_good 16 generic True 983
+m 45 comps [2, 2, 2, 2, 4] bk_good 1 generic True 988
+m 46 comps [2, 2, 4, 4] bk_good 1 generic True 993
+m 42 comps [2, 2, 4, 4] bk_good 3 generic True 995
+m 39 comps [12] bk_good 25 generic True 999
+m 37 comps [2, 10] bk_good 16 generic True 1001
+m 42 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1002
+m 39 comps [2, 2, 8] bk_good 6 generic True 1004
+m 35 comps [2, 2, 8] bk_good 11 generic True 1005
+m 39 comps [2, 4, 6] bk_good 8 generic True 1008
+m 35 comps [2, 10] bk_good 18 generic True 1011
+m 37 comps [12] bk_good 25 generic True 1014
+m 43 comps [2, 2, 2, 6] bk_good 1 generic True 1018
+m 41 comps [2, 4, 6] bk_good 7 generic True 1020
+m 43 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1024
+m 37 comps [2, 2, 4, 4] bk_good 7 generic True 1025
+m 45 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1027
+m 47 comps [2, 2, 4, 4] bk_good 1 generic True 1034
+m 36 comps [4, 8] bk_good 22 generic True 1039
+m 36 comps [2, 10] bk_good 21 generic True 1040
+m 47 comps [2, 2, 2, 6] bk_good 4 generic True 1042
+m 41 comps [2, 2, 8] bk_good 4 generic True 1046
+m 38 comps [2, 2, 2, 2, 4] bk_good 2 generic True 1047
+m 37 comps [2, 2, 4, 4] bk_good 5 generic True 1049
+m 40 comps [2, 4, 6] bk_good 12 generic True 1051
+m 45 comps [2, 4, 6] bk_good 7 generic True 1053
+m 34 comps [2, 2, 8] bk_good 8 generic True 1055
+m 36 comps [2, 2, 8] bk_good 5 generic True 1057
+m 34 comps [2, 4, 6] bk_good 18 generic True 1058
+m 38 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1059
+m 30 comps [2, 10] bk_good 22 generic True 1060
+m 37 comps [4, 8] bk_good 11 generic True 1062
+m 36 comps [2, 2, 8] bk_good 5 generic True 1064
+m 35 comps [2, 4, 6] bk_good 7 generic True 1066
+m 42 comps [2, 2, 2, 6] bk_good 4 generic True 1067
+m 39 comps [2, 2, 8] bk_good 4 generic True 1069
+m 36 comps [2, 10] bk_good 27 generic True 1072
+m 34 comps [6, 6] bk_good 16 generic True 1073
+m 40 comps [2, 2, 8] bk_good 5 generic True 1077
+m 38 comps [2, 10] bk_good 16 generic True 1079
+m 37 comps [2, 4, 6] bk_good 9 generic True 1080
+m 36 comps [2, 10] bk_good 21 generic True 1082
+m 37 comps [2, 2, 4, 4] bk_good 7 generic True 1083
+m 37 comps [4, 8] bk_good 14 generic True 1085
+m 34 comps [2, 4, 6] bk_good 8 generic True 1086
+m 39 comps [2, 2, 4, 4] bk_good 1 generic True 1089
+m 35 comps [2, 10] bk_good 12 generic True 1092
+m 45 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1094
+m 32 comps [2, 10] bk_good 24 generic True 1095
+m 40 comps [4, 8] bk_good 12 generic True 1099
+m 38 comps [2, 10] bk_good 14 generic True 1102
+m 39 comps [2, 2, 4, 4] bk_good 2 generic True 1104
+m 38 comps [2, 2, 8] bk_good 4 generic True 1106
+m 41 comps [2, 2, 2, 6] bk_good 6 generic True 1108
+m 35 comps [2, 4, 6] bk_good 15 generic True 1110
+m 35 comps [2, 2, 8] bk_good 6 generic True 1111
+m 39 comps [4, 8] bk_good 16 generic True 1113
+m 48 comps [2, 2, 8] bk_good 3 generic True 1118
+m 41 comps [2, 10] bk_good 7 generic True 1122
+m 36 comps [2, 2, 4, 4] bk_good 4 generic True 1124
+m 44 comps [2, 2, 8] bk_good 7 generic True 1128
+m 43 comps [2, 10] bk_good 13 generic True 1134
+m 42 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1134
+m 39 comps [2, 2, 8] bk_good 4 generic True 1137
+m 33 comps [2, 4, 6] bk_good 13 generic True 1138
+m 46 comps [2, 2, 4, 4] bk_good 0 generic True 1142
+m 41 comps [2, 10] bk_good 11 generic True 1147
+m 29 comps [12] bk_good 11 generic True 1148
+m 41 comps [2, 2, 2, 6] bk_good 1 generic True 1151
+m 34 comps [2, 2, 8] bk_good 7 generic True 1152
+m 51 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1158
+m 41 comps [2, 2, 2, 2, 4] bk_good 2 generic True 1159
+m 37 comps [12] bk_good 20 generic True 1163
+m 39 comps [2, 4, 6] bk_good 9 generic True 1166
+m 45 comps [2, 2, 2, 2, 4] bk_good 2 generic True 1168
+m 50 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1173
+m 44 comps [2, 4, 6] bk_good 8 generic True 1179
+m 33 comps [2, 10] bk_good 24 generic True 1181
+m 39 comps [2, 4, 6] bk_good 11 generic True 1184
+m 37 comps [2, 2, 8] bk_good 8 generic True 1185
+m 44 comps [2, 2, 8] bk_good 2 generic True 1192
+m 32 comps [2, 10] bk_good 15 generic True 1193
+m 38 comps [2, 2, 2, 6] bk_good 1 generic True 1195
+m 46 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1195
+m 38 comps [2, 2, 4, 4] bk_good 5 generic True 1198
+m 39 comps [2, 10] bk_good 10 generic True 1201
+m 38 comps [12] bk_good 19 generic True 1204
+m 36 comps [2, 4, 6] bk_good 12 generic True 1205
+m 44 comps [2, 2, 2, 6] bk_good 1 generic True 1208
+m 48 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1210
+m 45 comps [2, 4, 6] bk_good 6 generic True 1215
+m 46 comps [2, 2, 4, 4] bk_good 6 generic True 1218
+m 44 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1219
+m 44 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1220
+m 42 comps [2, 2, 8] bk_good 7 generic True 1223
+m 43 comps [2, 10] bk_good 15 generic True 1227
+m 41 comps [2, 10] bk_good 10 generic True 1230
+m 35 comps [12] bk_good 21 generic True 1233
+m 56 comps [2, 2, 2, 2, 4] bk_good 2 generic True 1236
+m 40 comps [2, 2, 8] bk_good 15 generic True 1238
+m 37 comps [2, 10] bk_good 15 generic True 1241
+m 35 comps [2, 2, 8] bk_good 10 generic True 1242
+m 40 comps [2, 2, 2, 6] bk_good 3 generic True 1247
+m 41 comps [2, 4, 6] bk_good 10 generic True 1252
+m 42 comps [2, 2, 2, 6] bk_good 2 generic True 1255
+m 48 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1259
+m 37 comps [6, 6] bk_good 21 generic True 1261
+m 38 comps [2, 10] bk_good 16 generic True 1263
+m 30 comps [12] bk_good 21 generic True 1264
+m 38 comps [2, 2, 4, 4] bk_good 10 generic True 1266
+m 47 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1268
+m 40 comps [2, 2, 8] bk_good 4 generic True 1275
+m 35 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1276
+m 40 comps [2, 4, 6] bk_good 9 generic True 1278
+m 36 comps [2, 10] bk_good 8 generic True 1281
+m 41 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1282
+m 40 comps [2, 2, 2, 6] bk_good 1 generic True 1284
+m 40 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1285
+m 31 comps [12] bk_good 32 generic True 1287
+m 41 comps [2, 2, 4, 4] bk_good 4 generic True 1288
+m 35 comps [2, 2, 8] bk_good 6 generic True 1290
+m 33 comps [12] bk_good 35 generic True 1291
+m 32 comps [2, 10] bk_good 21 generic True 1292
+m 41 comps [2, 4, 6] bk_good 7 generic True 1297
+m 47 comps [2, 2, 4, 4] bk_good 6 generic True 1300
+m 36 comps [2, 10] bk_good 12 generic True 1301
+m 33 comps [2, 10] bk_good 22 generic True 1303
+m 40 comps [2, 10] bk_good 12 generic True 1306
+m 42 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1307
+m 37 comps [2, 2, 8] bk_good 5 generic True 1310
+m 38 comps [12] bk_good 14 generic True 1314
+m 41 comps [2, 4, 6] bk_good 10 generic True 1318
+m 35 comps [2, 2, 8] bk_good 9 generic True 1319
+m 47 comps [2, 2, 2, 6] bk_good 1 generic True 1323
+m 37 comps [2, 2, 8] bk_good 11 generic True 1325
+m 36 comps [2, 10] bk_good 8 generic True 1328
+m 34 comps [12] bk_good 17 generic True 1330
+m 39 comps [2, 2, 8] bk_good 6 generic True 1332
+m 40 comps [2, 2, 4, 4] bk_good 3 generic True 1334
+m 39 comps [2, 4, 6] bk_good 11 generic True 1335
+m 39 comps [2, 2, 2, 6] bk_good 0 generic True 1338
+m 39 comps [2, 2, 4, 4] bk_good 1 generic True 1341
+m 39 comps [2, 4, 6] bk_good 9 generic True 1343
+m 40 comps [4, 8] bk_good 20 generic True 1345
+m 36 comps [12] bk_good 20 generic True 1347
+m 39 comps [2, 2, 8] bk_good 3 generic True 1350
+m 38 comps [2, 2, 8] bk_good 8 generic True 1352
+m 35 comps [12] bk_good 17 generic True 1355
+m 40 comps [12] bk_good 24 generic True 1360
+m 40 comps [2, 10] bk_good 22 generic True 1363
+m 41 comps [2, 2, 4, 4] bk_good 3 generic True 1366
+m 39 comps [2, 2, 8] bk_good 8 generic True 1370
+m 48 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1374
+m 44 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1376
+m 38 comps [2, 2, 8] bk_good 9 generic True 1378
+m 43 comps [2, 2, 2, 6] bk_good 2 generic True 1385
+m 41 comps [2, 4, 6] bk_good 4 generic True 1390
+m 47 comps [2, 2, 2, 6] bk_good 1 generic True 1394
+m 33 comps [2, 10] bk_good 15 generic True 1395
+m 47 comps [2, 2, 2, 6] bk_good 2 generic True 1401
+m 37 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1402
+m 39 comps [2, 10] bk_good 10 generic True 1405
+m 39 comps [2, 4, 6] bk_good 16 generic True 1407
+m 46 comps [2, 2, 2, 6] bk_good 2 generic True 1409
+m 37 comps [2, 10] bk_good 25 generic True 1411
+m 51 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1416
+m 39 comps [2, 2, 2, 6] bk_good 3 generic True 1419
+m 40 comps [4, 4, 4] bk_good 22 generic True 1421
+m 50 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1426
+m 34 comps [12] bk_good 23 generic True 1428
+m 37 comps [12] bk_good 21 generic True 1430
+m 38 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1431
+m 31 comps [2, 10] bk_good 11 generic True 1433
+m 38 comps [2, 10] bk_good 15 generic True 1434
+m 35 comps [12] bk_good 21 generic True 1437
+m 43 comps [2, 2, 8] bk_good 6 generic True 1439
+m 37 comps [6, 6] bk_good 17 generic True 1443
+m 41 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1444
+m 38 comps [2, 2, 8] bk_good 3 generic True 1447
+m 38 comps [2, 2, 8] bk_good 5 generic True 1448
+m 47 comps [2, 2, 2, 2, 4] bk_good 2 generic True 1452
+m 35 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1452
+m 43 comps [2, 2, 2, 6] bk_good 0 generic True 1453
+m 40 comps [4, 8] bk_good 13 generic True 1458
+m 39 comps [12] bk_good 16 generic True 1459
+m 37 comps [2, 2, 8] bk_good 7 generic True 1461
+m 36 comps [2, 10] bk_good 16 generic True 1464
+m 42 comps [2, 10] bk_good 21 generic True 1468
+m 38 comps [2, 2, 8] bk_good 4 generic True 1471
+m 38 comps [2, 4, 6] bk_good 15 generic True 1474
+m 42 comps [2, 2, 2, 6] bk_good 0 generic True 1475
+m 39 comps [2, 2, 8] bk_good 4 generic True 1479
+m 38 comps [2, 10] bk_good 13 generic True 1483
+m 37 comps [12] bk_good 26 generic True 1486
+m 43 comps [2, 10] bk_good 6 generic True 1489
+m 37 comps [12] bk_good 14 generic True 1494
+m 47 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1494
+m 32 comps [2, 10] bk_good 19 generic True 1495
+m 36 comps [2, 10] bk_good 11 generic True 1496
+m 37 comps [2, 2, 4, 4] bk_good 6 generic True 1498
+m 38 comps [2, 2, 2, 2, 4] bk_good 0 generic True 1498
+m 49 comps [2, 2, 2, 2, 4] bk_good 1 generic True 1500

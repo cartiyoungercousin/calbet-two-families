@@ -1,0 +1,2 @@
+{"solver": "propE", "families": 349, "certified": 348, "e2e_fail": 0}
+FAIL {'ok': False, 'tries': 30060, 'sec': 30.04, 'name': 'stress_near_sample.jsonl#347', 'a': 6, 'b': 6, 'm': 48, 'X': 12, 'U': 4}

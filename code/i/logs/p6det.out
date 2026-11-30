@@ -1,0 +1,12 @@
+('free', "split family not n'+1 with U=X'", -1, False) 17520
+('free', "split family not n'+1 with U=X'", 0, False) 672
+('free', 'P with o empty') 9540
+('free', 'det H(h_K+eps g) != 0', True) 9540
+('free', 'families with such P') 9540
+('free', 'families') 26319
+('free', 'split family LemmaN generic', True) 888
+('sat', 'P with o empty') 1
+('sat', 'det H(h_K+eps g) != 0', True) 1
+('sat', 'families with such P') 1
+('sat', 'families') 8018
+('sat', 'split family LemmaN generic', True) 2

@@ -1,0 +1,136 @@
+{"file": "fams_a4_b5_N9.json", "idx": 0, "m": 11, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "fams_a4_b5_N9.json", "idx": 1, "m": 12, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "fams_a4_b5_N9.json", "idx": 2, "m": 11, "used": 9, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "fams_a4_b5_N9.json", "idx": 3, "m": 11, "used": 9, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "fams_a4_b5_N9.json", "idx": 4, "m": 11, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "fams_a4_b5_N9.json", "idx": 5, "m": 11, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "fams_a4_b5_N9.json", "idx": 6, "m": 11, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "fams_a4_b5_N9.json", "idx": 7, "m": 12, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "fams_a4_b5_N9.json", "idx": 8, "m": 11, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "fams_a4_b5_N9.json", "idx": 9, "m": 12, "used": 9, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 0, "m": 11, "used": 7, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 1, "m": 8, "used": 6, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 2, "m": 10, "used": 7, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 3, "m": 10, "used": 7, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 4, "m": 9, "used": 7, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 5, "m": 14, "used": 6, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 6, "m": 10, "used": 6, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 7, "m": 14, "used": 6, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 8, "m": 14, "used": 6, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 9, "m": 14, "used": 6, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 10, "m": 10, "used": 6, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 11, "m": 10, "used": 7, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 12, "m": 10, "used": 6, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 13, "m": 14, "used": 6, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 14, "m": 8, "used": 6, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 15, "m": 14, "used": 6, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 16, "m": 9, "used": 6, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 17, "m": 14, "used": 6, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 18, "m": 14, "used": 6, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 19, "m": 14, "used": 6, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 0, "m": 6, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 1, "m": 5, "used": 8, "ncls": 4, "unique": 7, "nonunique": 3, "unk": 0, "ex": [[1, 3, 2], [3, 1, 2]]}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 2, "m": 7, "used": 7, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 3, "m": 5, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 4, "m": 6, "used": 8, "ncls": 5, "unique": 9, "nonunique": 1, "unk": 0, "ex": [[0, 0, 0], [1, 3, 3], [3, 1, 1]]}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 5, "m": 6, "used": 8, "ncls": 4, "unique": 4, "nonunique": 6, "unk": 0, "ex": [[2, 5, 0], [5, 2, 0]]}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 6, "m": 6, "used": 7, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 7, "m": 5, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 8, "m": 5, "used": 7, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 9, "m": 5, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 10, "m": 7, "used": 7, "ncls": 5, "unique": 9, "nonunique": 1, "unk": 0, "ex": [[1, 6, 2], [6, 1, 0]]}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 11, "m": 5, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 12, "m": 5, "used": 7, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 13, "m": 7, "used": 7, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 14, "m": 4, "used": 8, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 15, "m": 5, "used": 8, "ncls": 4, "unique": 7, "nonunique": 3, "unk": 0, "ex": [[0, 4, 0], [4, 0, 0]]}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 16, "m": 5, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 17, "m": 5, "used": 7, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 18, "m": 6, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 19, "m": 5, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 20, "m": 6, "used": 8, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 21, "m": 5, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 22, "m": 6, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 23, "m": 7, "used": 7, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 24, "m": 5, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 25, "m": 6, "used": 7, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 26, "m": 6, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 27, "m": 6, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 28, "m": 5, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 29, "m": 6, "used": 7, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 0, "m": 5, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 1, "m": 4, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 2, "m": 5, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 3, "m": 6, "used": 7, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 4, "m": 5, "used": 9, "ncls": 5, "unique": 8, "nonunique": 2, "unk": 0, "ex": [[1, 3, 3], [3, 1, 0]]}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 5, "m": 5, "used": 9, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 6, "m": 6, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 7, "m": 4, "used": 9, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 8, "m": 6, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 9, "m": 6, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 10, "m": 5, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 11, "m": 5, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 12, "m": 4, "used": 9, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 13, "m": 6, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 14, "m": 5, "used": 9, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 15, "m": 6, "used": 9, "ncls": 4, "unique": 9, "nonunique": 1, "unk": 0, "ex": [[0, 5, 0], [5, 0, 3]]}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 16, "m": 5, "used": 9, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 17, "m": 6, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 18, "m": 5, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 19, "m": 6, "used": 8, "ncls": 4, "unique": 9, "nonunique": 1, "unk": 0, "ex": [[0, 1, 1], [1, 0, 0]]}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 20, "m": 5, "used": 9, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 21, "m": 6, "used": 7, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 22, "m": 5, "used": 9, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 23, "m": 5, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 24, "m": 4, "used": 9, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 25, "m": 6, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 26, "m": 5, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 27, "m": 4, "used": 9, "ncls": 4, "unique": 7, "nonunique": 3, "unk": 0, "ex": [[0, 3, 0], [3, 0, 2]]}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 28, "m": 5, "used": 9, "ncls": 5, "unique": 4, "nonunique": 6, "unk": 0, "ex": [[2, 4, 2], [4, 2, 3]]}
+{"file": "greedy_a4_b4_N9_s12_e0.json", "idx": 29, "m": 4, "used": 9, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 0, "m": 7, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 1, "m": 8, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 2, "m": 11, "used": 8, "ncls": 9, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 3, "m": 9, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 4, "m": 9, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 5, "m": 10, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 6, "m": 9, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 7, "m": 7, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 8, "m": 9, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 9, "m": 9, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 10, "m": 9, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 11, "m": 10, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 12, "m": 8, "used": 8, "ncls": 8, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 13, "m": 9, "used": 8, "ncls": 8, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 14, "m": 9, "used": 8, "ncls": 6, "unique": 7, "nonunique": 3, "unk": 0, "ex": [[4, 8, 0], [8, 4, 2]]}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 15, "m": 9, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 16, "m": 9, "used": 8, "ncls": 7, "unique": 6, "nonunique": 4, "unk": 0, "ex": [[0, 8, 4], [8, 0, 3]]}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 17, "m": 8, "used": 8, "ncls": 7, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 18, "m": 11, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s16_e0.json", "idx": 19, "m": 10, "used": 8, "ncls": 8, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 0, "m": 13, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 1, "m": 19, "used": 7, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 2, "m": 15, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 3, "m": 16, "used": 7, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 4, "m": 16, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 5, "m": 16, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 6, "m": 14, "used": 7, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 7, "m": 15, "used": 7, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 8, "m": 14, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 9, "m": 18, "used": 7, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 10, "m": 12, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 11, "m": 16, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 12, "m": 12, "used": 7, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 13, "m": 15, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 14, "m": 16, "used": 8, "ncls": 4, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 15, "m": 15, "used": 8, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 16, "m": 14, "used": 7, "ncls": 5, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 17, "m": 14, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 18, "m": 14, "used": 8, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 19, "m": 16, "used": 7, "ncls": 6, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "nr_a4_b4_N7_m11.json", "idx": 0, "m": 11, "used": 7, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "nr_a4_b4_N8_m11.json", "idx": 0, "m": 11, "used": 7, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "nr_a4_b4_N9_m11.json", "idx": 0, "m": 11, "used": 7, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "sa_a4_b4_N7_m11_s2.json", "idx": 0, "m": 11, "used": 7, "ncls": 3, "unique": 10, "nonunique": 0, "unk": 0, "ex": null}
+{"file": "cyc_a5_b5_N10_m3_L3.json", "idx": 0, "m": 3, "used": 10, "ncls": 3, "unique": 0, "nonunique": 10, "unk": 0, "ex": [[0, 2, 0], [1, 0, 2], [2, 1, 1]]}
+{"file": "cyc_a5_b5_N9_m3_L3.json", "idx": 0, "m": 3, "used": 9, "ncls": 3, "unique": 0, "nonunique": 10, "unk": 0, "ex": [[0, 2, 0], [1, 0, 2], [2, 1, 1]]}

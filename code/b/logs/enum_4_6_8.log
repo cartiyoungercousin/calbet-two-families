@@ -1,0 +1,5 @@
+{"cls": 1, "sol": 1, "Tdeg": [1, 2, 6, 7, 8, 8, 11, 11], "distinctT": 5}
+{"cls": 2, "sol": 2, "Tdeg": [1, 2, 6, 7, 9, 9, 10, 10], "distinctT": 5}
+{"cls": 3, "sol": 3, "Tdeg": [1, 2, 6, 7, 9, 9, 10, 10], "distinctT": 5}
+{"cls": 4, "sol": 4, "Tdeg": [1, 2, 6, 7, 8, 8, 11, 11], "distinctT": 5}
+{"cls": 5, "sol": 5, "Tdeg": [1, 2, 6, 7, 9, 9, 10, 10], "distinctT": 5}

@@ -1,0 +1,20 @@
+exhaustive (3,4,6) PM, U = X families: 136
+{'exh346pm': {'fams': 136, 'detV_ok': 136, 'lemma1_bad': 0, 'det_nonzero': 136}}
+{"exh346pm": {"fams": 136, "detV_ok": 136, "lemma1_bad": 0, "det_nonzero": 136}, "rand_3_4_pm": {"fams": 2, "detV_ok": 2, "lemma1_bad": 0, "det_nonzero": 2}, "rand_4_5_pm": {"fams": 13, "detV_ok": 13, "lemma1_bad": 0, "det_nonzero": 13}, "rand_5_6_pm": {"fams": 5, "detV_ok": 5, "lemma1_bad": 0, "det_nonzero": 5}, "rand_5_6_random": {"fams": 1, "detV_ok": 1, "lemma1_bad": 0, "det_nonzero": 1}, "rand_4_4_random": {"fams": 1, "detV_ok": 1, "lemma1_bad": 0, "det_nonzero": 1}, "rand_5_5_random": {"fams": 5, "detV_ok": 5, "lemma1_bad": 0, "det_nonzero": 5}, "rand_3_5_random": {"fams": 2, "detV_ok": 2, "lemma1_bad": 0, "det_nonzero": 2}, "rand_4_7_pm": {"fams": 13, "detV_ok": 13, "lemma1_bad": 0, "det_nonzero": 13}, "rand_4_7_random": {"fams": 4, "detV_ok": 4, "lemma1_bad": 0, "det_nonzero": 4}}
+exh346pm {'fams': 136, 'detV_ok': 136, 'lemma1_bad': 0, 'det_nonzero': 136}
+rand_3_4_pm {'fams': 2, 'detV_ok': 2, 'lemma1_bad': 0, 'det_nonzero': 2}
+rand_4_5_pm {'fams': 13, 'detV_ok': 13, 'lemma1_bad': 0, 'det_nonzero': 13}
+rand_5_6_pm {'fams': 5, 'detV_ok': 5, 'lemma1_bad': 0, 'det_nonzero': 5}
+rand_5_6_random {'fams': 1, 'detV_ok': 1, 'lemma1_bad': 0, 'det_nonzero': 1}
+rand_4_4_random {'fams': 1, 'detV_ok': 1, 'lemma1_bad': 0, 'det_nonzero': 1}
+rand_5_5_random {'fams': 5, 'detV_ok': 5, 'lemma1_bad': 0, 'det_nonzero': 5}
+rand_3_5_random {'fams': 2, 'detV_ok': 2, 'lemma1_bad': 0, 'det_nonzero': 2}
+rand_4_7_pm {'fams': 13, 'detV_ok': 13, 'lemma1_bad': 0, 'det_nonzero': 13}
+rand_4_7_random {'fams': 4, 'detV_ok': 4, 'lemma1_bad': 0, 'det_nonzero': 4}
+sat_sample {'fams': 41, 'detV_ok': 41, 'lemma1_bad': 0, 'det_nonzero': 41}
+n1cex {'fams': 4, 'detV_ok': 4, 'lemma1_bad': 0, 'det_nonzero': 4}
+secs 6
+g/data/adv_odd.jsonl fams 50 detV_ok 50 lemma1_bad 0 det_nonzero 50
+g/data/adv_even.jsonl fams 50 detV_ok 50 lemma1_bad 0 det_nonzero 50
+g/data/adv_pm_only.jsonl fams 50 detV_ok 50 lemma1_bad 0 det_nonzero 50
+i/data/new_sat.jsonl fams 50 detV_ok 50 lemma1_bad 0 det_nonzero 50

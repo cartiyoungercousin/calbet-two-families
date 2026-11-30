@@ -1,0 +1,7 @@
+  survivor-type certificate g1#11 gen_5_5_10_s102_12 A ok
+  survivor-type certificate g2#14 gen_5_5_10_s300_15 A ok
+  survivor-type certificate sv#0 gen_5_5_10_s102_12 A ok
+  survivor-type certificate sv#2 gen_5_5_10_s300_15 A ok
+stored J3 certificates: {'ok': 26} name matches 26
+random: {"fams": 24191, "tries": 542388, "acyclic": 146291, "ok": 146291, "ok_big_withJ": 128346, "fail": {}}
+secs 140

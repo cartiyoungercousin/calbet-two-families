@@ -1,0 +1,60 @@
+{"file": "fams_a4_b4_N8.json", "idx": 0, "m": 9, "cores": [[false, 2, 2, true, 1, 7], [true, 5, 3, false, 0, 4], [false, 2, 2, true, 1, 7]]}
+{"file": "fams_a4_b4_N8.json", "idx": 1, "m": 9, "cores": [[false, 1, 3, true, 1, 8], [true, 5, 3, true, 1, 4], [false, 3, 3, true, 1, 6]]}
+{"file": "fams_a4_b4_N8.json", "idx": 2, "m": 9, "cores": [[false, 2, 2, true, 2, 7], [true, 2, 3, true, 1, 7], [false, 1, 2, true, 2, 8], [true, 3, 4, false, 0, 6], [true, 1, 3, true, 1, 8]]}
+{"file": "fams_a4_b4_N8.json", "idx": 3, "m": 9, "cores": [[true, 7, 3, false, 0, 2], [false, 1, 2, true, 1, 8], [false, 1, 2, true, 1, 8]]}
+{"file": "fams_a4_b4_N8.json", "idx": 4, "m": 8, "cores": [[true, 2, 3, true, 1, 6], [false, 1, 2, true, 2, 7], [false, 2, 2, true, 2, 6], [true, 2, 4, false, 0, 6], [true, 1, 3, true, 1, 7]]}
+{"file": "fams_a4_b4_N8.json", "idx": 5, "m": 9, "cores": [[true, 5, 3, false, 0, 4], [false, 1, 2, true, 1, 8], [false, 2, 2, true, 1, 7], [false, 1, 2, true, 1, 8]]}
+{"file": "fams_a4_b4_N8.json", "idx": 6, "m": 9, "cores": [[true, 7, 3, false, 0, 2], [false, 1, 2, true, 1, 8], [false, 1, 2, true, 1, 8]]}
+{"file": "fams_a4_b4_N8.json", "idx": 9, "m": 8, "cores": [[true, 6, 3, false, 0, 2], [false, 1, 2, true, 1, 7], [false, 1, 2, true, 1, 7]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 0, "m": 10, "cores": [[true, 9, 3, true, 1, 1], [true, 1, 3, true, 1, 9]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 1, "m": 7, "cores": [[true, 6, 3, true, 1, 1], [false, 1, 2, true, 2, 6]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 2, "m": 8, "cores": [[true, 6, 4, false, 0, 2], [false, 1, 2, true, 2, 7], [true, 1, 3, true, 1, 7]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 4, "m": 8, "cores": [[true, 6, 5, false, 0, 2], [true, 2, 3, true, 2, 6]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 5, "m": 10, "cores": [[true, 9, 3, false, 0, 1], [false, 1, 2, true, 1, 9]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 6, "m": 8, "cores": [[true, 7, 3, true, 1, 1], [false, 1, 2, true, 2, 7]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 7, "m": 11, "cores": [[true, 9, 3, false, 0, 2], [false, 1, 2, true, 1, 10], [false, 1, 2, true, 1, 10]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 9, "m": 10, "cores": [[true, 9, 3, true, 1, 1], [true, 1, 3, true, 1, 9]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 14, "m": 8, "cores": [[true, 6, 5, false, 0, 2], [true, 2, 3, true, 2, 6]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 16, "m": 7, "cores": [[true, 6, 4, true, 1, 1], [true, 1, 3, true, 2, 6]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 17, "m": 8, "cores": [[true, 6, 3, false, 0, 2], [true, 2, 3, false, 0, 6]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 18, "m": 7, "cores": [[true, 5, 3, true, 1, 2], [false, 1, 3, true, 1, 6], [true, 1, 4, false, 0, 6]]}
+{"file": "greedy_a4_b4_N8_s24_e10.json", "idx": 19, "m": 8, "cores": [[true, 7, 2, true, 1, 1], [false, 1, 2, true, 1, 7]]}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 0, "m": 11, "cores": [[true, 9, 3, false, 0, 2], [false, 1, 2, true, 1, 10], [false, 1, 2, true, 1, 10]]}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 2, "m": 10, "cores": [[true, 9, 3, false, 0, 1], [false, 1, 2, true, 1, 9]]}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 3, "m": 10, "cores": [[true, 9, 3, false, 0, 1], [false, 1, 2, true, 1, 9]]}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 4, "m": 9, "cores": [[true, 7, 3, true, 1, 2], [true, 2, 3, true, 1, 7]]}
+{"file": "greedy_a4_b4_N7_s23_e8.json", "idx": 11, "m": 10, "cores": [[true, 9, 3, false, 0, 1], [false, 1, 2, true, 1, 9]]}
+{"file": "nr_a4_b4_N7_m11.json", "idx": 0, "m": 11, "cores": [[true, 9, 3, false, 0, 2], [false, 1, 2, true, 1, 10], [false, 1, 2, true, 1, 10]]}
+{"file": "sa_a4_b4_N7_m11_s2.json", "idx": 0, "m": 11, "cores": [[true, 9, 3, false, 0, 2], [false, 1, 2, true, 1, 10], [false, 1, 2, true, 1, 10]]}
+{"file": "cyc_a4_b4_N8_m3_L3.json", "idx": 0, "m": 3, "cores": [[true, 1, 3, false, 0, 2], [true, 1, 1, true, 2, 2], [true, 1, 3, false, 0, 2]]}
+{"file": "cyc_a5_b5_N9_m3_L3.json", "idx": 0, "m": 3, "cores": [[true, 1, 1, true, 2, 2], [true, 1, 3, false, 0, 2], [true, 1, 3, false, 0, 2]]}
+{"file": "tout_a4_b4_N7_t1_m10.json", "idx": 0, "m": 10, "cores": [[true, 9, 3, true, 1, 1], [true, 1, 3, true, 1, 9]]}
+{"file": "tout_a4_b4_N7_t2_m11.json", "idx": 0, "m": 11, "cores": [[true, 9, 3, false, 0, 2], [false, 1, 2, true, 1, 10], [false, 1, 2, true, 1, 10]]}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 3, "m": 43, "cores": [[true, 42, 4, false, 0, 1], [false, 1, 3, true, 1, 42]]}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 5, "m": 36, "cores": [[true, 35, 5, false, 0, 1], [true, 1, 4, true, 1, 35]]}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 7, "m": 44, "cores": [[true, 42, 4, false, 0, 2], [false, 1, 3, true, 1, 43], [false, 1, 3, true, 1, 43]]}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 10, "m": 35, "cores": [[true, 32, 6, false, 0, 3], [true, 1, 4, true, 2, 34], [true, 1, 4, true, 2, 34], [true, 1, 4, true, 2, 34]]}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 13, "m": 44, "cores": [[true, 42, 4, false, 0, 2], [false, 1, 3, true, 1, 43], [false, 1, 3, true, 1, 43]]}
+{"file": "fams_a5_b5_N9.json", "idx": 0, "m": 23, "cores": [[false, 3, 3, true, 1, 20], [false, 3, 3, true, 1, 20], [false, 3, 3, true, 1, 20], [false, 1, 3, true, 1, 22], [false, 1, 3, true, 1, 22], [true, 7, 4, false, 0, 16], [false, 1, 3, true, 1, 22], [false, 2, 3, true, 1, 21], [false, 2, 3, true, 1, 21]]}
+{"file": "fams_a5_b5_N9.json", "idx": 1, "m": 23, "cores": [[false, 3, 8, true, 2, 20], [true, 7, 8, true, 2, 16], [true, 5, 7, true, 3, 18], [true, 4, 8, true, 2, 19], [true, 2, 9, true, 1, 21], [true, 1, 7, true, 3, 22], [true, 1, 8, true, 2, 22]]}
+{"file": "fams_a5_b5_N9.json", "idx": 2, "m": 27, "cores": [[true, 2, 4, true, 2, 25], [true, 25, 6, false, 0, 2]]}
+{"file": "fams_a5_b5_N9.json", "idx": 3, "m": 23, "cores": [[true, 1, 4, true, 2, 22], [true, 6, 4, true, 2, 17], [false, 4, 5, true, 1, 19], [false, 3, 5, true, 1, 20], [true, 2, 6, false, 0, 21], [true, 5, 4, true, 2, 18], [true, 2, 4, true, 2, 21]]}
+{"file": "fams_a5_b5_N9.json", "idx": 4, "m": 23, "cores": [[true, 5, 4, true, 2, 18], [false, 3, 3, true, 3, 20], [false, 4, 5, true, 1, 19], [true, 5, 5, true, 1, 18], [false, 2, 5, true, 1, 21], [true, 3, 6, false, 0, 20], [true, 1, 4, true, 2, 22]]}
+{"file": "fams_a5_b5_N9.json", "idx": 5, "m": 27, "cores": [[true, 9, 5, true, 3, 18], [true, 11, 5, true, 3, 16], [false, 1, 7, true, 1, 26], [true, 1, 7, true, 1, 26], [false, 3, 6, true, 2, 24], [true, 1, 6, true, 2, 26], [false, 1, 6, true, 2, 26]]}
+{"file": "fams_a5_b5_N9.json", "idx": 6, "m": 26, "cores": [[true, 1, 4, true, 1, 25], [false, 3, 3, true, 2, 23], [true, 6, 5, false, 0, 20], [false, 2, 4, true, 1, 24], [true, 8, 4, true, 1, 18], [false, 5, 3, true, 2, 21], [false, 1, 4, true, 1, 25]]}
+{"file": "fams_a5_b5_N9.json", "idx": 7, "m": 21, "cores": [[false, 6, 5, true, 2, 15], [false, 6, 6, true, 1, 15], [true, 3, 5, true, 2, 18], [true, 1, 6, true, 1, 20], [true, 5, 5, true, 2, 16]]}
+{"file": "fams_a5_b5_N9.json", "idx": 8, "m": 23, "cores": [[true, 4, 5, true, 2, 19], [true, 5, 5, true, 2, 18], [true, 6, 5, true, 2, 17], [false, 2, 6, true, 1, 21], [true, 2, 5, true, 2, 21], [false, 2, 5, true, 2, 21], [false, 1, 6, true, 1, 22], [false, 1, 6, true, 1, 22]]}
+{"file": "fams_a5_b5_N9.json", "idx": 9, "m": 25, "cores": [[true, 13, 6, true, 1, 12], [true, 1, 6, true, 1, 24], [true, 4, 5, true, 2, 21], [false, 4, 5, true, 2, 21], [false, 2, 4, true, 3, 23], [true, 1, 6, true, 1, 24]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 0, "m": 13, "cores": [[true, 11, 3, true, 2, 2], [false, 1, 4, true, 1, 12], [true, 1, 4, true, 1, 12]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 2, "m": 15, "cores": [[true, 13, 4, true, 1, 2], [true, 2, 4, true, 1, 13]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 4, "m": 16, "cores": [[true, 15, 4, true, 1, 1], [true, 1, 4, true, 1, 15]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 5, "m": 16, "cores": [[true, 14, 4, false, 0, 2], [true, 1, 3, true, 1, 15], [false, 1, 3, true, 1, 15]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 8, "m": 14, "cores": [[true, 12, 4, true, 1, 2], [false, 1, 3, true, 2, 13], [true, 1, 4, true, 1, 13]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 10, "m": 12, "cores": [[true, 10, 5, true, 1, 2], [true, 2, 4, true, 2, 10]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 11, "m": 16, "cores": [[true, 14, 3, true, 1, 2], [true, 1, 3, true, 1, 15], [false, 1, 2, true, 2, 15]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 13, "m": 15, "cores": [[true, 13, 4, false, 0, 2], [true, 1, 3, true, 1, 14], [true, 1, 3, true, 1, 14]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 14, "m": 16, "cores": [[true, 15, 4, false, 0, 1], [true, 1, 3, true, 1, 15]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 15, "m": 15, "cores": [[true, 10, 5, false, 0, 5], [true, 1, 3, true, 2, 14], [true, 3, 3, true, 2, 12], [false, 1, 4, true, 1, 14]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 17, "m": 14, "cores": [[true, 13, 6, false, 0, 1], [true, 1, 4, true, 2, 13]]}
+{"file": "greedy_a4_b5_N8_s25_e12.json", "idx": 18, "m": 14, "cores": [[true, 13, 6, false, 0, 1], [true, 1, 4, true, 2, 13]]}
+STATS {'fams': 59, 'some_core_ok': 59, 'some_core_anyok': 59, 'all_cores_ok': 20, 'maxTin_all_ok': 53, 'maxMult_all_ok': 57, 'min_items_with_x_ok': 58, 'x_notin_U_cores_exist': 39, 'x_notin_U_all_ok': 39}

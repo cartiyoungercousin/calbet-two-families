@@ -1,0 +1,65 @@
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 0, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 1, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 2, "m": 35, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 3, "m": 43, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 4, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 5, "m": 36, "used": 9, "found": true, "tries": 1, "nontrivial": 1}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 6, "m": 47, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 7, "m": 44, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 8, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 9, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 10, "m": 35, "used": 9, "found": true, "tries": 1, "nontrivial": 3}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 11, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 12, "m": 40, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 13, "m": 44, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s21_e25.json", "idx": 14, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+TALLY greedy_a5_b5_N9_s21_e25.json {True: 15}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 0, "m": 36, "used": 9, "found": true, "tries": 1, "nontrivial": 1}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 1, "m": 29, "used": 10, "found": true, "tries": 1, "nontrivial": 5}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 2, "m": 35, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 3, "m": 38, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 4, "m": 43, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 5, "m": 34, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 6, "m": 43, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 7, "m": 30, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 8, "m": 37, "used": 9, "found": true, "tries": 1, "nontrivial": 10}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 9, "m": 45, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 10, "m": 35, "used": 9, "found": true, "tries": 1, "nontrivial": 10}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 11, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 12, "m": 36, "used": 9, "found": true, "tries": 1, "nontrivial": 8}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 13, "m": 36, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N10_s22_e30.json", "idx": 14, "m": 33, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+TALLY greedy_a5_b5_N10_s22_e30.json {True: 15}
+{"file": "greedy_a5_b6_N10_s26_e40.json", "idx": 0, "m": 69, "used": 10, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b6_N10_s26_e40.json", "idx": 1, "m": 67, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b6_N10_s26_e40.json", "idx": 2, "m": 73, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b6_N10_s26_e40.json", "idx": 3, "m": 75, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b6_N10_s26_e40.json", "idx": 4, "m": 67, "used": 10, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b6_N10_s26_e40.json", "idx": 5, "m": 62, "used": 10, "found": true, "tries": 1, "nontrivial": 25}
+{"file": "greedy_a5_b6_N10_s26_e40.json", "idx": 6, "m": 66, "used": 10, "found": true, "tries": 1, "nontrivial": 1}
+{"file": "greedy_a5_b6_N10_s26_e40.json", "idx": 7, "m": 65, "used": 10, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b6_N10_s26_e40.json", "idx": 8, "m": 70, "used": 10, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b6_N10_s26_e40.json", "idx": 9, "m": 65, "used": 10, "found": true, "tries": 1, "nontrivial": 0}
+TALLY greedy_a5_b6_N10_s26_e40.json {True: 10}
+{"file": "fams_a5_b5_N9.json", "idx": 0, "m": 23, "used": 9, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "fams_a5_b5_N9.json", "idx": 1, "m": 23, "used": 9, "found": true, "tries": 5, "nontrivial": 4}
+{"file": "fams_a5_b5_N9.json", "idx": 2, "m": 27, "used": 9, "found": true, "tries": 1, "nontrivial": 1}
+{"file": "fams_a5_b5_N9.json", "idx": 3, "m": 23, "used": 9, "found": true, "tries": 1, "nontrivial": 6}
+{"file": "fams_a5_b5_N9.json", "idx": 4, "m": 23, "used": 9, "found": true, "tries": 1, "nontrivial": 4}
+{"file": "fams_a5_b5_N9.json", "idx": 5, "m": 27, "used": 9, "found": true, "tries": 3, "nontrivial": 3}
+{"file": "fams_a5_b5_N9.json", "idx": 6, "m": 26, "used": 9, "found": true, "tries": 1, "nontrivial": 2}
+{"file": "fams_a5_b5_N9.json", "idx": 7, "m": 21, "used": 9, "found": true, "tries": 1, "nontrivial": 5}
+{"file": "fams_a5_b5_N9.json", "idx": 8, "m": 23, "used": 9, "found": true, "tries": 1, "nontrivial": 2}
+{"file": "fams_a5_b5_N9.json", "idx": 9, "m": 25, "used": 9, "found": true, "tries": 1, "nontrivial": 2}
+TALLY fams_a5_b5_N9.json {True: 10}
+{"file": "greedy_a5_b5_N9_s15_e8.json", "idx": 0, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s15_e8.json", "idx": 1, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s15_e8.json", "idx": 2, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s15_e8.json", "idx": 3, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s15_e8.json", "idx": 4, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s15_e8.json", "idx": 5, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s15_e8.json", "idx": 6, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s15_e8.json", "idx": 7, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s15_e8.json", "idx": 8, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+{"file": "greedy_a5_b5_N9_s15_e8.json", "idx": 9, "m": 48, "used": 8, "found": true, "tries": 1, "nontrivial": 0}
+TALLY greedy_a5_b5_N9_s15_e8.json {True: 10}

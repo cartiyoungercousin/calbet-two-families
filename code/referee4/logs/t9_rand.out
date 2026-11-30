@@ -1,0 +1,2 @@
+rand {"fams": 3317, "orient": 29908, "cyc_ok": 29908, "lowcoef_ok": 23218, "lowcoef_bad": 0, "ctrl_diff": 12311, "M0_zero": 2, "D1_bad": 0, "D_hyp": 82703, "D_fail": 0, "Dwf_hyp": 50559, "Dwf_not_acyclic": 0, "D0_hyp": 82703, "SS_i_bad": 0, "SS_hyp": 25674, "SS_fail": 0, "fam_some_x": 3317, "fam_every_x": 3315, "fam_Dwf": 3189, "fam_D0": 3309, "fam_SS": 3310, "fam_Dsingle": 3309}
+secs 150

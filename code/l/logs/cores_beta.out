@@ -1,0 +1,13 @@
+('K2 pair-out', 'U!=X', 'PM', True) 5
+('K2 pair-out', 'U!=X', 'nonPM', False) 53
+('K2 pair-out', 'U!=X', 'nonPM', True) 56
+('K2 pair-out', 'U=X', 'nonPM', False) 6
+('K2 pair-out', 'U=X', 'nonPM', True) 40
+('core has working isofree K', True) 201
+('iso K', False) 5197
+('iso K', True) 640
+('isofree K', False) 77
+('isofree K', True) 4371
+U!=X 75
+U=X 126
+beta cores 201

@@ -1,0 +1,16 @@
+{"file": "cores_excess.jsonl", "line": 10, "result": "O1", "steps": [[4, 0]]}
+{"file": "cores_excess.jsonl", "line": 26, "result": "Qsharp", "steps": [[6, 1]]}
+{"file": "cores_excess.jsonl", "line": 50, "result": "Qsharp", "steps": [[8, 0]]}
+{"file": "cores_excess.jsonl", "line": 58, "result": "O1", "steps": [[0, 0]]}
+{"file": "cores_excess.jsonl", "line": 74, "result": "O1", "steps": [[6, 0]]}
+{"file": "cores_excess.jsonl", "line": 82, "result": "Qsharp", "steps": [[1, 0]]}
+{"file": "cores_excess.jsonl", "line": 90, "result": "Qsharp", "steps": [[9, 1]]}
+{"file": "cores_excess.jsonl", "line": 98, "result": "Qsharp", "steps": [[7, 1]]}
+{"file": "cores_excess.jsonl", "line": 106, "result": "Qsharp", "steps": [[10, 1]]}
+{"file": "cores_excess.jsonl", "line": 114, "result": "Qsharp", "steps": [[6, 0]]}
+{"file": "cores_excess.jsonl", "line": 122, "result": "O1", "steps": [[9, 0]]}
+{"file": "cores_excess.jsonl", "line": 130, "result": "Qsharp", "steps": [[3, 1]]}
+{"file": "cores_excess.jsonl", "line": 138, "result": "Qsharp", "steps": [[9, 1]]}
+{"file": "cores_excess.jsonl", "line": 154, "result": "O1", "steps": [[5, 1]]}
+{"file": "cores_excess.jsonl", "line": 162, "result": "Qsharp", "steps": [[0, 0]]}
+{"file": "cores_excess.jsonl", "line": 170, "result": "O1", "steps": [[6, 0]]}

@@ -1,0 +1,2 @@
+{"a": 4, "b": 4, "N": 8, "m": 12, "norestrict": true, "vars": 12532, "clauses": 31439, "build": 0.0, "result": "UNSAT", "secs": 37.6}
+{"a": 4, "b": 4, "N": 8, "m": 11, "norestrict": true, "vars": 10648, "clauses": 26744, "build": 0.0, "result": "SAT", "secs": 3.1, "check": true, "f": 14, "support": 7}

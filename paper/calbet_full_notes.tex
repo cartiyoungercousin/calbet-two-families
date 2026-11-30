@@ -1,0 +1,1965 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parskip}{1.5pt}
+\setlist{itemsep=1pt,topsep=3pt}
+
+% ---------- theorem environments ----------
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{problem}[theorem]{Problem}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{computation}[theorem]{Computation}
+\newtheorem{counterexample}[theorem]{Counterexample}
+\theoremstyle{plain}
+\newtheorem{hlemma}[theorem]{Lemma}
+\newtheorem{hprop}[theorem]{Proposition}
+
+% ---------- macros ----------
+\newcommand{\T}{\mathcal{T}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\GF}{\mathrm{GF}(2)}
+\newcommand{\br}[2][\varphi]{[#2]_{#1}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Cl}{\operatorname{Cl}}
+\newcommand{\dT}{{\downarrow}\T}
+\newcommand{\cZ}{\mathcal{Z}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cG}{\mathcal{G}}
+\newcommand{\Mt}{\mathfrak{M}}
+\newcommand{\Qs}{Q^{\sharp}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\NA}{\mathrm{N}_{\mathsf A}}
+
+\title{On Calbet's two-families conjecture:\\ partial results, reductions, and the remaining obstacle (full version)}
+\author{Aarush Srivastava\thanks{Informal, unrefereed notes, not a formal paper. They were written with substantial AI assistance: AI agents (Claude) did much of the exploration and the computations, and separate AI passes re-checked the proofs. No human referee has checked these results.}}
+\date{Informal notes, November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Calbet conjectured that if $(A_i,B_i)_{i\in I}$ are pairs of finite sets with
+$|A_i|=a$, $|B_i|=b$, $|A_i\cap B_i|=2$, and $A_i\cap B_j\not\subseteq A_k\cap B_k$
+for all $i,j,k\in I$ with $i\neq j$, then
+$|I|\le f(a,b)=\sum_{c=2}^{a}2^{c-2}\binom{a+b-2c}{a-c}$ whenever $b\ge a\ge 2$.
+\textbf{The conjecture remains open.} We prove it in the following cases:
+when all sets lie in a ground set of size $n=a+b-2$ (a case announced by Calbet, for which we know no published proof);
+when $a\le 4$, on every ground set;
+on every ground set of size $n+1$, except when the pairs $A_k\cap B_k$ form a perfect matching of the ground set and every other pair of points occurs as some $A_i\cap B_j$;
+and under a number of further structural conditions.
+All proofs use one algebraic device: an exterior-algebra rank bound over a field of characteristic~$2$, together with
+explicit specialisations showing that a certain ``meet'' determinant is not identically zero.
+We give a chain of exact reductions (splitting, merging, shrinking, multi-part decompositions, a split $T$-pair),
+and we reduce the conjecture to two precisely stated open problems: a non-vanishing statement for one explicit
+determinant on ground sets of size $n+1$ (Conjecture~D$'$), and a compression statement for larger ground sets.
+We record what is known about both, including several natural strengthenings that we refute,
+and computational evidence: no counterexample among roughly $2\times10^5$ adversarially generated families.
+\end{abstract}
+
+\noindent\textbf{Mathematics Subject Classifications:} 05D05, 15A75.
+
+\noindent\textbf{Keywords:} two families theorem, set-pair systems, Bollob\'as's theorem,
+exterior algebra, cross-intersecting families.
+
+\tableofcontents
+
+%======================================================================
+\section{Introduction}\label{sec:intro}
+
+\subsection{Two families theorems}
+
+A \emph{Bollob\'as system} of type $(a,b)$ is a family $(A_i,B_i)_{i\in I}$ of pairs of finite
+sets with $|A_i|=a$, $|B_i|=b$, $A_i\cap B_i=\emptyset$ for all $i$, and $A_i\cap B_j\neq\emptyset$
+for all $i\neq j$. Bollob\'as's two families theorem~\cite{Bol65} states that such a system has
+at most $\binom{a+b}{a}$ members. Equality holds only for the family of all partitions of an
+$(a+b)$-set into an $a$-set and a $b$-set; see~\cite{Bol65}, and for explicit statements of the
+equality case~\cite[Thm.~4.1]{SW21} and~\cite[Thm.~1.1]{YKXZG21}.
+
+The theorem has many extensions. Lov\'asz~\cite{Lov77} and Frankl~\cite{Fra82} proved the
+\emph{skew} version, in which $A_i\cap B_j\neq\emptyset$ is required only for $i<j$; the bound
+is unchanged. Lov\'asz's proof introduced the exterior-algebra (general position) method, which Kalai~\cite{Kal84}
+developed further. F\"uredi~\cite{Fur84} proved a threshold version: if $|A_i\cap B_i|\le t$ and
+$|A_i\cap B_j|>t$ for $i<j$, then $|I|\le\binom{a+b-2t}{a-t}$. Scott and
+Wilmer~\cite{SW21} discuss the exterior-algebra method and several variants.
+
+\subsection{Calbet's problem}
+
+Motivated by a saturation problem for $K_r$-free graphs, Calbet~\cite{Cal24} proved a new two
+families theorem and proposed a further generalisation~\cite[Problem~2 and Definition~11]{Cal24}.
+He isolated its simplest unproved special case in~\cite[Problem~3]{L60}; the same text appears
+in~\cite[\S30.4]{BCC30}. Throughout,
+\begin{equation}\label{eq:f}
+  f(a,b)\;=\;\sum_{c=2}^{a}2^{c-2}\binom{a+b-2c}{a-c}.
+\end{equation}
+
+\begin{conjecture}[Calbet~\cite{L60,BCC30}]\label{conj:main}
+Let $b\ge a\ge 2$ and let $(A_i,B_i)_{i\in I}$ be a family of pairs of finite sets such that
+\begin{enumerate}[label=(H\arabic*)]
+\item\label{cond1} $|A_i|=a$, $|B_i|=b$ and $|A_i\cap B_i|=2$ for all $i\in I$;
+\item\label{cond2} $A_i\cap B_j\not\subseteq A_k\cap B_k$ for all $i,j,k\in I$ with $i\neq j$.
+\end{enumerate}
+Then $|I|\le f(a,b)$.
+\end{conjecture}
+
+We call a family satisfying~\ref{cond1} and~\ref{cond2} \emph{valid}.
+
+\paragraph{The quantifier ``all $k$''.} In~\ref{cond2} the index $k$ ranges over \emph{all} of $I$,
+including $k=i$ and $k=j$. This matters: if $k$ is only required to be distinct from $i$ and $j$,
+the bound fails already for $a=b=2$.
+
+\begin{example}[the weaker reading is false]\label{ex:triangle}
+Let $A_i=B_i$ run over the three edges $\{0,1\}$, $\{1,2\}$ and $\{0,2\}$ of a triangle. For distinct
+$i,j,k$ the set $A_i\cap B_j$ is the vertex shared by edges $i$ and $j$, which is not in edge
+$k$. So the condition holds for distinct $i,j,k$, but $|I|=3>1=f(2,2)$. The family is not valid,
+since $A_i\cap B_j\subseteq A_i\cap B_i$ (take $k=i$).
+\end{example}
+
+\paragraph{Known cases.}
+\begin{itemize}
+\item Taking $k=i$ in~\ref{cond2} shows that $(A_i\setminus B_i,B_i)_{i\in I}$ is a Bollob\'as
+system of type $(a-2,b)$, so $|I|\le\binom{a+b-2}{a-2}$. For $a=2$ and $a=3$ this equals $f(a,b)$.
+\item Calbet gave a family of size exactly $f(a,b)$ (Proposition~\ref{prop:tight}).
+\item Calbet wrote in~\cite[Problem~3]{L60} that he can prove the conjecture when all sets lie
+in a ground set of size $a+b-2$, which is the smallest possible. We are not aware of a published proof of
+this case.
+\end{itemize}
+
+\subsection{Summary of results}\label{sec:summary}
+
+Write $n=a+b-2$, $T_i=A_i\cap B_i$, and let $U=\bigcup_k T_k$ be the set of \emph{$T$-points}; the
+\emph{ground set} is $X=\bigcup_i(A_i\cup B_i)$, and $e=|X|-n\ge0$ is the \emph{excess}. The \emph{$T$-graph}
+$\T$ is the graph on $U$ whose edges are the distinct pairs $T_k$.
+
+All our positive results are proved through one mechanism. Over a field of characteristic~$2$, for a
+linear map $\varphi$ of the ground set into $\F^n$ and an alternating form $F$, the vectors
+$c_i=\iota_F\varphi(A_i)\in\Lambda^{a-2}\F^n$ span a space of dimension at most $f(a,b)$
+(Lemma~R and Lemma~\ref{lem:Aside}). So the conjecture holds for a family as soon as some
+specialisation makes the $c_i$ independent, for instance when the ``meet matrix''
+$M_{ij}=c_i\wedge\varphi(B_j)$ is non-singular (Lemma~N). The work consists in finding such specialisations.
+
+Our main results are:
+\begin{itemize}[leftmargin=1.5em]
+\item \textbf{Theorem~R} (\S\ref{sec:R}): the conjecture holds when $|X|=n$.
+\item \textbf{Theorem~4} (\S\ref{sec:a4}): the conjecture holds for $a\le4$ on every ground set.
+\item \textbf{General criteria} (\S\ref{sec:criteria}): Theorems U, U$^*$ (the $T$-points lie in every $A_i\cup B_i$, or a rank
+version of this), C1, O$'$, O3 and H1 (acyclicity of certain digraphs), and the triangular criteria
+(Propositions~\ref{prop:P4} and~\ref{prop:E}). Corollary~O1: the conjecture holds when $|X|=n+1$ and $U\ne X$.
+\item \textbf{Exact reductions} (\S\ref{sec:red}): merging, splitters, shrinking and exchange moves, multi-part
+decompositions $MD_k$ and a $T$-pair in split position (P6) reduce the conjecture to \emph{cores}.
+\item \textbf{Ground sets of size $n+1$} (\S\ref{sec:np1}): Theorem~$\Qs$ proves the conjecture when $|X|=n+1$,
+$U=X$ and $\T$ is not a perfect matching; in particular on every ground set of size $n+1$ when $a+b$ is even.
+Theorem~$\Qs{}^{+}$ handles perfect matchings with a pair of points that is not a cross intersection.
+Lemma~V and Theorem~D$'$ reduce the remaining case to one explicit determinant $\det M_0(x)$.
+\item \textbf{Excess at least $2$} (\S\ref{sec:excess}): Lemma~J1 (the meet formula for any excess),
+Theorems J3--J5 and L2--L3, and three excess-reducing steps: $T$-merge (Lemma~L4), push-out (Lemma~L9),
+and one-sided push-out with free completion (Lemma~L11).
+\item \textbf{Reduction to two problems} (\S\ref{sec:reduction}): Theorem~\ref{thm:reduction} shows that
+Conjecture~D$'$ implies the conjecture on all ground sets of size at most $n+1$, and that
+Conjecture~D$'$ together with a compression conjecture implies the full conjecture.
+\end{itemize}
+The precise status of every result is given in Table~\ref{tab:status}.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.47\textwidth}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}@{}}
+\toprule
+Result & Where & Status\\
+\midrule
+Lemma R, Theorem R, Theorem A$_n$ & \S\ref{sec:R}, \S\ref{sec:triang} & checked (fix applied)\\
+Theorem 4 ($a\le4$) & \S\ref{sec:a4} & checked; uses Bollob\'as equality\\
+Theorems U, U$^*$, C1, O$'$, O3, H1; Cor.~O1 & \S\ref{sec:criteria} & checked\\
+Props.~\ref{prop:P4} (triangular), \ref{prop:E} (E), Cor.~D2, Ghost Lemma & \S\ref{sec:triang} & checked (fixes applied)\\
+Merge, splitter, SD, XS, $MD_k$, P6, Lemma M & \S\ref{sec:red} & checked; bound-level steps conditional on smaller $a+b$\\
+Lemmas 1--3, Theorems $\Qs$, $\Qs{}^{+}$, C & \S\ref{sec:np1} & checked\\
+Lemma V, Theorems D$'$, D, P6-det & \S\ref{sec:np1} & checked\\
+Lemmas K1, K3, Schur form, cover cuts & \S\ref{sec:np1} & checked\\
+Lemma K1$'$ ($(5,6)$ only) & \S\ref{sec:np1} & checked; computer-assisted\\
+J1, J3, J4, J5; L0--L4, L6, L8, L9, L11 & \S\ref{sec:excess} & checked (fixes applied)\\
+K2, K4 and the pencil lemmas; Prop.~S & \S\ref{sec:hand} & \emph{hand only}\\
+Conjecture D$'$, Conjecture K-two, D$''$, compression & \S\ref{sec:reduction} & open\\
+Lemma N1, Conjectures K, T, $\alpha$; L7 as stated & \S\ref{sec:reduction}, \S\ref{sec:excess} & refuted\\
+\bottomrule
+\end{tabular}
+\caption{Status of the results. ``Checked'' means that the statement and proof were re-derived by an
+independent referee, who also tested it with independently written code; where the referee required a correction,
+the corrected form is the one stated here.}
+\label{tab:status}
+\end{table}
+
+\subsection{Conventions on status}\label{sec:conventions}
+
+Every theorem, lemma, proposition and corollary in Sections~\ref{sec:prelim}--\ref{sec:excess} and in
+Section~\ref{sec:reduction} was independently checked in the sense of Table~\ref{tab:status}, with three exceptions that are elementary
+combinations of checked results written for this paper: Lemma~\ref{lem:hered}, the heredity statement in Corollary~\ref{cor:nonsing}, and the induction in
+Theorem~\ref{thm:reduction}(d).
+Section~\ref{sec:hand} collects results that are \emph{proved by hand but not independently checked}.
+Statements labelled \emph{Computation} report computer calculations and are not used in any proof, except
+where a proof explicitly says it is computer-assisted (Lemma~K1$'$). Refuted statements appear only as remarks or
+counterexamples. Bound-level reductions (\S\ref{sec:red}) assume the conjecture for smaller values of $a+b$
+and are marked as conditional.
+
+Two levels of statement must be kept apart.
+\begin{itemize}
+\item \emph{Bound level:} $|I|\le f(a,b)$ for a class of families.
+\item \emph{Determinant level:} $\det M\not\equiv0$ (Lemma~N) or independence of the vectors $c_i$ (property~$\NA$) for a class of families.
+\end{itemize}
+The second implies the first, not conversely: a family with $\det M\equiv0$ would not be a counterexample.
+
+\subsection{Organisation}
+Section~\ref{sec:prelim} collects notation and identities. Section~\ref{sec:R} sets up the algebra and proves
+Theorem~R. Section~\ref{sec:a4} proves the case $a\le4$. Section~\ref{sec:criteria} gives general sufficient
+conditions, and Section~\ref{sec:red} the reductions. Sections~\ref{sec:np1} and~\ref{sec:excess} treat
+excess $1$ and excess at least~$2$. Section~\ref{sec:hand} contains hand-only results.
+Section~\ref{sec:reduction} states the reduction of the conjecture to two open problems and what is known about them.
+Section~\ref{sec:comp} reports computations, Section~\ref{sec:fail} lists methods that fail, and
+Section~\ref{sec:open} lists open problems.
+
+%======================================================================
+\section{Preliminaries}\label{sec:prelim}
+
+Throughout, $(A_i,B_i)_{i\in I}$ satisfies~\ref{cond1}, $m=|I|$, $n=a+b-2$ and $d=a-2$. We set
+\[
+  T_i=A_i\cap B_i,\quad S_i=A_i\setminus T_i,\quad C_i=B_i\setminus T_i,\quad Y_i=A_i\cup B_i,\quad R_i=X\setminus Y_i,
+\]
+so $|S_i|=d$, $|C_i|=b-2$ and $|Y_i|=n$. Let $\T=\{T_k:k\in I\}$ be the set of \emph{distinct}
+pairs occurring, $U=\bigcup\T$, and $\dT=\{\emptyset\}\cup\{\{u\}:u\in U\}\cup\T$, the down-set generated by $\T$.
+The family is \emph{restricted} if $|X|=n$, that is, if all the $Y_i$ coincide.
+An \emph{arc} is an ordered pair $(i,j)$ with $i\neq j$ and $|A_i\cap B_j|\le2$; its \emph{label} is
+$W_{ij}=A_i\cap B_j$. A \emph{T-pair} is an element of $\T$; a \emph{free pair} is a $2$-subset of $X$ that is neither a
+$T$-pair nor the label of an arc.
+
+\begin{lemma}[down-set form]\label{lem:downset}
+The family is valid if and only if $W=A_i\cap B_j\notin\dT$ for all $i\neq j$. In particular every
+label of an arc is either a $2$-set that is not a $T$-pair, or a singleton $\{w\}$ with $w\notin U$.
+\end{lemma}
+
+\begin{proof}
+$W\subseteq T_k$ for some $k$ if and only if $W=\emptyset$, or $W=\{u\}$ with $u\in U$, or
+$|W|=2$ and $W\in\T$.
+\end{proof}
+
+\begin{lemma}[heredity and extension]\label{lem:hered}
+Every subfamily of a valid family is valid. Every valid family on a finite ground set $X$ is contained in a
+\emph{maximal} valid family on $X$, that is, one to which no pair $(A,B)$ of subsets of $X$ can be added. In particular
+the conjecture for maximal valid families implies it in general.
+\end{lemma}
+
+\begin{proof}
+Deleting items shrinks $\dT$ and the set of pairs $(i,j)$ to be checked. There are finitely many candidate items on $X$.
+\end{proof}
+
+Let
+\[
+  g(n,d)=\sum_{j\ge0}(-1)^j\binom{n}{d-2j}.
+\]
+
+\begin{lemma}[identities]\label{lem:ident}
+For $b\ge a\ge2$:
+\begin{enumerate}[label=(\roman*)]
+\item\label{I1} $f(a,b)=\binom{n-2}{d}+2f(a-1,b-1)$ for $a\ge3$, and $f(2,b)=1$;
+\item\label{I2} $f(a,b)=g(a+b-2,a-2)$;
+\item\label{I3} $\binom{n}{d}-g(n,d)=g(n,d-2)$;
+\item\label{I4} $g(n,d)=g(n-1,d)+g(n-1,d-1)$;
+\item\label{I5} $f(a-1,b)+f(a,b-1)=f(a,b)$ if $b>a\ge3$, and $f(a,a)=2f(a-1,a)+2^{a-2}$ if $a\ge3$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) The $c=2$ term of~\eqref{eq:f} is $\binom{n-2}{d}$; substituting $c\mapsto c+1$ in the
+remaining terms gives $2f(a-1,b-1)$.
+(ii) Apply Pascal's rule twice:
+$\binom{n}{r}=\binom{n-2}{r}+2\binom{n-2}{r-1}+\binom{n-2}{r-2}$. In $g(n,d)$ the outer two sums
+telescope to $\binom{n-2}{d}$ and the middle sum is $2g(n-2,d-1)$. So $g$ satisfies the
+recursion~(i) under $(n,d)\leftrightarrow(a+b-2,a-2)$, with the same initial value
+$g(n,0)=1=f(2,b)$. The recursion stays inside $b\ge a$.
+(iii) is immediate from the definition, and (iv) is Pascal's rule applied termwise.
+(v) For $b>a$ both $f(a-1,b)=g(n-1,d-1)$ and $f(a,b-1)=g(n-1,d)$ are covered by (ii), and (iv) gives the sum.
+For $b=a$ put $D(a)=f(a,a)-2f(a-1,a)$. By (i), $f(a,a)=\binom{2a-4}{a-2}+2f(a-1,a-1)$ and
+$f(a-1,a)=\binom{2a-5}{a-3}+2f(a-2,a-1)$; since $\binom{2a-4}{a-2}=2\binom{2a-5}{a-3}$, we get $D(a)=2D(a-1)$
+for $a\ge4$, and $D(3)=f(3,3)-2f(2,3)=2$.
+\end{proof}
+
+For example $f(3,b)=b+1$, $f(4,b)=\tfrac12(b^2+3b)$, $f(5,5)=48$, $f(5,6)=75$, $f(5,8)=154$, $f(6,6)=166$
+and $f(6,7)=276$. By (iii), the gap between the trivial bound $\binom{n}{a-2}$ and $f(a,b)$ is $g(n,a-4)$; it
+equals $1$ for $a=4$ and $n$ for $a=5$.
+
+For integers $a,b$ put $\phi(a,b)=f(\min(a,b),\max(a,b))$ if $\min(a,b)\ge2$, and $\phi(a,b)=0$ otherwise.
+
+\begin{lemma}[Pascal inequality]\label{lem:pascal}
+$\phi(a,b)\ge\phi(a-1,b)+\phi(a,b-1)$ for $a,b\ge2$. Hence
+$\sum_{p=0}^{k}\binom{k}{p}\phi(a-p,b-k+p)\le\phi(a,b)$ for every $k\ge1$.
+\end{lemma}
+
+\begin{proof}
+If $a=2$, then $\phi(2,b)=1$, $\phi(1,b)=0$ and $\phi(2,b-1)\le1$; $b=2$ is symmetric. For $3\le a<b$ or $3\le b<a$ this is
+Lemma~\ref{lem:ident}\ref{I5}, and for $a=b$ it is strict by $2^{a-2}$. The second statement follows by induction on $k$,
+grouping the vectors $\rho\in\{0,1\}^k$ by their first $k-1$ coordinates.
+\end{proof}
+
+\begin{proposition}[Calbet's example~\cite{L60}]\label{prop:tight}
+Let $b\ge a\ge2$, $X=[n]$ and $P_c=\{2c-3,2c-2\}$ for $2\le c\le a$. For each $c$, take all
+$a$-sets $A\supseteq P_c$ with $|A\cap P_e|=1$ for $2\le e<c$, and put $B=(X\setminus A)\cup P_c$.
+The resulting family is valid and restricted, and has exactly $f(a,b)$ members.
+\end{proposition}
+
+\begin{proof}
+$P_a\subseteq[n]$ because $2a-2\le n$. Clearly $|B|=b$ and $A\cap B=P_c$. The index $c$ is
+recovered from $A$ as the least $e$ with $P_e\subseteq A$, so distinct items have distinct $A$.
+Counting the free choices gives $\sum_c2^{c-2}\binom{n-2c+2}{a-c}=f(a,b)$.
+
+For validity, take distinct items $(c,A)$ and $(c',A')$. Then
+$A\cap B'=(A\setminus A')\cup(A\cap P_{c'})$, and $A\setminus A'\neq\emptyset$. Every $T_k$
+equals some $P_e$, so suppose $A\cap B'\subseteq P_e$.
+\begin{itemize}
+\item If $c'=c$, then $P_c\subseteq A\cap B'$ forces $e=c$. So $A\setminus A'\subseteq P_c\subseteq A'$, a contradiction.
+\item If $c'<c$, then $A\cap P_{c'}\neq\emptyset$ forces $e=c'$. So $A\setminus A'\subseteq P_{c'}\subseteq A'$, a contradiction.
+\item If $c'>c$, then $A'$ misses a point $u\in P_c\subseteq A$, so $e=c$. Then $A\cap P_{c'}=\emptyset$ and $A\setminus A'=\{u\}$. Hence $|A'\setminus A|=1$, but $P_{c'}\subseteq A'\setminus A$ has two points, a contradiction.\qedhere
+\end{itemize}
+\end{proof}
+
+%======================================================================
+\section{The algebraic framework and the restricted case}\label{sec:R}
+
+\subsection{Lemma R}
+
+For a field $\F$ of characteristic $2$, let
+\[
+  R_\F=\F[x_1,\dots,x_n]/(x_1^2,\dots,x_n^2),
+\]
+graded by degree. The degree-$j$ part $R^{(j)}_\F$ has basis $x^S=\prod_{r\in S}x_r$ for $S\in\binom{[n]}{j}$. In
+characteristic $2$ this commutative algebra is the exterior algebra of $\F^n$. For
+$\omega\in R^{(2)}_\F$, let $D^{(j)}_\omega:R^{(j)}_\F\to R^{(j+2)}_\F$ be multiplication by $\omega$
+and $r_j(\omega)=\rk D^{(j)}_\omega$. Every $\omega\in R^{(2)}_\F$ satisfies $\omega^2=0$: each
+square $(x^P)^2$ vanishes, and each cross term occurs twice.
+
+\begin{lemma}[identity submatrix]\label{lem:idsub}
+Let $(A_i,B_i)_{i\in I}$ be valid and restricted, with $X=[n]$, and let
+$q=\sum_{P\in\T}x^P\in R^{(2)}_{\GF}$. Then the submatrix of $D^{(d)}_q$ with rows $x^{A_i}$ and
+columns $x^{S_j}$ ($i,j\in I$) is the identity matrix. In particular the $A_i$ are distinct, the
+$S_i$ are distinct, and $r_d(q)\ge m$.
+\end{lemma}
+
+\begin{proof}
+Since $x^Px^S=x^{P\cup S}$ if $P\cap S=\emptyset$ and $0$ otherwise, the coefficient of $x^A$ in
+$q\,x^S$ is $\#\{P\in\T:P\sqcup S=A\}$, which is $1$ if $S\subseteq A$ and $A\setminus S\in\T$,
+and $0$ otherwise. The diagonal entries are $1$ because $A_i\setminus S_i=T_i$. The family is restricted, so $Y_j=X$ and
+$B_j=X\setminus S_j$. Hence, for $i\neq j$ with $S_j\subseteq A_i$, we get $A_i\setminus S_j=A_i\cap B_j$,
+which is not in $\T$ by validity. If two row (or column) indices coincided, an off-diagonal
+entry would equal a diagonal one.
+\end{proof}
+
+\begin{lemma}[Lemma R]\label{lem:R}
+Let $\F$ have characteristic $2$ and let $n\ge 2d-2$. Then $r_d(\omega)\le g(n,d)$ for every
+$\omega\in R^{(2)}_\F$.
+\end{lemma}
+
+\begin{proof}
+For $d\le1$ we have $g(n,d)=\binom nd=\dim R^{(d)}_\F$, so assume $d\ge2$. Let
+$\omega_{\rm gen}=\sum_{r<s}t_{rs}x_rx_s$ over $\F(t)$ with independent indeterminates $t_{rs}$.
+Each minor of $D^{(j)}_\omega$ is a specialisation of the corresponding minor of
+$D^{(j)}_{\omega_{\rm gen}}$, so $r_j(\omega)\le r_j(\omega_{\rm gen})$ for every
+$\omega\in R^{(2)}_\F$. Since $\omega_{\rm gen}^2=0$, the image of
+$D^{(d-2)}_{\omega_{\rm gen}}$ lies in the kernel of $D^{(d)}_{\omega_{\rm gen}}$, so
+$r_d(\omega_{\rm gen})+r_{d-2}(\omega_{\rm gen})\le\binom nd$.
+Now apply Proposition~\ref{prop:tight} with parameters $(a',b')=(d,n-d+2)$. Then $a'+b'-2=n$
+and $a'-2=d-2$, and $b'\ge a'$ is exactly the hypothesis $n\ge2d-2$. This gives a valid
+restricted family of size $f(a',b')=g(n,d-2)$ on $[n]$. By Lemma~\ref{lem:idsub} its form $q'$
+satisfies $r_{d-2}(q')\ge g(n,d-2)$, and $q'$ is a specialisation of $\omega_{\rm gen}$.
+Therefore $r_d(\omega_{\rm gen})\le\binom nd-g(n,d-2)=g(n,d)$ by Lemma~\ref{lem:ident}\ref{I3}, and every
+specialisation inherits this bound.
+\end{proof}
+
+\begin{remark}\label{rem:R}
+\begin{enumerate}[label=(\alph*)]
+\item In all applications $n=a+b-2$ and $d=a-2$, so $n-2d+2=b-a+4>0$ and the hypothesis
+$n\ge2d-2$ holds. For $d=2$ the example used is the one-item family, and the proof only needs
+$r_0(\omega_{\rm gen})\ge1$.
+\item Characteristic $2$ is essential. Over a field of characteristic $10007$, the signed
+exterior product $\omega\wedge$ has rank $15>14=g(6,2)$ and $56>48=g(8,3)$ for generic
+$\omega$ [computed].
+\item For $\omega=\sum_{r<s}x_rx_s$, the matrix $D^{(d)}_\omega$ is the inclusion matrix of $d$-sets
+versus $(d+2)$-sets over $\GF$. In our computations ($n\le10$, $d\le4$) its rank equals $g(n,d)$,
+in agreement with Wilson's rank formula~\cite{Wil90}.
+\item (Duality.) The multiplication pairing $R^{(j)}\times R^{(n-j)}\to R^{(n)}\cong\F$ is perfect, and
+$\langle\omega x,y\rangle=\langle x,\omega y\rangle$. Hence $D^{(j)}_\omega$ and $D^{(n-j-2)}_\omega$ are mutually
+transpose and $r_j(\omega)=r_{n-j-2}(\omega)$.
+\end{enumerate}
+\end{remark}
+
+\begin{theorem}[Theorem R]\label{thm:R}
+Let $b\ge a\ge2$ and let $(A_i,B_i)_{i\in I}$ be a valid family with all sets contained in a set
+of size $n=a+b-2$. Then $|I|\le f(a,b)$.
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:idsub}, Lemma~\ref{lem:R} and Lemma~\ref{lem:ident}\ref{I2},
+$m\le r_d(q)\le g(n,d)=f(a,b)$.
+\end{proof}
+
+Theorem R is sharp by Proposition~\ref{prop:tight}, and it does not depend on Calbet's
+unpublished argument.
+
+\subsection{The meet matrix and the $c$-vectors}\label{sec:meet}
+
+Let $\F$ be an infinite field of characteristic $2$ and $V=\F^n$ with basis $e_1,\dots,e_n$.
+Let $\varphi:X\to V$. For a finite list $Z$ of points write $\varphi(Z)=\bigwedge_{z\in Z}\varphi(z)\in\Lambda^{|Z|}V$
+(in characteristic $2$ the order does not matter, and $\varphi(Z)=0$ if $Z$ has a repeated point), and for $|Z|=n$
+let $\br{Z}\in\F$ be its coordinate, $\br Z=\det(\varphi(z))_{z\in Z}$. Let $F$ be an alternating
+bilinear form on $V$, write $F(\varphi Q)=F(\varphi(u),\varphi(v))$ for $Q=\{u,v\}$, and $F_{rs}=F(e_r,e_s)$.
+
+Define $\iota_F:\Lambda^aV\to\Lambda^{a-2}V$ by
+\[
+  \iota_F(v_1\wedge\dots\wedge v_a)=\sum_{r<s}F(v_r,v_s)\bigwedge_{t\ne r,s}v_t .
+\]
+The right side is multilinear and alternating in $(v_1,\dots,v_a)$: if $v_1=v_2$, the term $(1,2)$ has the factor
+$F(v,v)=0$, the terms avoiding $\{1,2\}$ contain $v$ twice, and the terms $(1,t)$ and $(2,t)$ are equal and cancel.
+So $\iota_F$ is well defined, and $\iota_F e_R=\sum_{Q\subseteq R,|Q|=2}F_Q\,e_{R\setminus Q}$.
+
+\begin{definition}[$c$-vectors and meet matrix]
+For a family as in~\ref{cond1}, put
+\begin{gather*}
+  c_i=\iota_F\varphi(A_i)=\sum_{Q\in\binom{A_i}{2}}F(\varphi Q)\,\varphi(A_i\setminus Q)\in\Lambda^{a-2}V,\\
+  M_{ij}=c_i\wedge\varphi(B_j)=\sum_{Q\in\binom{A_i}{2}}F(\varphi Q)\,\br{(A_i\setminus Q)\uplus B_j}.
+\end{gather*}
+$M=M(\varphi,F)$ is the \emph{meet matrix}.
+\end{definition}
+
+Up to the identification $\Lambda^nV\cong\F$, the entry $M_{ij}$ is the value of $F$ on the meet
+of $\varphi(A_i)$ and $\varphi(B_j)$ in the Grassmann--Cayley algebra. By the symmetry of the meet,
+$M_{ij}$ also equals the ``$B$-side'' expansion $\sum_{R\in\binom{B_j}{2}}F(\varphi R)\br{A_i\uplus(B_j\setminus R)}$.
+
+\begin{lemma}[rank of $\iota_F$]\label{lem:rankiota}
+Let $\omega_F=\sum_{r<s}F_{rs}x_rx_s\in R^{(2)}_\F$. In the bases $(e_R)$ and $(e_S)$, the matrix of
+$\iota_F:\Lambda^aV\to\Lambda^{a-2}V$ is the transpose of $D^{(d)}_{\omega_F}$. Hence $\rk\iota_F=r_d(\omega_F)\le g(n,d)=f(a,b)$.
+\end{lemma}
+
+\begin{proof}
+The entry of $\iota_F$ in row $e_S$, column $e_R$, and the entry of $D^{(d)}_{\omega_F}$ in row $x^R$, column $x^S$, both equal $F_{R\setminus S}$ if $S\subseteq R$ and $0$ otherwise. Apply Lemma~\ref{lem:R}
+(with Remark~\ref{rem:R}(a)) and Lemma~\ref{lem:ident}\ref{I2}.
+\end{proof}
+
+\begin{lemma}[only the $A$-sides matter]\label{lem:Aside}
+Let $(A_i)_{i\in I}$ be any $a$-subsets of a set $X$, and $b\ge a$. If, for some $(\varphi,F)$ with $\varphi:X\to\F^{a+b-2}$, the vectors
+$c_i=\iota_F\varphi(A_i)$ are linearly independent, then $|I|\le f(a,b)$. Since independence at one point implies
+independence at the generic point, this happens if and only if it happens for generic $(\varphi,F)$.
+\end{lemma}
+
+\begin{proof}
+The $c_i$ lie in the image of $\iota_F$, which has dimension at most $f(a,b)$ by Lemma~\ref{lem:rankiota}.
+\end{proof}
+
+\begin{definition}[properties N and $\NA$]
+A family has \emph{property~N} (``Lemma N holds for it'') if $\det M(\varphi,F)\not\equiv0$, that is, if $M$ is non-singular
+for some $(\varphi,F)$ over some field of characteristic $2$. It has \emph{property~$\NA$} if its $c$-vectors are independent for
+generic $(\varphi,F)$.
+\end{definition}
+
+\begin{corollary}\label{cor:nonsing}
+Property N implies property $\NA$, and property $\NA$ implies $|I|\le f(a,b)$. Property $\NA$ is inherited by subfamilies.
+\end{corollary}
+
+\begin{proof}
+$M$ is the matrix of pairings of the $c_i$ with the vectors $\varphi(B_j)$, so non-singularity of $M$ forces the $c_i$ to be independent.
+A subset of an independent set is independent.
+\end{proof}
+
+\begin{remark}[the $B$-side]\label{rem:Bside}
+By the $B$-side expansion, $M_{ij}$ is also the pairing of $\varphi(A_i)$ with $\iota_F\varphi(B_j)\in\Lambda^{b-2}V$, and
+$\rk(\iota_F:\Lambda^b\to\Lambda^{b-2})=r_{b-2}(\omega_F)=r_{a-2}(\omega_F)$ by Remark~\ref{rem:R}(d). So
+independence of the vectors $\iota_F\varphi(B_j)$ (property $\mathrm N_{\mathsf B}$) also implies $|I|\le f$.
+Property N implies both $\NA$ and $\mathrm N_{\mathsf B}$.
+\end{remark}
+
+\begin{lemma}[shape of $M$]\label{lem:shape}
+\begin{enumerate}[label=(\roman*)]
+\item The term of $M_{ij}$ indexed by $Q$ vanishes unless $A_i\cap B_j\subseteq Q$. In particular
+$M_{ij}=0$ if $|A_i\cap B_j|\ge3$.
+\item $M_{ii}=F(\varphi T_i)\,\br{Y_i}$.
+\item If the family is valid and $i\neq j$, then every $Q$ with a non-zero term satisfies $Q\notin\T$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) If some point of $A_i\cap B_j$ lies outside $Q$, the list $(A_i\setminus Q)\uplus B_j$
+contains it twice.
+(ii) For $i=j$, part (i) forces $Q=T_i$, and $(A_i\setminus T_i)\uplus B_i=Y_i$.
+(iii) If $Q\in\T$ and $A_i\cap B_j\subseteq Q$, then~\ref{cond2} fails.
+\end{proof}
+
+Over $\GF$, take the coordinates $\varphi_r(x)$ and $F_{rs}$ as independent indeterminates. Then
+$\det M$ is a polynomial, and property N says that it is not the zero polynomial; we write $\det M\not\equiv0$.
+
+\begin{conjecture}[Lemma N]\label{conj:N}
+Every valid family has property N.
+\end{conjecture}
+
+By Corollary~\ref{cor:nonsing}, Lemma~N implies Conjecture~\ref{conj:main}. The converse is not
+known: a valid family with $\det M\equiv0$ would not be a counterexample to the conjecture.
+
+\begin{proposition}[block reduction]\label{prop:scc}
+Let $H$ be the digraph on $I$ whose arcs are the arcs $(i,j)$ of the family (pairs with $|A_i\cap B_j|\le2$). Then
+$\det M=\prod_C\det M[C]$ over the strong components $C$ of $H$, and $M[C]$ is the meet matrix
+of the valid subfamily indexed by $C$. More generally, for any polynomial family of specialisations of $(\varphi,F)$,
+the determinant factorises over the strong components of the generic support digraph of that family, and each factor may be shown to be
+non-zero at its own specialisation.
+\end{proposition}
+
+\begin{proof}
+By Lemma~\ref{lem:shape}(i), $M$ is block triangular with respect to an ordering of the strong
+components. The polynomial ring is a domain, so a product of non-zero polynomials is non-zero.
+\end{proof}
+
+\begin{remark}[F\"uredi's bound]\label{rem:furedi}
+If $F$ has rank $2$, then $r_d(\omega_F)=\binom{n-2}{d}$, since after a change of basis
+$\omega_F=x_1x_2$. For such $F$ the rank bound gives $\binom{a+b-4}{a-2}$, which is F\"uredi's bound for
+threshold $t=2$~\cite{Fur84}; F\"uredi's general-position argument can be read as the meet matrix with a decomposable $F$.
+In our computations (over $\GF$, $n\le11$, $d\le4$), a form of rank $2r$ has $r_d(\omega_F)=g(n,d)$ exactly when $r\ge d+1=a-1$. So reaching $f(a,b)$ requires forms of rank at least
+$2(a-1)$, and that extra freedom must pay for the cross intersections of size at most $2$.
+\end{remark}
+
+%======================================================================
+\section{The case \texorpdfstring{$a\le4$}{a <= 4}}\label{sec:a4}
+
+\begin{theorem}[Theorem 4]\label{thm:4}
+Let $b\ge4$. Every valid family with $a=4$ has at most $f(4,b)=\binom{b+2}{2}-1$ members, on
+any ground set. Hence Conjecture~\ref{conj:main} holds for all $a\le4$.
+\end{theorem}
+
+\begin{proof}
+Taking $k=i$ in~\ref{cond2} gives $S_i\cap B_j=(A_i\cap B_j)\setminus T_i\neq\emptyset$ for $i\neq j$,
+while $S_i\cap B_i=\emptyset$. So $(S_i,B_i)_{i\in I}$ is a Bollob\'as system of type $(2,b)$, and
+$m\le\binom{b+2}{2}=f(4,b)+1$.
+
+Suppose equality holds. By the equality case of Bollob\'as's theorem
+(\cite{Bol65}; see~\cite[Thm.~4.1]{SW21}, \cite[Thm.~1.1]{YKXZG21}), there is a set $X$ of size
+$b+2$ such that the $S_i$ are exactly the $2$-subsets of $X$ and $B_i=X\setminus S_i$. Then
+$T_i\subseteq B_i\subseteq X$, so all sets lie in $X$ and $|X|=b+2=n$. Theorem R now gives
+$m\le f(4,b)$, a contradiction.
+(There is also a direct contradiction: for a $2$-set $P\subseteq X$ let $i(P)$ be the index
+with $S_{i(P)}=P$; fix $i_0$, let $P=T_{i_0}$, $i=i(P)$, $Q=T_i$ and $j=i(Q)$. Since $Q\subseteq B_i=X\setminus P$,
+$Q\ne P$ and $j\ne i$, and $A_i\cap B_j=(P\cup Q)\cap(X\setminus Q)=P=T_{i_0}$, which violates~\ref{cond2}.)
+For $a=2,3$ see the known cases in the introduction.
+\end{proof}
+
+Theorem~4 is a bound-level statement: it does not show $\det M\not\equiv0$ for $a=4$, and it cannot serve as a base
+case of a determinant-level induction.
+
+%======================================================================
+\section{General sufficient conditions}\label{sec:criteria}
+
+\subsection{Theorems U and U\texorpdfstring{$^*$}{*}}
+
+\begin{theorem}[Theorem U]\label{thm:U}
+Let $b\ge a\ge2$. If the family is valid and $U\subseteq A_i\cup B_i$ for every $i$, then
+$\det M\not\equiv0$, and hence $|I|\le f(a,b)$.
+\end{theorem}
+
+\begin{theorem}[Theorem U$^*$]\label{thm:Ustar}
+Let $\F_0=\GF(t_P:P\in\T)$, and let $G$ be the $X\times X$ matrix with $G_{uv}=G_{vu}=t_P$ if
+$\{u,v\}=P\in\T$ and $G_{uv}=0$ otherwise (a generic Tutte-type matrix of $\T$). If the family is
+valid and, for every $i$, the rows of $G$ indexed by $Y_i\cap U$ span the row space of $G$, then
+$\det M\not\equiv0$ and $|I|\le f(a,b)$.
+\end{theorem}
+
+\begin{proof}[Proof of Theorems U and U$^*$]
+Theorem U is the special case $Y_i\supseteq U$ of Theorem U$^*$. The matrix $G$ is symmetric with zero diagonal, hence alternating. Let $2s=\rk G$. By the
+normal form of alternating matrices, $G=\Psi^{\top}J\Psi$, where $\Psi$ is a $2s\times X$ matrix
+of rank $2s$ over $\F_0$ and $J$ is an invertible alternating $2s\times2s$ matrix. The map
+$v\mapsto\Psi^{\top}Jv$ is injective, so the rows of $G$ indexed by a set $Z$ span a space of dimension $\rk\Psi_Z$, where $\Psi_Z$ is the column
+submatrix. In particular $\Psi e_x=0$ for $x\notin U$, and the hypothesis says that
+$\rk\Psi_{Y_i}=2s$ for every $i$; hence $2s\le|Y_i|=n$.
+
+Let $\Omega$ be an $(n-2s)\times X$ matrix of new indeterminates, and let
+$\varphi(x)$ be column $x$ of $\Phi=\binom{\Psi}{\Omega}$. Since $\rk\Psi_{Y_i}=2s$, some
+specialisation of $\Omega$ makes the square matrix $\Phi_{Y_i}$ invertible, so
+$\br{Y_i}\neq0$ for every $i$. Let $F=J\oplus0$. Then $F(\varphi(u),\varphi(v))=G_{uv}$, which vanishes for
+$\{u,v\}\notin\T$. By Lemma~\ref{lem:shape}(iii) every off-diagonal term of $M$ vanishes, and by
+Lemma~\ref{lem:shape}(ii) $M_{ii}=t_{T_i}\det\Phi_{Y_i}\ne0$. So $M$ is diagonal and non-singular.
+\end{proof}
+
+Theorem U contains Theorem R, since a restricted family has $Y_i=X\supseteq U$.
+
+\subsection{Theorem C1}
+
+For $x\in X$ write $\varphi(x)=\sum_r\varphi_r(x)x_r\in R^{(1)}_\F$, and for
+$Z\subseteq X$ write $\varphi(Z)=\prod_{z\in Z}\varphi(z)$. The coefficient of $x_1\cdots x_n$ in
+$\varphi(Z)$, for $|Z|=n$, is a permanent, which equals $\br Z$ in characteristic $2$.
+
+\begin{theorem}[Theorem C1]\label{thm:C1}
+Let $b\ge a\ge2$ and let $(A_i,B_i)_{i\in I}$ satisfy~\ref{cond1}; validity is not required. Let $D$ be the
+digraph on $I$ with an arc $i\to j$ ($i\neq j$) if and only if $S_i\cap C_j=\emptyset$ and some
+$P\in\T$ is disjoint from $S_i\cup C_j$. If $D$ is acyclic, then $|I|\le f(a,b)$.
+\end{theorem}
+
+\begin{proof}
+Let $\varphi$ be generic, let $\lambda_P$ ($P\in\T$) be further
+indeterminates, and let $\omega=\sum_{P\in\T}\lambda_P\varphi(P)\in R^{(2)}_\F$. Let $M'_{ij}$ be
+the coefficient of $x_1\cdots x_n$ in $\omega\,\varphi(S_i)\,\varphi(C_j)$, so that
+$M'_{ij}=\sum_{P\in\T}\lambda_P\,\br{S_i\uplus P\uplus C_j}$.
+A term is non-zero only if $S_i$, $P$ and $C_j$ are pairwise disjoint. So for $i\neq j$ we have
+$M'_{ij}\equiv0$ unless $i\to j$, and in a topological order of $D$ the matrix $M'$ is triangular.
+The entry $M'_{ii}$ contains the term $\lambda_{T_i}\br{Y_i}\not\equiv0$, and all other terms carry
+other indeterminates $\lambda_P$, so $M'_{ii}\not\equiv0$. Hence $\det M'\not\equiv0$.
+On the other hand $M'=\sigma^{\top}\,\Xi_\omega\,\gamma$, where $\Xi_\omega$ is the matrix of
+$D^{(d)}_\omega$ and $\sigma,\gamma$ record the coefficients of $\varphi(S_i)$ and $\varphi(C_j)$. So
+$m=\rk M'\le r_d(\omega)\le g(n,d)=f(a,b)$.
+\end{proof}
+
+Theorem C1 contains Theorem R: in a restricted valid family an arc $i\to j$ would force
+$P=X\setminus(S_i\cup C_j)=A_j\cap B_i\in\T$, contradicting validity. C1 certifies $\det M'$, not $\det M$,
+so it may be applied to a whole family but not combined over strong components with the other criteria.
+
+\subsection{Core specialisations: Theorems O\texorpdfstring{$'$}{'}, O3 and H1}\label{sec:O}
+
+\begin{definition}[core specialisation]\label{def:NK}
+Let $K\subseteq X$ with $|K|=n$, index the basis of $V=\F^K$ by $K$, and put $O=X\setminus K$. Let
+$\T_K=\{P\in\T:P\subseteq K\}$ and $U_K=\bigcup\T_K$. Over
+$\F=\GF(g_c:c\in\T_K;\ \psi_r(y):r\in K,\,y\in O)$, set
+$\varphi_K(p)=e_p$ for $p\in K$ and $\varphi_K(y)=\psi(y)=\sum_{r\in K}\psi_r(y)e_r$ for $y\in O$,
+and let $\Lambda_K$ be the alternating form with $\Lambda_K(e_r,e_s)=g_{\{r,s\}}$ if
+$\{r,s\}\in\T_K$ and $0$ otherwise. Put $N_K=M(\varphi_K,\Lambda_K)$.
+\end{definition}
+
+$N_K$ is a specialisation of the generic meet matrix, so $\det N_K\not\equiv0$ implies property N.
+
+\begin{lemma}\label{lem:values}
+Let $Q=\{u,v\}\subseteq X$.
+(a) If $Q\subseteq K$, then $\Lambda_K(\varphi_KQ)=g_Q$ when $Q\in\T_K$, and $0$ otherwise.
+(b) If $Q=\{y,v\}$ with $y\in O$, $v\in K$, then $\Lambda_K(\varphi_KQ)=\sum_{r:\{r,v\}\in\T_K}\psi_r(y)g_{\{r,v\}}$, which is $\not\equiv0$ iff $v\in U_K$.
+(c) If $Q\subseteq O$, then $\Lambda_K(\varphi_KQ)=\sum_{\{r,s\}\in\T_K}(\psi_r(u)\psi_s(v)+\psi_s(u)\psi_r(v))g_{\{r,s\}}$, which is $\not\equiv0$ iff $\T_K\ne\emptyset$.
+Moreover $\br[\varphi_K]{Y}=\det(\psi_r(y))_{r\in K\setminus Y,\,y\in Y\setminus K}\not\equiv0$ for every $n$-set $Y\subseteq X$.
+\end{lemma}
+
+\begin{proof}
+Direct expansion; in (c) the coefficients are non-zero because $u\ne v$ and $r\ne s$. For the last claim expand along the unit columns.
+\end{proof}
+
+For a $2$-set $Q$ let $\Cl(Q)\subseteq\T_K$ be the set of classes $c$ whose variable $g_c$ occurs in $\Lambda_K(\varphi_KQ)$:
+$\{Q\}\cap\T_K$ if $Q\subseteq K$; $\{c\in\T_K:v\in c\}$ if $Q\cap K=\{v\}$; and $\T_K$ if $Q\subseteq O$.
+
+\begin{lemma}[cross terms]\label{lem:cross}
+Let the family be valid, $i\neq j$, and $Q\subseteq A_i$ a $2$-set with $W=A_i\cap B_j\subseteq Q$ and $\Cl(Q)\neq\emptyset$. Then
+$Q\not\subseteq K$ and $W\setminus K\neq\emptyset$.
+\end{lemma}
+
+\begin{proof}
+If $Q\subseteq K$, then $Q\in\T$ and $W\subseteq Q$, contradicting validity. If $Q=\{y,v\}$ with $y\in O$, then $v\in U_K\subseteq U$; if $y\notin W$ then
+$W\subseteq\{v\}$ lies in $\dT$, contradicting validity; so $y\in W\setminus K$. If $Q\subseteq O$, then $\emptyset\ne W\subseteq O$.
+\end{proof}
+
+Let $D_K$ be the digraph on $I$ with an arc $i\to j$ ($i\ne j$) if and only if $|A_i\cap B_j|\le2$ and $(A_i\cap B_j)\setminus K\neq\emptyset$.
+
+\begin{theorem}[Theorem O$'$]\label{thm:Oprime}
+Let $b\ge a\ge2$, and let the family be valid. Suppose that some $n$-set $K\subseteq X$ satisfies
+\begin{enumerate}[label=(\alph*)]
+\item for every $i$: $T_i\subseteq K$; or $T_i\cap K=\{v\}$ with $v\in U_K$; or $T_i\cap K=\emptyset$ and $\T_K\neq\emptyset$;
+\item $D_K$ is acyclic.
+\end{enumerate}
+Then $\det N_K\not\equiv0$, and hence $|I|\le f(a,b)$.
+\end{theorem}
+
+\begin{proof}
+By Lemmas~\ref{lem:shape}(ii) and~\ref{lem:values}, $(N_K)_{ii}=\Lambda_K(\varphi_KT_i)\br[\varphi_K]{Y_i}$, and both factors are $\not\equiv0$ by (a).
+For $i\neq j$, every non-zero term of $(N_K)_{ij}$ has $A_i\cap B_j\subseteq Q$ and $\Cl(Q)\ne\emptyset$, so $(N_K)_{ij}\not\equiv0$ implies $i\to j$ in
+$D_K$ by Lemma~\ref{lem:cross}. A permutation $\pi\neq\id$ with all $(N_K)_{i\pi(i)}\not\equiv0$ would contain a directed cycle of $D_K$. So
+$\det N_K=\prod_i(N_K)_{ii}\not\equiv0$.
+\end{proof}
+
+\begin{corollary}[Corollary O1]\label{cor:O1}
+Let the family be valid with $|X|=n+1$. If some point of $X$ lies in no $T_k$, then $|I|\le f(a,b)$ (indeed $\det M\not\equiv0$).
+\end{corollary}
+
+\begin{proof}
+Let $x\in X\setminus U$ and $K=X\setminus\{x\}$. Then $U\subseteq K$, so (a) holds. An arc $i\to j$ of $D_K$ requires
+$x\in A_i\cap B_j$, and $x\notin U$ gives $x\in S_i$ and $x\in C_j$. Since $S_j\cap C_j=\emptyset$, no vertex has both an in-arc and an
+out-arc, so $D_K$ has no directed path of length $2$.
+\end{proof}
+
+\begin{theorem}[Theorem O3]\label{thm:O3}
+Let the family be valid and $K\subseteq X$ an $n$-set with $\T_K\ne\emptyset$. For $i,j\in I$ let
+$L_{ij}=\bigcup\{\Cl(Q):Q\in\binom{A_i}{2},\ A_i\cap B_j\subseteq Q\}$ (so $L_{ii}=\Cl(T_i)$). Let $w:\T_K\to\mathbb R$ be any weight function, and put
+$W_{ij}=\max_{c\in L_{ij}}w(c)$, with $W_{ij}=-\infty$ if $L_{ij}=\emptyset$. Suppose that every
+$L_{ii}$ is non-empty and that the identity is the unique permutation $\pi$ of $I$ maximising
+$\sum_iW_{i\pi(i)}$. Then $\det N_K\not\equiv0$, and hence $|I|\le f(a,b)$.
+\end{theorem}
+
+\begin{proof}
+Each entry of $N_K$ is linear in the variables $g_c$: $(N_K)_{ij}=\sum_{c}g_c\,\nu^c_{ij}(\psi)$, and the support $\{c:\nu^c_{ij}\not\equiv0\}$ is contained in
+$L_{ij}$. For $i=j$ it equals $L_{ii}$, since the coefficients are $\br[\varphi_K]{Y_i}$ if $T_i=c$; $\psi_r(y)\br[\varphi_K]{Y_i}$ if $T_i=\{y,v\}$, $y\in O$, $c=\{r,v\}$;
+and $(\psi_r(y)\psi_s(y')+\psi_s(y)\psi_r(y'))\br[\varphi_K]{Y_i}$ if $T_i=\{y,y'\}\subseteq O$, $c=\{r,s\}$; all are $\not\equiv0$.
+Grade monomials in the $g_c$ by $w$. In $\det N_K=\sum_\pi\prod_i(N_K)_{i\pi(i)}$ every $g$-monomial from $\pi$ has weight at most
+$\sum_iW_{i\pi(i)}$, which is strictly less than $w^*=\sum_iW_{ii}$ when $\pi\ne\id$. Hence the weight-$w^*$ component of $\det N_K$ is
+$\prod_i\mathrm{top}(N_K)_{ii}$, where $\mathrm{top}(N_K)_{ii}=\sum_{c\in L_{ii},\,w(c)=W_{ii}}g_c\nu^c_{ii}$. Each factor is a non-zero polynomial
+(possibly a sum when several classes tie), so the product is non-zero.
+\end{proof}
+
+Theorem O$'$ is the special case of O3 in which $D_K$ is acyclic; Theorem O$'$ contains Theorem R (take $K=X$).
+
+\begin{theorem}[Theorem H1]\label{thm:H1}
+Let the family be valid and $K\supseteq U$ an $n$-set. Suppose $X\setminus K$ has a linear order $<$ such that, for every item $j$,
+every point of $C_j\setminus K$ precedes every point of $S_j\setminus K$. Then $\det N_K\not\equiv0$, so $|I|\le f(a,b)$.
+\end{theorem}
+
+\begin{proof}
+Suppose $D_K$ has a cycle $i_1\to\dots\to i_L\to i_1$ ($L\ge2$). Each arc carries a point $y_t\in(A_{i_t}\cap B_{i_{t+1}})\setminus K$.
+As $y_t\notin U$, $y_t\in S_{i_t}$ and $y_t\in C_{i_{t+1}}$. At $i_{t+1}$ we have $y_t\in C_{i_{t+1}}\setminus K$ and $y_{t+1}\in S_{i_{t+1}}\setminus K$,
+so $y_t<y_{t+1}$, and going around the cycle gives a contradiction. Since $U\subseteq K$, condition (a) of Theorem~O$'$ holds; apply it.
+\end{proof}
+
+Corollary~O1 is the case $|X|=n+1$ of Theorem~H1, where the order condition is vacuous.
+
+\subsection{Triangular criteria and \texorpdfstring{$A$}{A}-systems}\label{sec:triang}
+
+\begin{proposition}[triangular symplectic criterion]\label{prop:P4}
+Let $(A_i,B_i)_{i\in I}$ be valid. Suppose there exist a linear order $\prec$ on $I$, an integer $d'$, an alternating form $\omega$ on $W=\F^{d'}$
+over an infinite field $\F$ of characteristic $2$, and a map $\bar\varphi:X\to W$ such that
+\begin{enumerate}[label=(\alph*)]
+\item $\omega(\bar\varphi p,\bar\varphi q)\ne0$ for every $T$-pair $\{p,q\}$;
+\item $\bar\varphi(Y_i)$ spans $W$ for every $i$;
+\item for every arc $(i,j)$ with $j\prec i$, and every pair $Q$ with $A_i\cap B_j\subseteq Q\subseteq A_i$, $\omega(\bar\varphi Q)=0$.
+\end{enumerate}
+Then $\det M\not\equiv0$ and $|I|\le f(a,b)$.
+\end{proposition}
+
+\begin{proof}
+By (b), $d'\le n$. Let $V=W\oplus\F^{n-d'}$ and $\varphi(x)=(\bar\varphi(x),\rho(x))$, where the coordinates of the $\rho(x)$ are independent indeterminates;
+let $F$ be the pullback of $\omega$. Laplace expansion along the first $d'$ rows gives $\br{Y_i}=\sum_J\det\bar\varphi(J)\det\rho(Y_i\setminus J)$ over $d'$-subsets
+$J\subseteq Y_i$; distinct $J$ give polynomials in disjoint sets of variables, and by (b) some $\det\bar\varphi(J)\ne0$, so $\br{Y_i}\ne0$. With (a),
+$M_{ii}=\omega(\bar\varphi T_i)\br{Y_i}\ne0$. If $j\prec i$, either $|A_i\cap B_j|\ge3$ and $M_{ij}=0$, or every possibly non-zero term has
+$A_i\cap B_j\subseteq Q\subseteq A_i$ and $F(\varphi Q)=\omega(\bar\varphi Q)=0$ by (c). So $M$ is triangular with non-zero diagonal.
+\end{proof}
+
+The proposition must be read over a field of characteristic $2$: a representation in another characteristic gives no bound, since Lemma~R fails there.
+Validity is what makes (a) and (c) compatible: no $T$-pair is ever one of the pairs $Q$ in (c).
+Whether every valid family admits such data is open (it would imply the conjecture).
+
+\begin{proposition}[Proposition E]\label{prop:E}
+Let $(A_i,B_i)_{i\in I}$ be valid and $V=\F^n$, $\F$ infinite of characteristic $2$. Suppose there are $\varphi:X\to V$, an alternating form $F$ on $V$,
+a linear order $\prec$ on $I$, and for each $j$ a set $Z_j\supseteq T_j$ with $Z_j\cap A_j=T_j$, such that
+\begin{enumerate}[label=(E\arabic*)]
+\item $F(\varphi p,\varphi q)\neq0$ for every $T$-pair $\{p,q\}$;
+\item $\varphi(S_j)$ is linearly independent modulo $\operatorname{span}\varphi(Z_j)$, for every $j$;
+\item for every $j\prec i$ with $|A_i\cap Z_j|\le2$: $F(\varphi Q)=0$ for every pair $Q$ with $A_i\cap Z_j\subseteq Q\subseteq A_i$.
+\end{enumerate}
+Then the $c_i$ are linearly independent, so $|I|\le f(a,b)$.
+\end{proposition}
+
+\begin{proof}
+By (E2), $\operatorname{span}\varphi(S_j)\oplus\operatorname{span}\varphi(Z_j)$ is direct; extend $\operatorname{span}\varphi(Z_j)$ by a complement to a $b$-space
+$L_j$ with $L_j\oplus\operatorname{span}\varphi(S_j)=V$, and let $\lambda_j\in\Lambda^bV$ be the wedge of a basis of $L_j$. Put $P_{ij}=c_i\wedge\lambda_j$.
+A term $Q$ of $c_i$ with $(A_i\setminus Q)\cap Z_j\ne\emptyset$ vanishes against $\lambda_j$, because $\varphi(x)\in L_j$ for $x\in Z_j$. So only
+$Q\supseteq A_i\cap Z_j$ survive; none if $|A_i\cap Z_j|\ge3$, and for $j\prec i$ all vanish by (E3). For $i=j$ only $Q=T_j$ survives and
+$P_{jj}=F(\varphi T_j)\,\varphi(S_j)\wedge\lambda_j\ne0$. So $P$ is triangular with non-zero diagonal, the $c_i$ are independent, and
+Lemma~\ref{lem:Aside} applies.
+\end{proof}
+
+Proposition~\ref{prop:P4} is the case $Z_j=B_j$, $\varphi=(\bar\varphi,\rho)$; for generic $\rho$, condition (E2) is equivalent to: for each $j$, either $\bar\varphi(Y_j)$
+spans $W$, or $\bar\varphi(S_j)$ is independent modulo $\operatorname{span}\bar\varphi(B_j)$. (An equivalent ``kernel'' form of (b) holds only when
+$\bar\varphi$ is a full-rank symplectic factor, i.e.\ $d'=\rk G$ for the Gram matrix $G=\bar\varphi^{\top}\omega\bar\varphi$.)
+
+\begin{corollary}[Corollary D2]\label{cor:D2}
+If the arcs $(i,j)$ with $A_i\cap B_j\subseteq U$ form an acyclic digraph, then $|I|\le\binom{n-2}{a-2}$.
+\end{corollary}
+
+\begin{proof}
+Apply Proposition~\ref{prop:P4} with $d'=2$: $\bar\varphi=0$ on $X\setminus U$, generic on $U$, and $\prec$ a topological order of the arcs with labels inside $U$.
+(a) and (b) hold generically ($\bar\varphi(T_i)$ spans $W$). A backward arc has a label containing a point $y\notin U$; every $Q\supseteq W$ contains $y$, and
+$\omega(\bar\varphi Q)=0$. Since $F$ has rank $2$, the rank bound is $\binom{n-2}{a-2}$ (Remark~\ref{rem:furedi}).
+\end{proof}
+
+Only the $A$-sides enter the $c$-vectors. We record two results on this ``$A$-system'' point of view.
+
+\begin{lemma}[property P1]\label{lem:P1}
+In a valid family, if $i\ne j$ and $S_j\subseteq A_i$, then $A_i\setminus S_j\notin\T$. Also $A_j\setminus S_j=T_j\in\T$, and the $S_j$ are distinct.
+\end{lemma}
+
+\begin{proof}
+$B_j\cap S_j=\emptyset$, so $A_i\cap B_j\subseteq A_i\setminus S_j$, a $2$-set; if it were some $T_k$, validity would fail. If $S_j=S_k$ with $j\ne k$ then
+$S_j\subseteq A_k$ and $A_k\setminus S_j=T_k\in\T$.
+\end{proof}
+
+\begin{theorem}[Theorem A$_n$]\label{thm:An}
+If $|\bigcup_iA_i|\le n$, then $|I|\le f(a,b)$; the $B_i$ may use any number of further points.
+\end{theorem}
+
+\begin{proof}
+Embed $\bigcup_iA_i$ into the coordinates of $\F^n$, and take $F=\sum_{P\in\T}e_P^*$. Then
+\[
+c_i=\sum_{P\in\T,\,P\subseteq A_i}e_{A_i\setminus P},\qquad\text{so the coefficient of $e_{S_j}$ in $c_i$ is}\qquad
+[S_j\subseteq A_i\text{ and }A_i\setminus S_j\in\T]=\delta_{ij}
+\]
+by Lemma~\ref{lem:P1}. So the $c_i$ are independent; apply Lemma~\ref{lem:Aside}.
+\end{proof}
+
+\begin{lemma}[Ghost Lemma]\label{lem:ghost}
+Call a list $(A_i,T_i)_{i\in I}$ with $T_i\subseteq A_i$, $|A_i|=a$, \emph{$c$-independent in dimension $N$} if the vectors $\iota_F\varphi(A_i)$ are independent for
+generic $\varphi:\bigcup A_i\to\F^N$ and generic $F$. Let $\Gamma\subseteq\bigcup A_i$ be a set of points lying in no $T_i$, and for $R\subseteq\Gamma$ put
+$\mathcal S_R=\{(A_i\setminus R,T_i):A_i\cap\Gamma=R\}$. If every $\mathcal S_R$ is $c$-independent in dimension $N-|\Gamma|$, then the list is $c$-independent in dimension $N$.
+\end{lemma}
+
+\begin{proof}
+Take $\varphi(\Gamma)$ independent and inside $\operatorname{rad}F$, everything else generic, and write $V=\operatorname{span}\varphi(\Gamma)\oplus V'$. With
+$R_i=A_i\cap\Gamma$ and $A_i'=A_i\setminus R_i$, every $Q$ meeting $R_i$ has $F(\varphi Q)=0$, so $c_i=\varphi(R_i)\wedge\iota_F\varphi(A_i')$. Expanding
+$\varphi(y)=\varphi'(y)+\gamma(y)$ shows $c_i=\varphi(R_i)\wedge c_i'+(\text{components in }\varphi(R')\wedge\Lambda V'\text{ with }R'\supsetneq R_i)$, where $c_i'$ is
+the $c$-vector of $\mathcal S_{R_i}$ in $V'$. Since $\Lambda V=\bigoplus_{R\subseteq\Gamma}\varphi(R)\wedge\Lambda V'$, a relation $\sum\lambda_ic_i=0$ with $R$ minimal
+among the $R_i$ with $\lambda_i\ne0$ yields, in the $R$-component, a relation among the $c'_i$ of $\mathcal S_R$.
+\end{proof}
+
+The decomposition is tight for $f$: $\sum_r\binom{|\Gamma|}{r}g(n-|\Gamma|,a-2-r)=g(n,a-2)$ by Lemma~\ref{lem:ident}\ref{I4}.
+
+\begin{remark}\label{rem:Arec}
+A recursive certificate built from the Ghost Lemma with leaves ``at most one item'' and Theorem A$_n$ was proposed in our notes; as first stated, its
+leaf rule was wrong (a single item with $|A_i|>N$ has $c_i=0$). With the leaf rule ``no item, or one item with $|A_i|\le N$'' the recursion is sound.
+Property~P1 alone does not imply $c$-independence: there are lists with property~P1, every point a $T$-point and $|\bigcup A_i|=N+1$, whose $c$-rank is
+$g(N,a-2)<m$ [computed]. So a proof through $A$-systems must carry more information about the $B$-sides than property~P1.
+\end{remark}
+
+%======================================================================
+\section{Exact reductions}\label{sec:red}
+
+The reductions below come in two kinds. \emph{Determinant-level} reductions show that property N (or $\NA$) of a family follows from the same property of
+smaller families. \emph{Bound-level} reductions show $|I|\le f(a,b)$ assuming the conjecture for types $(a',b')$ with $a'+b'<a+b$; they are
+\emph{conditional}, and are used inside an induction on $a+b$ whose base cases are $a\le4$ (Theorem~\ref{thm:4}) and the restricted case (Theorem~\ref{thm:R}).
+Validity is symmetric in $A$ and $B$, so a family of type $(a,b)$ with $a>b$ may be transposed.
+
+\subsection{Merging}
+
+\begin{lemma}[merge]\label{lem:merge}
+Let $x,y\notin U$ be two points that lie in no common $Y_i$. Identifying $x$ and $y$ gives a valid family of the same type and size, with the same $\T$, on
+$|X|-1$ points; its meet matrix is the specialisation $\varphi(x)=\varphi(y)$ of the original one.
+\end{lemma}
+
+\begin{proof}
+Every set contains at most one of $x,y$, so sizes are unchanged, and the merged point $z$ cannot enter any $T_i$. For $i\ne j$ the new intersection is the renamed old
+one, or that set plus $z$; in the first case it is not in $\dT$, and in the second it contains $z\notin U$, while $\dT$ consists of subsets of $U$. Distinct items stay
+distinct, since $A'_i=A'_j$ would give $A'_i\cap B'_j=T_j$.
+\end{proof}
+
+Both hypotheses are needed: merging a $T$-point with a non-$T$-point, or two co-occurring non-$T$-points, breaks validity in explicit examples.
+
+\subsection{Splitters}
+
+A \emph{splitter} is a point $x\notin U$ that lies in every $Y_i$. Put $I_A=\{i:x\in A_i\}$, $I_B=\{i:x\in B_i\}$, so $I=I_A\sqcup I_B$, and
+\[
+  \cF_1=\{(A_i\setminus x,B_i):i\in I_A\}\ \text{of type }(a-1,b),\qquad \cF_2=\{(A_i,B_i\setminus x):i\in I_B\}\ \text{of type }(a,b-1).
+\]
+
+\begin{lemma}[splitter]\label{lem:split}
+$\cF_1$ and $\cF_2$ are valid. Moreover, at a point with $\varphi(x)\in\operatorname{rad}F$ (otherwise generic), with rows and columns ordered $(I_A,I_B)$,
+\[
+  M=\begin{pmatrix}M(\cF_1)&0\\ *&M(\cF_2)\end{pmatrix},\qquad\text{so}\qquad \det M=\det M(\cF_1)\det M(\cF_2),
+\]
+where $M(\cF_1),M(\cF_2)$ are meet matrices in $V/\langle\varphi x\rangle$ for the induced generic data.
+\end{lemma}
+
+\begin{proof}
+For $i\ne j$ in $I_A$, $x\in S_j$, so $x\notin B_j$ and $(A_i\setminus x)\cap B_j=A_i\cap B_j$; for $i\ne j$ in $I_B$, $x\notin A_i$ and $A_i\cap(B_j\setminus x)=A_i\cap B_j$.
+The diagonals stay $T_i$ and the $T$-sets of $\cF_1,\cF_2$ are subsets of $\T$, so their down-sets are smaller. For $i\in I_A$, $j\in I_B$, every surviving term has
+$x\in Q$ and $F(\varphi x,\cdot)=0$: this is the zero block. For $i,j\in I_A$ the surviving $Q$ avoid $x$, and expanding along the column $\varphi(x)$ gives the meet
+matrix of $(A_i\setminus x,B_j)$ in $V/\langle\varphi x\rangle$; similarly for $I_B$.
+\end{proof}
+
+\begin{corollary}\label{cor:split}
+(a) (Bound level, conditional.) If a valid family of type $(a,b)$ with $b\ge a\ge3$ has a splitter, then $m\le f(a,b)$, assuming the conjecture at $a+b-1$;
+for $b=a$ even $m\le f(a,a)-2^{a-2}$.
+(b) (Determinant level.) Property N for all valid families follows from property N for splitter-free valid families (base: $a=2$ or $b=2$, where $m\le1$).
+\end{corollary}
+
+\begin{proof}
+(a) $m\le f(a-1,b)+f'$, where $f'=f(a,b-1)$ if $b>a$ and $f'=f(a-1,a)$ (after transposing $\cF_2$) if $b=a$; apply Lemma~\ref{lem:ident}\ref{I5}.
+(b) Induction on $a+b$ using Lemma~\ref{lem:split}, transposing when needed; merging is a specialisation, so merge-created splitters may also be used.
+\end{proof}
+
+\subsection{Shrinking, exchange, and multi-part decompositions}
+
+\begin{lemma}[SD, shrinking decomposition]\label{lem:SD}
+Suppose $I=I_1\sqcup I_2$, with $s_i\in S_i$ for $i\in I_1$ and $c_i\in C_i$ for $i\in I_2$, such that both
+$\cF_1=\{(A_i\setminus s_i,B_i)\}_{I_1}$ and $\cF_2=\{(A_i,B_i\setminus c_i)\}_{I_2}$ are valid (each with respect to its own down-set). Then $m\le f(a,b)$,
+assuming the conjecture at $a+b-1$ (conditional); for $b=a$, $m\le f(a,a)-2^{a-2}$.
+\end{lemma}
+
+\begin{proof}
+Deleting an $S$-point or a $C$-point keeps $|T_i|=2$, the types are $(a-1,b)$ and $(a,b-1)$, and the count is as in Corollary~\ref{cor:split}.
+\end{proof}
+
+\begin{lemma}[XS, exchange-splitter]\label{lem:XS}
+Fix $x\notin U$ and $I_0=\{j:x\notin Y_j\}$. For $j\in I_0$, an \emph{$A$-move} replaces $A_j$ by $T_j\cup\{x\}\cup R$ with $R\subseteq X\setminus(B_j\cup\{x\})$ and
+$|R|=a-3$; it is \emph{admissible} if the new $A_j$ meets every $B_i$ ($i\ne j$, $x\notin B_i$) in a set outside $\dT$. $B$-moves are defined symmetrically.
+If every $j\in I_0$ has an admissible move, applying all of them gives a valid family of the same type and size in which $x$ is a splitter.
+\end{lemma}
+
+\begin{proof}
+If $A_j$ and $B_k$ were both moved, their intersection contains $x\notin U$. Every other new intersection is one checked by admissibility, or contains $x$.
+$A_j\cap B_j=T_j$ is kept and $\T$ is unchanged. So the moves are independent of each other.
+\end{proof}
+
+\begin{lemma}[$MD_k$, multi-part decomposition]\label{lem:MD}
+Let the family be valid of type $(a,b)$ and $k\ge1$. Suppose $I=\bigsqcup_{\rho\in\{0,1\}^k}I_\rho$ and, for $i\in I_\rho$ with $p=|\rho|$, there are
+$D_i\subseteq S_i$ with $|D_i|=p$ and $E_i\subseteq C_i$ with $|E_i|=k-p$, such that every part $\cF_\rho=\{(A_i\setminus D_i,B_i\setminus E_i):i\in I_\rho\}$
+is valid with respect to its own down-set. Then, assuming the conjecture for all types with $a'+b'=a+b-k$ (conditional),
+$m\le\sum_\rho\phi(a-|\rho|,b-k+|\rho|)\le f(a,b)$.
+\end{lemma}
+
+\begin{proof}
+Deletions avoid $T_i$, so $(A_i\setminus D_i)\cap(B_i\setminus E_i)=T_i$; a non-empty part has type $(a-p,b-k+p)$ with both entries at least $2$. Each part is
+bounded by the induction hypothesis (after transposing), and Lemma~\ref{lem:pascal} bounds the sum.
+\end{proof}
+
+$MD_1$ is Lemma~SD. For $k\ge2$, parts of the same type need not be valid jointly. For $k=2$ and $a=b$ the bound is strict ($40<48$ at $(5,5)$).
+
+\subsection{A \texorpdfstring{$T$}{T}-pair in split position}
+
+\begin{theorem}[Theorem P6]\label{thm:P6}
+Let $P=\{p,q\}\in\T$, and suppose that every item has $T_i=P$, or $p\in S_i$ and $q\in C_i$, or $q\in S_i$ and $p\in C_i$. Then
+$m\le\binom{n-2}{a-2}+2f(a-1,b-1)=f(a,b)$, assuming the conjecture at $a+b-2$ (conditional; unconditional if $a\le5$, where the smaller parts have $a-1\le4$).
+\end{theorem}
+
+\begin{proof}
+\emph{The class $I_P=\{i:T_i=P\}$.} For $i\ne j$ in $I_P$, $S_i\cap P=C_j\cap P=\emptyset$, so $A_i\cap B_j=P\cup(S_i\cap C_j)$. Validity forces $S_i\cap C_j\ne\emptyset$,
+while $S_i\cap C_i=\emptyset$; so $(S_i,C_i)_{I_P}$ is a Bollob\'as system of type $(a-2,b-2)$ and $|I_P|\le\binom{n-2}{a-2}$.
+\emph{The class $I_{pq}=\{i:p\in S_i,\ q\in C_i\}$.} Replace item $i$ by $(A_i\setminus p,B_i\setminus q)$. Then $T_i$ is kept and the type is $(a-1,b-1)$. For $i\ne j$
+in $I_{pq}$, $p\notin B_j$ and $q\notin A_i$, so $(A_i\setminus p)\cap(B_j\setminus q)=A_i\cap B_j$, and the class's down-set lies in $\dT$; so it is valid.
+\emph{The class $I_{qp}$} is symmetric. The three classes cover $I$, and Lemma~\ref{lem:ident}\ref{I1} gives the sum.
+\end{proof}
+
+A determinant-level version of P6 is Proposition~\ref{prop:P6det} (excess $1$) and Theorem~\ref{thm:L6} (excess $2$).
+
+\subsection{Cores and monotonicity}
+
+\begin{definition}[core]\label{def:core}
+A valid family of type $(a,b)$ with $5\le a\le b$ is a \emph{core} if it is not restricted, is not covered by Corollary~O1 or Theorem~U, and, after maximal merging
+(Lemma~\ref{lem:merge}) and re-applying these leaf tests, admits no splitter, no shrinking decomposition and no admissible XS move-set.
+\end{definition}
+
+\begin{theorem}[reduction to cores]\label{thm:cores}
+If every core of every type satisfies $m\le f(a,b)$, then Conjecture~\ref{conj:main} holds. The same is true if ``core'' is further restricted to families that are also
+$MD_2$-irreducible and admit no split $T$-pair.
+\end{theorem}
+
+\begin{proof}
+Induction on $a+b$. The base cases are $a\le4$ (Theorem~\ref{thm:4}) and the restricted, O1 and U cases. Merging preserves type and size. A family with a splitter, a
+shrinking decomposition, an XS move-set (which produces a splitter), an $MD_2$ decomposition or a split $T$-pair is bounded by
+Corollary~\ref{cor:split}, Lemmas~\ref{lem:SD}--\ref{lem:MD} or Theorem~\ref{thm:P6} and the induction hypothesis.
+\end{proof}
+
+\begin{lemma}[Lemma M, monotonicity]\label{lem:M}
+Let $C\subseteq\cF$ be valid families of type $(a,b)$, $5\le a\le b$, on the \emph{same} ground set $X$. If $C$ is a core in which no merge is possible, then so is $\cF$.
+\end{lemma}
+
+\begin{proof}
+$U_C\subseteq U_\cF$, so $\dT_C\subseteq\dT_\cF$. Neither family is restricted. If $|X|=n+1$, then $U_C=X$, so $U_\cF=X$. Some item of $C$ has
+$U_C\not\subseteq Y_i$, hence $U_\cF\not\subseteq Y_i$. Two points of $X\setminus U_\cF$ are non-$U_C$ points, which co-occur in some $Y_i$ of $C$, hence of $\cF$.
+A splitter of $\cF$ is a splitter of $C$. An SD or XS structure for $\cF$ restricts to one for $C$: subfamilies of valid parts are valid, and admissibility against
+$\dT_\cF$ is stronger than against $\dT_C$. The same restriction argument applies to $MD_k$ and P6.
+\end{proof}
+
+The hypotheses ``same ground set'' and ``merge-free'' cannot be dropped: new points can break merge-freeness.
+
+\begin{remark}\label{rem:coresbig}
+By Lemma~\ref{lem:M}, irreducibility is closed upwards on a fixed ground set, so it cannot force $m$ to be small. Growing cores on their own ground sets produced
+excess-$2$ cores with $m=42$ at $(5,5)$ ($f=48$) and $m=68$ at $(5,6)$ ($f=75$) [computed]. Most cores in our data have $|X|=n+1$ and $U=X$; the
+reductions remove almost nothing there (only $3$ of $10\,829$ non-perfect-matching cores and none of $3\,653$ perfect-matching cores have a split $T$-pair).
+\end{remark}
+
+%======================================================================
+\section{Ground sets of size \texorpdfstring{$n+1$}{n+1}}\label{sec:np1}
+
+Throughout this section $|X|=n+1$. If $U\ne X$, Corollary~O1 applies, so assume $U=X$. Then $Y_i=X\setminus\{r_i\}$ for a unique point $r_i$, and
+$|A_i\cap B_j|\ge a+b-(n+1)=1$; since singletons of $U$ lie in $\dT$, validity gives
+\begin{equation}\tag{$*$}\label{eq:star}
+|A_i\cap B_j|\ge2\qquad\text{for all }i\ne j.
+\end{equation}
+For an arc $(i,j)$ (now $|W_{ij}|=2$) let $r_{ij}$ be the unique point of $X\setminus(A_i\cup B_j)$. For $x\in X$ let $I_x=\{i:x\in T_i\}$.
+
+\subsection{The \texorpdfstring{$n+1$}{n+1} formula and Theorem \texorpdfstring{$\Qs$}{Q-sharp}}
+
+\begin{lemma}[Lemma 1]\label{lem:np1}
+Let $|X|=n+1$ and assume~\eqref{eq:star}. Let $\varphi:\F^X\to\F^n$ be surjective with kernel $\langle v\rangle$, $F$ a $2$-form on $\F^n$ and $G(u,w)=F(\varphi u,\varphi w)$.
+Then, up to one non-zero global constant,
+\[
+M_{ij}=G(W_{ij})\,v(r_{ij})\ \text{for an arc},\qquad M_{ij}=0\ \text{if }i\ne j,\ |A_i\cap B_j|\ge3,\qquad M_{ii}=G(T_i)\,v(r_i).
+\]
+Conversely, every pair $(G,v)$ with $G$ alternating on $\F^X$, $v\ne0$ and $Gv=0$ arises from some $(\varphi,F)$. So property N for the family says that
+$\det[G(W_{ij})v(r_{ij})]\not\equiv0$ on $\{(G,v):Gv=0\}$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:shape}, for $|W_{ij}|=2$ only $Q=W_{ij}$ survives and $(A_i\setminus W)\cup B_j=X\setminus r_{ij}$; on the diagonal $Q=T_i$ and $Y_i=X\setminus r_i$.
+For $\varphi$ of rank $n$ with kernel $\langle v\rangle$, the vector of maximal minors $r\mapsto\det\varphi(X\setminus r)$ lies in the kernel (expand an
+$(n+1)\times(n+1)$ determinant with a repeated row; no signs in characteristic $2$), so it equals $c\,v$ with $c\ne0$. Conversely $Gv=0$ gives $G(v,\cdot)=0$,
+so $G$ descends to a form on $\F^X/\langle v\rangle\cong\F^n$.
+\end{proof}
+
+\begin{lemma}[Lemma 2, the $x$-pivot family]\label{lem:pivot}
+Let the family be valid with $U=X$, fix $x\in X$, $K=X\setminus x$, $p\in\F^K$ and $v=e_x+p$. Let $G_K$ be alternating on $K$ and supported on
+$\T_K=\{P\in\T:x\notin P\}$, put $q=G_Kp$, and define $G$ by $G|_K=G_K$, $G(x,u)=q_u$. Then $Gv=0$, every arc with $x\notin W_{ij}$ has entry $0$, and
+\[
+  \det M=\prod_{i\notin I_x}G(T_i)v(r_i)\cdot\det M[I_x],
+\]
+where for $i,j\in I_x$, $M_{ij}=q_{w}\,p_{r_{ij}}$ if $A_i\cap B_j=\{x,w\}$, and $M_{ii}=q_{y_i}p_{r_i}$ if $T_i=\{x,y_i\}$.
+\end{lemma}
+
+\begin{proof}
+Row $u\in K$ of $Gv$ is $(G_Kp)_u+q_u=0$; row $x$ is $q\cdot p=p^{\top}G_Kp=0$ since $G_K$ is alternating. If $x\notin W$, then $W\subseteq K$ and $G_K(W)\ne0$ would
+need $W\in\T$, which validity forbids. A vertex on a cycle of the support digraph has $x\in A_i$ (an out-arc) and $x\in B_i$ (an in-arc), so lies in $I_x$; every
+permutation therefore fixes $I\setminus I_x$. For $i,j\in I_x$, $r_{ij}\ne x$ because $x\in A_i$, so $v(r_{ij})=p_{r_{ij}}$. For $i\notin I_x$, $T_i\subseteq K$ and
+$G(T_i)v(r_i)$ is a non-zero polynomial.
+\end{proof}
+
+\begin{lemma}[Lemma 3, reachable vectors]\label{lem:reach}
+Fix $p$ with every $p_u\ne0$. As $G_K$ ranges over alternating matrices supported on a graph $H$ on $K$, the vector $\tilde q=(q_up_u)_u$ ranges over exactly the
+vectors whose sum over every connected component of $H$ is $0$.
+\end{lemma}
+
+\begin{proof}
+With $h_e=g_ep_up_w$ for $e=uw$, $\tilde q_u=\sum_{e\ni u}h_e$, so $\tilde q$ is the image of $h$ under the vertex--edge incidence map of $H$, and $g\leftrightarrow h$ is a
+bijection. The transpose of the incidence map has kernel the functions constant on components, so its image is the orthogonal complement of the component indicators.
+\end{proof}
+
+\begin{theorem}[Theorem $\Qs$]\label{thm:Qsharp}
+Let $|X|=n+1$, $U=X$, and the family be valid. If $\T$ is not a perfect matching of $X$, then $\det M\not\equiv0$ and $|I|\le f(a,b)$.
+\end{theorem}
+
+\begin{proof}
+Let $\Gamma$ be a component of $\T$ with at least $3$ vertices and $x$ a non-cut vertex of $\Gamma$ (a leaf of a spanning tree). Put
+$Z_x=\{w:A_i\cap B_j=\{x,w\}\text{ for some }i\ne j\text{ in }I_x\}$; validity gives $Z_x\cap N_\T(x)=\emptyset$. We claim:
+\begin{quote}
+($\Qs(x)$) every component $C$ of $\T-x$ with $C\cap N_\T(x)=\{y\}$ contains a point outside $Z_x\cup\{y\}$.
+\end{quote}
+If $\deg x\ge2$, then $\Gamma-x$ is connected (as $x$ is not a cut vertex) and contains all of $N(x)$, while the other components of $\T-x$ miss $N(x)$; so no
+component meets $N(x)$ in exactly one point, and $\Qs(x)$ is vacuous. If $N(x)=\{y\}$, every
+item of $I_x$ has $T_i=\{x,y\}$, so for $i\ne j\in I_x$, $A_i\cap B_j\supsetneq T_i$ and $I_x$ has no arcs: $Z_x=\emptyset$, and the component of $y$ in $\Gamma-x$
+has a second point because $|\Gamma|\ge3$.
+
+By Lemma~\ref{lem:pivot} it suffices to make $\det M[I_x]\ne0$. Take all $p_u\ne0$ and choose $\tilde q$ on each component $C$ of $\T-x$: $\tilde q=0$ if
+$C\cap N(x)=\emptyset$; if $|C\cap N(x)|\ge2$, non-zero values on $C\cap N(x)$ summing to $0$ (possible over an infinite field) and $0$ elsewhere; if
+$C\cap N(x)=\{y\}$, $\tilde q_y=\tilde q_u=1$ for one $u\in C\setminus(Z_x\cup\{y\})$ and $0$ elsewhere. By Lemma~\ref{lem:reach} (with $H=\T-x$) some $G_K$ reaches
+$\tilde q$. Then $q=\tilde q/p$ vanishes on $Z_x$, so every off-diagonal entry of $M[I_x]$ is $0$, while $q_{y_i}p_{r_i}\ne0$ since $y_i\in N(x)$. Finally, $U=X$ means $\T$
+has no isolated vertex, so if no component has $3$ vertices, $\T$ is a perfect matching.
+\end{proof}
+
+\begin{corollary}\label{cor:np1even}
+The conjecture holds (indeed $\det M\not\equiv0$) for every valid family with $|X|\le n+1$, unless $|X|=n+1$, $U=X$ and $\T$ is a perfect matching of $X$.
+The exceptional case forces $|X|$ even, i.e.\ $a+b$ odd; so the conjecture holds on every ground set of size $n+1$ when $a+b$ is even, in particular when $a=b$.
+\end{corollary}
+
+\begin{proof}
+Theorems~\ref{thm:U} (for $|X|=n$), Corollary~\ref{cor:O1} and Theorem~\ref{thm:Qsharp}.
+\end{proof}
+
+\begin{theorem}[Theorem C, cycle criterion]\label{thm:C}
+Let $|X|=n+1$, $U=X$, and the family be valid. Let $E$ be a set of non-$T$ pairs such that (i) every $T$-edge lies on a cycle of $\T\cup E$, and (ii) the arcs whose
+label lies in $E$ form an acyclic digraph. Then $\det M\not\equiv0$.
+\end{theorem}
+
+\begin{proof}
+Let $h$ be a generic combination of a cycle basis of $H=\T\cup E$. Every vertex sum of $h$ is $0$, and by (i) $h_e\ne0$ on every $T$-edge. Take $v$ with all $v_u\ne0$ and
+$G_{uw}=h_{uw}/(v_uv_w)$; then $(Gv)_u=v_u^{-1}\sum_{e\ni u}h_e=0$. Off-diagonal entries $G(W)v(r)$ are non-zero only for labels in $H\setminus\T=E$, so in a
+topological order of (ii) the matrix of Lemma~\ref{lem:np1} is triangular, with diagonal $G(T_i)v(r_i)\ne0$.
+\end{proof}
+
+If $\T$ is a perfect matching and $\mu$ is a perfect matching of $X$ disjoint from $\T$ whose labelled arcs are acyclic, then $E=\mu$ satisfies (i) and (ii)
+(this is the ``balanced Tutte matrix'' certificate). Pairs that label no arc may always be put into $E$.
+
+\begin{theorem}[Theorem $\Qs{}^{+}$]\label{thm:Qplus}
+Let $|X|=n+1$, $U=X$, $\T$ a perfect matching of $X$, and suppose some non-$T$ pair labels no arc. Then $\det M\not\equiv0$ and $|I|\le f(a,b)$.
+\end{theorem}
+
+\begin{proof}
+Let $\{x',w\}$ be a free pair and $x$ the partner of $x'$; then $w\ne x$, because $\{x',x\}$ is a $T$-pair, so $x',w\in K=X\setminus x$. Use the $x$-pivot family of Lemma~\ref{lem:pivot}, but with $G_K$
+supported on $H_K=\T_K\cup\{\{x',w\}\}$. An arc with $x\notin W$ has $W\subseteq K$ neither a $T$-pair nor free, so its entry is still $0$, and the factorisation
+of Lemma~\ref{lem:pivot} holds. All items of $I_x$ have $T_i=\{x,x'\}$, so $I_x$ has no arcs and $M[I_x]$ is diagonal with entries $q_{x'}p_{r_i}$. The edge
+$\{x',w\}$ puts $x'$ and $w$ in one component of $H_K$, and Lemma~\ref{lem:reach} gives $\tilde q_{x'}=\tilde q_w=1$.
+\end{proof}
+
+So the only case left on ground sets of size $n+1$ is the following.
+
+\begin{definition}[Hole-1 families]\label{def:hole1}
+A \emph{Hole-1 family} is a valid family with $|X|=n+1$, $U=X$, $\T$ a perfect matching of $X$, and no free pair: every pair of points that is not a $T$-pair is
+the label of some arc. (Such families are maximal only in this weak sense; a Hole-1 family can still admit further items.)
+\end{definition}
+
+\subsection{Strong validity and Lemma V}
+
+\begin{definition}[strong validity]\label{def:strong}
+Let $|X|=n+1$ and $\Mt$ a perfect matching of $X$. A family is \emph{strong-valid} (for $\Mt$) if every $T_i\in\Mt$ and, for $i\ne j$, $|A_i\cap B_j|\ge2$ and
+$A_i\cap B_j\notin\Mt$.
+\end{definition}
+
+Strong-valid families are valid; subfamilies of strong-valid families are strong-valid; a valid family with $U=X$ whose $T$-graph is the perfect matching $\Mt$ is
+strong-valid. All results below hold for strong-valid families (not all edges of $\Mt$ need to occur as $T$-pairs).
+
+Let $\cZ=\{h\in\F^{\binom X2}:\sum_wh_{uw}=0\text{ for every }u\}$, the cycle space of the complete graph on $X$ over $\F$; write $v(S)=\prod_{s\in S}v_s$.
+
+\begin{lemma}[Lemma V]\label{lem:V}
+Let $|X|=n+1$ and assume~\eqref{eq:star}. Let $v$ have full support, $G$ be alternating with $Gv=0$, and $h_{uw}=G_{uw}v_uv_w$. Then $h\in\cZ$, every $h\in\cZ$ arises
+in this way from any full-support $v$, and
+\[
+  \det M(G,v)=c^m\prod_i\frac{v(r_i)}{v(T_i)}\cdot\det H(h),
+\]
+where $H_{ii}=h(T_i)$, $H_{ij}=h(W_{ij})$ on arcs, and $H_{ij}=0$ otherwise.
+\end{lemma}
+
+\begin{proof}
+$(Gv)_u=v_u^{-1}\sum_wh_{uw}$, and conversely $G_{uw}=h_{uw}/(v_uv_w)$ is alternating with $Gv=0$. For an arc $(i,j)$ with label $W$, $X\setminus B_j=(A_i\setminus W)+r_{ij}$
+and $A_j=(X\setminus r_j\setminus B_j)\cup T_j$, so as indicator vectors $1_{A_j}=1_{A_i}-1_W+1_{r_{ij}}-1_{r_j}+1_{T_j}$ (also for $i=j$). The term of a permutation
+$\sigma$ is $\prod_ih(W_{i\sigma(i)})\cdot\prod_iv(r_{i\sigma(i)})/v(W_{i\sigma(i)})$, and
+$1_{r_{i\sigma(i)}}-1_{W_{i\sigma(i)}}=(1_{A_{\sigma(i)}}-1_{A_i})+(1_{r_{\sigma(i)}}-1_{T_{\sigma(i)}})$. Summed over $i$ the first bracket telescopes, so every term carries the
+same monomial $\prod_jv(r_j)/v(T_j)$.
+\end{proof}
+
+So property N for such a family is the statement $\det H\not\equiv0$ on $\cZ$. For a perfect matching, $h\in\cZ$ can never be supported on $\T$ alone; this is the
+perfect-matching obstruction in its cleanest form.
+
+\subsection{The pair-star degeneration: Theorem D\texorpdfstring{$'$}{'}}
+
+Fix a strong-valid family and a pair $P=\{x,x'\}\in\Mt$; put $K=X\setminus P$, write $\bar w$ for the $\Mt$-partner of $w$ and $Q(w)$ for the edge of $\Mt$ containing $w$.
+Classify items relative to $P$:
+\[
+\Pi:\ T_i=P;\qquad \alpha:\ x\in S_i,\ x'\in C_i;\qquad \beta:\ x\in C_i,\ x'\in S_i;\qquad o:\ \text{all other items}.
+\]
+Let $t_P=|\Pi|$. Take indeterminates $\varepsilon$, $\mu_w$ ($w\in K$), $\lambda_Q$ ($Q\in\Mt\setminus P$), put $s=\sum_{w\in K}\mu_w$, and define $h_\varepsilon$ by
+\begin{gather*}
+h(x,w)=\varepsilon\mu_w,\qquad h(x',w)=\lambda_{Q(w)}+\varepsilon\mu_{\bar w},\qquad h(P)=\varepsilon s,\\
+h(Q)=\lambda_Q+\varepsilon(\mu_w+\mu_{\bar w})\quad\text{for }Q=\{w,\bar w\}\subseteq K,
+\end{gather*}
+and $h=0$ on all other pairs. Then $h_\varepsilon\in\cZ$: at $w\in K$ the three non-zero values sum to $0$; at $x$ the sum is $\varepsilon s+\varepsilon s$; at $x'$ each
+$\lambda_Q$ occurs twice and the $\varepsilon$-terms give $\varepsilon s+\varepsilon s$.
+
+\begin{lemma}[Lemma D1]\label{lem:D1}
+In $H(h_\varepsilon)$ the non-zero off-diagonal entries are on arcs whose label meets $P$. Every item on a directed cycle of these arcs lies in $\Pi\cup\alpha\cup\beta$,
+and among these items the arcs are: $x$-labelled ($\{x,u\}$) arcs $\Pi\to\beta$, $\alpha\to\Pi$, $\alpha\to\beta$; and $x'$-labelled arcs $\Pi\to\alpha$, $\beta\to\Pi$,
+$\beta\to\alpha$. There are no arcs inside $\Pi$, $\alpha$ or $\beta$.
+\end{lemma}
+
+\begin{proof}
+Labels are not in $\Mt$, and $h$ vanishes on non-$\Mt$ pairs inside $K$, so a non-zero label contains $x$ or $x'$. An $\{x,\cdot\}$-labelled arc goes from $x\in A_i$ to
+$x\in B_j$, similarly for $x'$. An item on a cycle has an in-label and an out-label; checking the four cases, $(x,x)$ or $(x',x')$ give $x$ or $x'$ in $T_i$, so $T_i=P$;
+$(x,x')$ gives $x\in B_i$, $x'\in A_i$, so $\Pi$ or $\beta$; and $(x',x)$ gives $\Pi$ or $\alpha$. A $\Pi\to\Pi$ arc would have label $P\cup(S_i\cap C_j)$ of size at
+least $3$; an $\alpha\to\alpha$ arc would need $x\in B_j$ or $x'\in A_i$, and $\beta\to\beta$ is symmetric.
+\end{proof}
+
+\begin{lemma}[Lemma D2, order count]\label{lem:D2}
+The term of a permutation in $\det H(h_\varepsilon)$ has $\varepsilon$-order at least $t_P$, with equality if and only if it uses no $\beta\to\alpha$ arc.
+\end{lemma}
+
+\begin{proof}
+Off-diagonal $x$-labelled entries and the $\Pi$-diagonal $h(P)$ have order $1$; all other entries have order $0$, with non-zero leading coefficients $\lambda$.
+On a non-trivial cycle $C$ of the permutation (which lies in $\Pi\cup\alpha\cup\beta$), every arc out of $\alpha$ is $x$-labelled and every arc into $\alpha$ is
+$x'$-labelled, so $\#x\text{-arcs}(C)=|\alpha\cap C|+\#(\Pi\to\beta)$; also $|\Pi\cap C|=\#(\Pi\to\beta)+\#(\Pi\to\alpha)$ and
+$|\alpha\cap C|=\#(\Pi\to\alpha)+\#(\beta\to\alpha)$. Hence $\#x\text{-arcs}(C)-|\Pi\cap C|=\#(\beta\to\alpha\text{ arcs of }C)\ge0$. Fixed points in $\Pi$ contribute $1$ each.
+\end{proof}
+
+\begin{definition}[the matrix $M_0(x)$]
+$M_0(x)$ is the matrix on $\Pi\cup\alpha\cup\beta$ with diagonal $s$ on $\Pi$ and $\lambda_{T_i}$ on $\alpha\cup\beta$; entry $\mu_u$ on each $x$-arc labelled $\{x,u\}$;
+entry $\lambda_{Q(u)}$ on each $x'$-arc labelled $\{x',u\}$ \emph{except} the $\beta\to\alpha$ arcs; and $0$ elsewhere.
+\end{definition}
+
+\begin{theorem}[Theorem D$'$]\label{thm:Dprime}
+If $\det M_0(x)\not\equiv0$ as a polynomial in $(\mu,\lambda)$, for some orientation $(x,x')$ of some $P\in\Mt$, then the family has property N, so $m\le f(a,b)$.
+\end{theorem}
+
+\begin{proof}
+By Lemma~\ref{lem:D2}, all coefficients of $\det H(h_\varepsilon)$ below $\varepsilon^{t_P}$ vanish, and the coefficient of $\varepsilon^{t_P}$ is the sum over
+permutations without $\beta\to\alpha$ arcs of products of leading coefficients. Items in $o$ lie on no support cycle (Lemma~\ref{lem:D1}), so they are fixed, with
+leading coefficient $\lambda_{T_i}$. The coefficient is therefore $\prod_{i\in o}\lambda_{T_i}\cdot\det M_0(x)\not\equiv0$. Specialise to get $\det H(h)\ne0$ for some
+$h\in\cZ$, then apply Lemma~\ref{lem:V} with any full-support $v$, and Lemma~\ref{lem:np1}.
+\end{proof}
+
+Dropping the $\beta\to\alpha$ entries is essential: an independent check found that keeping them changes $\det M_0$ in more than $2\times10^4$ cases.
+
+\begin{theorem}[Theorem D]\label{thm:D}
+For $w_0\in K$ let $M_0(x,w_0)$ be $M_0(x)$ at $\mu=e_{w_0}$ (so $s=1$, and only $x$-arcs labelled $\{x,w_0\}$ survive), and $D_0(x,w_0)$ its support digraph:
+\emph{$b$-arcs} $\Pi\to\alpha$, $\beta\to\Pi$ (any $x'$-label), and \emph{$a$-arcs} $\alpha\to\beta$, $\alpha\to\Pi$, $\Pi\to\beta$ labelled $\{x,w_0\}$.
+If $D_0(x,w_0)$ is acyclic, then $\det M_0(x)\not\equiv0$ and $m\le f$.
+\end{theorem}
+
+\begin{proof}
+In a topological order $M_0(x,w_0)$ is triangular with diagonal entries $1$ and $\lambda_T$.
+\end{proof}
+
+\begin{corollary}[weakly free pair]\label{cor:Dwf}
+If for some orientation $(x,x')$ and some $w_0\in K$ no arc labelled $\{x,w_0\}$ goes from an item with $x'\in B$ to an item with $x'\in A$, then $m\le f$.
+This contains Theorem~\ref{thm:Qplus} for perfect matchings.
+\end{corollary}
+
+\begin{proof}
+The tails of $a$-arcs lie in $\Pi\cup\alpha$ (where $x'\in B$) and their heads in $\Pi\cup\beta$ (where $x'\in A$), so $D_0(x,w_0)$ has no $a$-arcs. Without them,
+$\alpha$ has no out-arcs and $\beta$ no in-arcs, and there are no $\Pi\to\Pi$ arcs, so $D_0$ is acyclic.
+\end{proof}
+
+\begin{remark}[a necessary condition for failure]\label{rem:necessary}
+By Theorem~\ref{thm:D}, if $\det M_0(x)\equiv0\equiv\det M_0(x')$, then for every $w_0\in K$ both $D_0(x,w_0)$ and $D_0(x',w_0)$ contain a directed cycle. This
+condition is far from sufficient: there are strong-valid $(5,6)$ families (with $m$ up to $59$) satisfying it at all ten orientations of all five pairs, in which
+Theorem~D$'$ nevertheless applies [computed]. A second purely combinatorial instance of Theorem~\ref{thm:C} is the \emph{swapped star}
+$E=\{\{x,u\}:u\in K,u\ne s\}\cup\{\{x',s\}\}$.
+\end{remark}
+
+\begin{proposition}[P6-det]\label{prop:P6det}
+In the setting above, suppose $o=\emptyset$ (the hypothesis of Theorem~\ref{thm:P6}). Let $h=h_K+\varepsilon g$, with $h_K$ in the cycle space of the complete graph
+on $K$ and $g(x,w)=g(x',w)=\mu_w$, $g(P)=s$. Then the lowest $\varepsilon$-coefficient of $\det H(h)$ is
+$s^{t_P}\det H_{\alpha'}(h_K)\det H_{\beta'}(h_K)$, where $\alpha'=\{(A_i\setminus x,B_i\setminus x'):i\in\alpha\}$ and $\beta'=\{(A_i\setminus x',B_i\setminus x):i\in\beta\}$
+are valid families of type $(a-1,b-1)$ on $K$. Consequently, if $\alpha'$ and $\beta'$ have property N, so does the family.
+\end{proposition}
+
+\begin{proof}
+$g\in\cZ$ since each triangle $x$-$w$-$x'$ is balanced. With $o=\emptyset$, a label inside $K$ on an arc touching $\Pi$ would force the other end into $o$, and
+$\alpha\to\beta$ (resp.\ $\beta\to\alpha$) labels contain $x$ (resp.\ $x'$). So labels inside $K$ occur only on $\alpha\to\alpha$ and $\beta\to\beta$ arcs, and these are
+exactly the arcs of $\alpha'$ and $\beta'$ with the same labels. Labels inside $K$ and the $\alpha,\beta$ diagonals have order $0$; labels meeting $P$ and the
+$\Pi$-diagonal $h(P)=\varepsilon s$ have order $1$. A moved $\Pi$ item costs an extra $P$-labelled arc (its in-arc comes from outside $\Pi$), and a cycle mixing $\alpha$
+and $\beta$ uses $P$-labelled arcs, so the minimum order $t_P$ is attained exactly when $\Pi$ is fixed and $\alpha,\beta$ are permuted internally. Lemmas~\ref{lem:np1}
+and~\ref{lem:V} apply to $\alpha'$ and $\beta'$ on $K$ (their cross intersections still have at least $2$ points and $|A'\cup B'|=|K|-1$), and $h_K$ ranges over the
+cycle space of $K$.
+\end{proof}
+
+Only one of $8\,018$ stored Hole-1 families has a pair $P$ with $o=\emptyset$ [computed], so Proposition~\ref{prop:P6det} does not reach the open case.
+
+\subsection{Consequences: Lemma K1, cover cuts, the Schur form, and Lemma K3}
+
+\begin{lemma}[Lemma K1]\label{lem:K1}
+For every strong-valid family and every $P\in\Mt$: $m-t_P\le f(a,b)$. Hence $m\le f(a,b)+\min_Pt_P$.
+\end{lemma}
+
+\begin{proof}
+Let $h=\sum_{Q\in\Mt\setminus P}\lambda_Q(1_Q+1_{x'q}+1_{x'\bar q})$, a sum of triangles, so $h\in\cZ$ and $h(Q)=\lambda_Q$. On $\cF'=\{i:T_i\ne P\}$, a non-zero
+off-diagonal entry needs a label in $\operatorname{supp}h\setminus\Mt$, i.e.\ of the form $\{x',u\}$, so it goes from an item with $x'\in A$ to one with $x'\in B$. A path of two
+such arcs passes through an item with $x'\in A\cap B=T$, i.e.\ $T=P$, which is excluded. So $H(h)$ is triangular on $\cF'$ with diagonal $\lambda_{T_i}\ne0$, and
+Lemmas~\ref{lem:V},~\ref{lem:np1} give $|\cF'|\le f$.
+\end{proof}
+
+\begin{proposition}[vertex-cover cuts]\label{prop:cover}
+For an orientation $(x,x')$ and $w_0\in K$, the $a$-arcs of $D_0(x,w_0)$ go from $\{i\in\alpha:w_0\in A_i\}\cup\{i\in\Pi:w_0\in S_i\}$ to
+$\{j\in\beta:w_0\in B_j\}\cup\{j\in\Pi:w_0\in C_j\}$, two disjoint sets. If $R$ meets every $a$-arc, then $|\cF\setminus R|\le f$. Hence $m\le f+\tau(x,w_0)$, where $\tau$ is
+the size of a minimum vertex cover (equivalently, by K\"onig, a maximum matching) of the bipartite $a$-arc graph.
+\end{proposition}
+
+\begin{proof}
+$\cF\setminus R$ is strong-valid and its $D_0(x,w_0)$ has only $b$-arcs, which are acyclic; apply Theorem~\ref{thm:D}.
+\end{proof}
+
+\begin{lemma}[Schur form]\label{lem:schur}
+Order $M_0(x)$ by blocks $(\Pi,\alpha,\beta)$:
+\[
+M_0(x)=\begin{pmatrix} s I & \Lambda_{\Pi\alpha} & Y_{\Pi\beta}\\ Y_{\alpha\Pi} & D_\alpha & Y_{\alpha\beta}\\ \Lambda_{\beta\Pi} & 0 & D_\beta\end{pmatrix},
+\]
+where $Y$ blocks carry $\mu$'s ($x$-arcs), $\Lambda$ blocks carry $\lambda$'s ($x'$-arcs), and $D_\alpha,D_\beta$ are diagonal with entries $\lambda_T$. Then
+$\det M_0(x)=\det D_\alpha\det D_\beta\det S^x$ with
+\[
+S^x=sI+\Lambda_{\Pi\alpha}D_\alpha^{-1}Y_{\alpha\Pi}+Y_{\Pi\beta}D_\beta^{-1}\Lambda_{\beta\Pi}+\Lambda_{\Pi\alpha}D_\alpha^{-1}Y_{\alpha\beta}D_\beta^{-1}\Lambda_{\beta\Pi}
+=\sum_{w\in K}\mu_wN_w,
+\]
+for matrices $N_w=S^x|_{\mu=e_w}$ over $\F(\lambda)$. So Conjecture~D$'$ at $x$ says that the linear space $\operatorname{span}\{N_w:w\in K\}$ contains a non-singular matrix.
+\end{lemma}
+
+\begin{proof}
+The $(\alpha\cup\beta)$-block is upper block-triangular because $\beta\to\alpha$ entries are dropped; its inverse is
+$\begin{pmatrix}D_\alpha^{-1}&D_\alpha^{-1}Y_{\alpha\beta}D_\beta^{-1}\\0&D_\beta^{-1}\end{pmatrix}$ (characteristic $2$). Take the Schur complement; each of the four terms is linear
+in $\mu$.
+\end{proof}
+
+When $\Pi=\{p\}$, $S^x$ is the scalar $\sum_w\mu_wc_w$ with $c_w=1+\sum\rho$, the sum over \emph{excursions} $p\to\alpha_j\to p$, $p\to\beta_l\to p$, $p\to\alpha_j\to\beta_l\to p$
+with $x$-label $w$, each contributing a ratio $\rho$ of $\lambda$'s.
+
+\begin{lemma}[Lemma K3]\label{lem:K3}
+If $\Pi=\{p\}$ and $D_0(x,r_p)$ has no $a$-arcs (equivalently, no $\alpha\to\beta$ arc is labelled $\{x,r_p\}$), then $\det M_0(x)\not\equiv0$, so $m\le f$.
+\end{lemma}
+
+\begin{proof}
+The $x$-label of an excursion $p\to\alpha_j\to p$ lies in $C_p$, and that of $p\to\beta_l\to p$ in $S_p$; since $r_p\notin A_p\cup B_p$, only $\alpha\to\beta$ excursions can carry
+$r_p$, and no arc into or out of $p$ is labelled $\{x,r_p\}$. So the coefficient of $\mu_{r_p}$ in $S^x$ is the $1$ coming from $s$. This is also the case
+$w_0=r_p$ of Theorem~\ref{thm:D}.
+\end{proof}
+
+\begin{conjecture}[Conjecture K; refuted]\label{conj:K}
+Every strong-valid family with $|\Pi_P|=1$ satisfies $\det M_0(x)\not\equiv0$ or
+$\det M_0(x')\not\equiv0$.
+\end{conjecture}
+
+\begin{computation}[Conjecture K]\label{comp:K}
+With $\Pi=\{p\}$, generic failure of $x$ is equivalent to a parity system: for every label $w$ and every Laurent monomial $\nu$ in the $\lambda$'s, the number of excursions
+with $x$-label $w$ and monomial $\nu$ is $\equiv[\nu=1]\pmod2$. Solving this exactly (CP-SAT and CaDiCaL, every $p$ up to symmetry, both orientations required to fail;
+independently re-implemented by a referee without orbit reduction) gives: Conjecture~K \emph{holds} at $(4,5)$, $(4,7)$ and $(5,6)$, and \emph{fails} at $(5,8)$ (on $240$ of $840$
+choices of $p$) and at $(6,7)$. The failing configurations extend to Hole-1 families with $m=117$ and $m=114$ at $(5,8)$, in which $\det M_0\equiv0$ at both
+orientations of one pair, while Theorem~D$'$ applies at the other ten orientations. The specialisation $\lambda\equiv1$ of Conjecture~K is already false at $(5,6)$.
+\end{computation}
+
+\begin{lemma}[Lemma K1$'$; computer-assisted]\label{lem:K1prime}
+Every strong-valid $(5,6)$ family and every $P$ with $t_P\ge1$ satisfy $m\le74+t_P$. In particular every Hole-1 family at $(5,6)$ has $m\le74+\min_Pt_P$.
+\end{lemma}
+
+\begin{proof}
+Keep one item of $\Pi_P$ and delete the other $t_P-1$. The resulting family is strong-valid with $|\Pi_P|=1$, so by Computation~\ref{comp:K} (Conjecture~K at $(5,6)$)
+some orientation of $P$ has $\det M_0\not\equiv0$, and Theorem~\ref{thm:Dprime} gives $m-t_P+1\le75$.
+\end{proof}
+
+%======================================================================
+\section{Excess at least \texorpdfstring{$2$}{2}}\label{sec:excess}
+
+Now $|X|=n+e$ with $e\ge2$. For an $n$-set $K$ we use the fixed-base specialisation $N_K$ of Definition~\ref{def:NK}, with $p_z=\psi(z)$ for $z\in O=X\setminus K$;
+$G_K$ denotes the matrix of $\Lambda_K$ on $K$, and $q_z=G_Kp_z$. \emph{Regime~$\alpha$} means $|U|\le n$ and $K\supseteq U$ (so all outside points are non-$T$-points);
+\emph{regime~$\beta$} means $|U|>n$.
+
+\subsection{The meet formula at excess \texorpdfstring{$e$}{e}, and fixed bases}
+
+\begin{lemma}[Lemma J1]\label{lem:J1}
+Let the family be valid on $|X|=n+e$, $\varphi:\F^X\to\F^n$ surjective with kernel $V_0$ ($\dim V_0=e$), $F$ a $2$-form on $\F^n$, $G(u,w)=F(\varphi u,\varphi w)$, and $\pi$ the
+Pl\"ucker vector of $V_0$ ($\pi(R)$ for $|R|=e$). Up to one global non-zero constant:
+$M_{ij}=0$ if $i\ne j$ and $|W_{ij}|\ge3$; $M_{ij}=G(W_{ij})\,\pi(X\setminus(A_i\cup B_j))$ if $|W_{ij}|=2$;
+$M_{ij}=\sum_{z\in A_i\setminus w}G(w,z)\,\pi\bigl(X\setminus((A_i\setminus\{w,z\})\cup B_j)\bigr)$ if $W_{ij}=\{w\}$ (then $w\notin U$);
+and $M_{ii}=G(T_i)\,\pi(R_i)$. Conversely every $(G,V_0)$ with $G$ alternating and $GV_0=0$ arises.
+\end{lemma}
+
+\begin{proof}
+$W=\emptyset$ is invalid, and the cases of $Q\supseteq W$ follow from Lemma~\ref{lem:shape}; in each case $|(A_i\setminus Q)\cup B_j|=n$. The maximal minors of $\varphi$ are, up to one
+constant, the complementary Pl\"ucker coordinates of $V_0$ (no signs in characteristic $2$). The converse is as in Lemma~\ref{lem:np1}.
+\end{proof}
+
+For $U=X$ only the pair formula occurs, and $e=1$ gives Lemma~\ref{lem:np1}.
+
+\begin{lemma}[Lemma L1, factorisation]\label{lem:L1}
+For any $n$-set $K$ (any $e$, any $U$), $(N_K)_{ij}=0$ for $i\ne j$ unless $W_{ij}$ meets $O$. Every cycle of the support digraph lies in
+$J_K=\{i:A_i\cap O\ne\emptyset\ne B_i\cap O\}$, and
+\[
+  \det N_K=\prod_{i\notin J_K}g_{T_i}\br[\varphi_K]{Y_i}\cdot\det N_K[J_K].
+\]
+\end{lemma}
+
+\begin{proof}
+Let $W\subseteq K$. A term with $Q\subseteq K$ needs $Q\in\T_K$, so $W\in\dT$. A term $Q=\{z,w\}$ with $z\in O$ needs $W=\{w\}$ with $w\notin U$; such $w$ has no $T$-neighbour, so
+$\Lambda_K(p_z,e_w)=(q_z)_w=0$. $Q\subseteq O$ forces $W=\emptyset$. A vertex on a cycle has an out-arc and an in-arc, so lies in $J_K$; for $i\notin J_K$, $T_i\subseteq K$.
+\end{proof}
+
+\begin{lemma}[Lemma L0, isolated-vertex obstruction]\label{lem:L0}
+Let $u\in K$ have no neighbour in $\T_K$. Then every entry of $N_K$ with $u\in A_i\cap B_j$ vanishes (including $(N_K)_{ii}$ when $u\in T_i$). Hence if
+$t_u>r_u$, where $t_u=\#\{i:u\in T_i\}$ and $r_u=\#\{i:u\in R_i\}$, then $\det N_K\equiv0$.
+\end{lemma}
+
+\begin{proof}
+$\Lambda_K(e_u,\cdot)=0$, so every term with $Q\ni u$ vanishes, and every $Q\supseteq W\ni u$ contains $u$. So $N_K[\mathcal A,\mathcal B]=0$ for $\mathcal A=\{i:u\in A_i\}$,
+$\mathcal B=\{j:u\in B_j\}$, and $|\mathcal A|+|\mathcal B|=m-r_u+t_u>m$; apply the Frobenius--K\"onig theorem.
+\end{proof}
+
+For $e=1$ and a perfect matching this explains why $K=X\setminus x$ fails when the partner of $x$ lies in more $T$-sets than $R$-sets. For $e=2$ and $\T$ a perfect matching of $X$, the only
+bases with no isolated $T$-point are the \emph{pair-outs} $K=X\setminus P$, $P\in\T$.
+
+\subsection{Regime \texorpdfstring{$\alpha$}{alpha}: Theorems J3, J4, J5}
+
+\begin{theorem}[Theorem J3, criterion $\tau$]\label{thm:J3}
+Regime $\alpha$. For each $j$ choose $\tau_j\subseteq K\setminus A_j$ with $|\tau_j|=|S_j\cap O|$, and put $S'_j=(S_j\cap K)\cup\tau_j$. Say $\mathrm{bad}(i,j)$ ($i\ne j$) if some
+$P\in\T$ has $P\cap S'_j=\emptyset$ and $A_i\cap K\subseteq S'_j\cup P$. If $\mathrm{bad}$ is acyclic, the $c$-vectors are independent and $m\le f$. The same holds on the $B$-side.
+\end{theorem}
+
+\begin{proof}
+Since $O\cap U=\emptyset$, $A_i\cap O=S_i\cap O$ and $\varphi(A_i)=e_{A_i\cap K}\wedge\bigwedge_{z\in S_i\cap O}p_z$. With $\iota_Fe_R=\sum_{P\subseteq R}g_Pe_{R\setminus P}$, the
+coefficient of $e_{S'}$ in $c_i$ is
+\[
+  c_i(S')=\sum_{P\in\T,\ P\cap S'=\emptyset,\ A_i\cap K\subseteq S'\cup P}g_P\,\det p\bigl[S_i\cap O,\ (S'\cup P)\setminus A_i\bigr].
+\]
+For $i=j$ and $S'=S'_j$: $T_j\cap S'_j=\emptyset$ and $A_j\cap K\subseteq S'_j\cup P$ force $P=T_j$, and the coefficient is $g_{T_j}\det p[S_j\cap O,\tau_j]\not\equiv0$. For $i\ne j$ the
+coefficient vanishes unless $\mathrm{bad}(i,j)$. A topological order makes $[c_i(S'_j)]$ triangular with non-zero diagonal. The $B$-side bound is Remark~\ref{rem:Bside}.
+\end{proof}
+
+For the rest of this subsection let $e=2$, regime $\alpha$, $O=\{x,y\}$. Items in $J=J_K$ are of type $xy$ ($x\in S_i$, $y\in C_i$) or $yx$. Put $a_i=A_i\cap K$, $b_i=B_i\cap K$
+(so $|a_i|=a-1$, $|b_i|=b-1$, $a_i\cap b_i=T_i$, $R_i\subseteq K$ has two points).
+
+\begin{theorem}[Theorem J5, split block]\label{thm:J5}
+$\det N_K=\prod_{i\notin J}g_{T_i}\pi(R_i)\cdot\det\Delta$, $\Delta=\begin{pmatrix}D_1&X'\\Y'&D_2\end{pmatrix}$, where $D_1,D_2$ are diagonal with entries
+$g_{T_i}(p_x\wedge p_y)(R_i)$, and for $i$ of type $xy$ and $j$ of type $yx$: $X'_{ij}=0$ if $|a_i\cap b_j|\ge2$; $X'_{ij}=q_x(w)p_x(r)$ if $a_i\cap b_j=\{w\}$ and
+$K\setminus(a_i\cup b_j)=\{r\}$; and $X'_{ij}=\sum_{P\in\T,\ |P\cap a_i|=1}g_P\,p_x(P_1)p_x(P_2)$ if $a_i\sqcup b_j=K$. $Y'$ is the same with $x,y$ and the two types exchanged.
+\end{theorem}
+
+\begin{proof}[Proof (sketch)]
+By Lemma~\ref{lem:L1}, entries between items of the same type vanish ($W\subseteq K$). For $i$ of type $xy$, $c_i=\iota_F(e_{a_i})\wedge p_x+\iota_{q_x}(e_{a_i})$, by the
+derivation rule for $\iota_F$ in characteristic $2$. Against $\varphi(B_j)=e_{b_j}\wedge p_x$ the first term dies, and in $\iota_{q_x}e_{a_i}\wedge e_{b_j}\wedge p_x$ only the
+listed terms survive (pairs inside $a_i$ cancel). On the diagonal only $P=T_i$ survives.
+\end{proof}
+
+$\Delta$ involves no validity beyond the vanishing of same-type entries; it can vanish (Counterexample~\ref{cex:alpha}).
+
+\begin{theorem}[Theorem J4, support certificates]\label{thm:J4}
+Regime $\alpha$, $e=2$. For a strong component $C\subseteq J$ of the support of $\Delta$ and $\T_C=\{T_l:l\in C\}$, the \emph{monomial point sets} of a $z$-arc ($z\in O$) are:
+$\{u,r\}$ for each $\T_C$-neighbour $u$ of $w$, for a pair arc with $a_i\cap b_j=\{w\}$, $K\setminus(a_i\cup b_j)=\{r\}$; and $P$ for each $P\in\T_C$ with $|P\cap a_i|=1$, for a singleton arc.
+Suppose every such $C$ has $z\in O$ and $\Sigma\subseteq K$ with (i) $\Sigma\cap R_i\ne\emptyset$ for every $i\in C$, and (ii) every monomial point set of every $z$-arc inside $C$
+has a point outside $\Sigma$. Then $\det N_K\not\equiv0$ and $m\le f$.
+\end{theorem}
+
+\begin{proof}
+$\det N_K$ factorises over strong components (Proposition~\ref{prop:scc}), and each factor may be evaluated at its own point: $g_P=0$ for $P\notin\T_C$ and generic on $\T_C$;
+$p_z$ generic on $\Sigma$ and $0$ off $\Sigma$; the other outside vector generic. Diagonal entries $g_{T_i}(p_x\wedge p_y)(R_i)$ are non-zero by (i). Every monomial of a $z$-arc
+contains $p_z$ at both points of its point set, so by (ii) every $z$-arc entry vanishes. The remaining arcs carry the other outside point $z'$ and all go from the type with
+$z'\in S$ to the type with $z'\in C$, so they are acyclic and the block is triangular.
+\end{proof}
+
+Theorem~J4 has two variants (the surviving $z$-arcs may form an acyclic digraph together with the $z'$-arcs; or both $p_x,p_y$ are supported on sets $\Sigma_x,\Sigma_y$), proved in the same way.
+The hypothesis is a finite combinatorial check.
+
+\begin{counterexample}[Conjecture $\alpha$ is false]\label{cex:alpha}
+It is \emph{not} true that in regime $\alpha$ every $K\supseteq U$ has $\det N_K\not\equiv0$. A $(4,6)$ family with $m=9$, $|U|=n=8$, $\T$ a perfect matching of $U$ and two outside points $8,9$
+(so $K=U$ is forced) is, writing $A|B$ with points as digits:
+$0258|124569$, $1238|013459$, $2458|012569$, $1258|023459$, $4568|012469$, $0279|035678$, $1379|012368$, $1369|123578$, $0379|012678$.
+It is valid, and $\det N_U=0$ at $30$ independent random points (rank $8$ of $9$), while the generic $\det M\ne0$. Two $(5,6)$ examples ($m=11,15$) also exist [computed].
+Adding to the support of $F$ the free pairs inside $K$ (``Lemma N1$^+$'') makes $\det N_K\ne0$ in all of them.
+\end{counterexample}
+
+\subsection{Kill certificates: Theorems L2 and L3}
+
+\begin{theorem}[Theorem L2, multi-pivot kill]\label{thm:L2}
+Fix an $n$-set $K$, a strong component $C$ ($|C|\ge2$) of the generic support digraph of $N_K$, and a \emph{kill set} $\kappa\subseteq O\times K$; an arc of $C$ is \emph{killed} if its
+label is $\{z,u\}$ with $(z,u)\in\kappa$. Suppose the non-killed arcs of $C$ form an acyclic digraph. Take $g$ generic on $\T_K$ and, for each $z\in O$, $p_z$ a generic vector of
+$\ker G_K[\kappa_z,\cdot]$, where $\kappa_z=\{u:(z,u)\in\kappa\}$. If every diagonal entry of $N_K[C]$ is non-zero at this point, then $\det N_K[C]\not\equiv0$.
+If this holds for every non-trivial component, then $\det N_K\not\equiv0$ and $m\le f$.
+\end{theorem}
+
+\begin{proof}
+$q_z=G_Kp_z$ vanishes on $\kappa_z$, so $G(z,u)=(q_z)_u=0$ and every killed entry $G(z,u)\pi(\cdot)$ vanishes (Lemma~\ref{lem:J1}). The remaining support is acyclic, so the block is
+triangular; combine with Proposition~\ref{prop:scc}.
+\end{proof}
+
+For $e=1$ and $\kappa=\{x\}\times Z_x$ this is Theorem~$\Qs$. In maximal test families the hard block contains almost every label $\{z,u\}$, so for invertible $G_K$ the kill set forces
+$p_z=0$ and the certificate fails; this is the excess-$2$ face of the obstacle of Section~\ref{sec:np1}.
+
+\begin{proposition}[Proposition L3]\label{prop:L3}
+Let $U=X$, $|X|=n+2$, $\T$ a perfect matching of $X$, $P=\{x,y\}\in\T$ and $K=X\setminus P$, with $F$ supported on $\T_K$ (the $T$-pairs of the whole family inside $K$).
+Then $J_K=\Pi\cup\alpha\cup\beta$ (the classes of Theorem~\ref{thm:P6} for $P$), and
+$\det N_K(\cF)=\prod_{i\in o_P}g_{T_i}\pi(R_i)\cdot\det N_K(\cF_P)$ with $\cF_P=\Pi\cup\alpha\cup\beta$. Inside $\cF_P$ the $x$-arcs are $\Pi\to\beta$, $\alpha\to\Pi$, $\alpha\to\beta$, the
+$y$-arcs are $\Pi\to\alpha$, $\beta\to\Pi$, $\beta\to\alpha$, and there are no arcs inside a class.
+\end{proposition}
+
+\begin{proof}
+$x\in T_i$ forces $T_i=P$, and otherwise $i\in J_K$ needs one of $x,y$ in $S_i$ and the other in $C_i$. The arc list is Lemma~\ref{lem:D1}'s case analysis.
+\end{proof}
+
+\begin{theorem}[Theorem L3, pair-out kill]\label{thm:L3}
+In the setting of Proposition~\ref{prop:L3}, let $z\in P$, $Z_z=\{u\in K:\{z,u\}\text{ labels an arc inside }J_K\}$ and $\bar Z_z$ the set of partners of points of $Z_z$. If
+$R_i\not\subseteq\bar Z_z$ for every $i\in J_K$, then $\det N_K\not\equiv0$, so $m\le f$.
+\end{theorem}
+
+\begin{proof}
+Take $g$ and $p_{z'}$ generic, and $p_z$ generic on $K\setminus\bar Z_z$ and $0$ on $\bar Z_z$. Then $q_z(u)=g_{Q(u)}p_z(\bar u)=0$ for $u\in Z_z$, so every $z$-arc vanishes. The $z'$-arcs alone
+are acyclic (for $z=y$: order $\alpha<\Pi<\beta$). The diagonal factors $\Lambda(R_i)=(p_x\wedge p_y)(R_i)$ are non-zero because one point of $R_i$ carries a free $p_z$-coordinate,
+and the $\Pi$-diagonal factor $\sum_Qg_Q\Lambda(Q)$ is non-zero because $\bar Z_z\ne K$.
+\end{proof}
+
+\subsection{Reducing the excess: \texorpdfstring{$T$}{T}-merge, shifts and push-outs}
+
+\begin{lemma}[Lemma L4, $T$-merge]\label{lem:L4}
+Let $y\ne y'\in X$ satisfy (i) no $Y_i$ contains both $y$ and $y'$; (ii) no off-diagonal label equals $\{y,t\}$ with $\{y',t\}\in\T$, or $\{y',t\}$ with $\{y,t\}\in\T$; and no label equals
+$\{y\}$ when $y'\in U$, or $\{y'\}$ when $y\in U$. Then renaming $y'$ as $y$ gives a valid family of the same type and size on $X\setminus y'$, and $\det M(\cF)$ specialises to
+$\det M(\cF')$ (put $\varphi(y')=\varphi(y)$). So property N, or the bound, for $\cF'$ gives it for $\cF$.
+\end{lemma}
+
+\begin{proof}
+By (i) renaming is injective on every set. If $y\in A_i$, $y'\in B_j$ (or the reverse), the new label is $W\cup\{\bar y\}$ with $y,y'\notin W$, and it lies in $\dT'$ only if
+$W\subseteq\{t\}$ with $t\in U$, i.e.\ $W\in\dT$. Otherwise the new label is the image of $W$, and the image of $W$ can lie in the image of $T_k$ with $W\not\subseteq T_k$ only in the
+cases excluded by (ii). Coincident items would give $A'_i\cap B'_j=T'_j$. The determinant statement holds because $\varphi$ factors through the renaming, which is injective on each set.
+\end{proof}
+
+For $y,y'\notin U$ this is Lemma~\ref{lem:merge}.
+
+\begin{lemma}[shift characterisation]\label{lem:shiftchar}
+For $y\ne t$ let $s=s_{y\to t}$ act on a set $S$ by $S\mapsto S-y+t$ if $y\in S\not\ni t$, and leave it unchanged otherwise. For an item $(A,B)$, the image $(sA,sB)$ has
+$|sA\cap sB|=2$ unless $y\in S$, $t\in C$ or $y\in C$, $t\in S$ (the item ``splits'' $\{y,t\}$), in which case $|sA\cap sB|=3$.
+\end{lemma}
+
+\begin{proof}
+If $y\in T$, both sides move (or neither, if $t\in T$) and $T\mapsto T-y+t$ or $T$. If $y\in S$, only $A$ can move; it moves iff $t\notin A$, and then $sA\cap B=T\cup(\{t\}\cap B)$. The case
+$y\in C$ is symmetric.
+\end{proof}
+
+\begin{lemma}[Lemma L8, a shift is a degeneration]\label{lem:L8}
+For any $y\ne t$, let $N$ be the number of sets among the $A_i,B_j$ containing both $y$ and $t$. With $\varphi(y)=\varphi(t)+\varepsilon d$,
+$\det M(\cF)(\varepsilon)=\varepsilon^N\bigl(\det M(s\cF)+O(\varepsilon)\bigr)$, where $M(s\cF)$ is the meet matrix of the list $s\cF$ at $(\tilde\varphi,F)$ with $\tilde\varphi(y)=d$.
+No validity of $s\cF$ is needed; so $\det M(s\cF)\not\equiv0$ implies property N for $\cF$.
+\end{lemma}
+
+\begin{proof}
+$\varphi(S)$ is unchanged if $y\notin S$; $\varphi(S)=\varphi(S-y+t)+\varepsilon\tilde\varphi(S)$ if $y\in S\not\ni t$; and $\varphi(S)=\varepsilon\tilde\varphi(S)$ if $y,t\in S$.
+$M_{ij}$ is bilinear in $(\iota_F\varphi(A_i),\varphi(B_j))$, so the powers of $\varepsilon$ factor out of rows and columns; $(\tilde\varphi,F)$ is generic.
+\end{proof}
+
+\begin{lemma}[Lemma L9, push-out]\label{lem:L9}
+Let $y\in X$ and $t_1,t_2,\dots$ an order of $X\setminus y$. Let $\cF^*$ replace $y$, in every set $S\ni y$, by the first $t_k\notin S$. Then $\cF^*$ lives on $X\setminus y$, and
+(det level) $\det M(\cF^*)\not\equiv0$ implies $\det M(\cF)\not\equiv0$; (bound level) if $\cF^*$ is valid with $m$ distinct items, the conjecture for $\cF^*$ gives $m\le f$.
+\end{lemma}
+
+\begin{proof}
+Put $\varphi(y)=\sum_k\varepsilon^{k-1}\varphi(t_k)$. For $S\ni y$, $\varphi(S)=\sum_k\varepsilon^{k-1}\varphi(S-y+t_k)$; terms with $t_k\in S$ vanish, so
+$\varphi(S)=\varepsilon^{k_S-1}(\varphi(S^*)+O(\varepsilon))$. Since $\iota_F$ is linear and the pairing bilinear, $\det M(\cF)(\varepsilon)=\varepsilon^D(\det M(\cF^*)+O(\varepsilon))$
+for some $D\ge0$, with $M(\cF^*)$ taken at generic data on $X\setminus y$.
+\end{proof}
+
+Lemma~L4 is the case of a push-out whose first target $y'$ shares no set with $y$. Shifting onto the $T$-partner breaks every item of $\alpha\cup\beta$ for that pair
+(Lemma~\ref{lem:shiftchar}). In a push-out an item with $y\in S$ (resp.\ $y\in C$) breaks iff the first target missing from $A$ lies in $B$ (resp.\ the reverse); for $y\in T$, with
+$t_A,t_B$ the first targets missing from $A$ and $B$, the item breaks iff the later of the two lies in the other side.
+
+\begin{lemma}[Lemma L11, one-sided push-out with free completion]\label{lem:L11}
+Let $y\in X$, an order of $X\setminus y$, and $A_i^*$ the pushed $A$-sets. If the vectors $\iota_F\varphi(A^*_i)$ are independent for generic $(\varphi,F)$ with $\varphi:X\setminus y\to\F^n$ --- for
+instance, if there are $b$-sets $B'_i\subseteq X\setminus y$ such that $\cG=\{(A^*_i,B'_i)\}$ is a valid family with property N or $\NA$ --- then $\cF$ has property $\NA$, so $m\le f$.
+The same holds with $A$ and $B$ exchanged, giving property $\mathrm N_{\mathsf B}$.
+\end{lemma}
+
+\begin{proof}
+With $\varphi(y)=\sum_k\varepsilon^{k-1}\varphi(t_k)$, $c_i(\varepsilon)=\iota_F\varphi(A_i)=\varepsilon^{k_i-1}(\iota_F\varphi(A^*_i)+O(\varepsilon))$ for $y\in A_i$, and
+$c_i(\varepsilon)=\iota_F\varphi(A_i)$ otherwise. If the leading vectors are independent, some maximal minor of the matrix of the $c_i(\varepsilon)$ is
+$\varepsilon^{\sum(k_i-1)}(\text{non-zero}+O(\varepsilon))$. Property N for $\cG$ forces its $c$-vectors, which are the $\iota_F\varphi(A^*_i)$, to be independent. The $B$-side uses
+Remark~\ref{rem:Bside}.
+\end{proof}
+
+\begin{remark}[how to read L9 and L11]\label{rem:L11read}
+At bound level, Lemma~L11 is vacuous: ``some valid family of size $m$ on fewer points satisfies the conjecture'' implies $m\le f$ without reference to $\cF$. Its content is at the level
+of $c$-vectors: a chain of steps that all push the \emph{same} side transfers property $\NA$ (or $\mathrm N_{\mathsf B}$) back to $\cF$, whereas a chain that mixes sides proves nothing
+beyond the bound.
+\end{remark}
+
+\begin{computation}[reach of the excess-reducing steps]\label{comp:excesscover}
+On the $245$ distinct excess cores in our data (each of which already satisfies $m\le f$ by a direct exact evaluation of $\det M$): $T$-merge chains (Lemma~L4) down to excess $1$ and
+then Corollary~O1 or Theorem~$\Qs$ close $72$; push-out chains (Lemma~L9) close $103$; and one-sided chains with at most one L11 step close all $245$ at the $c$-vector level
+(heuristic search, so these are lower bounds). These cores are mostly far from maximal. On maximal adversarial test families the same search closes only $8$ of $72$, and none of the
+$48$ at $(6,6)$.
+\end{computation}
+
+\subsection{The both-null degeneration}
+
+\begin{theorem}[Theorem L6, P6-det at excess $2$]\label{thm:L6}
+Let $|X|=n+2$, $P=\{x,y\}\in\T$, $K=X\setminus P$, and suppose every item is in $\Pi$, $\alpha$ or $\beta$ (relative to $P$). Take $\varphi=[I\mid p_x,p_y]$ and
+$F(\varepsilon)=F_0+\varepsilon F_1$ with $F_0$ alternating, $\operatorname{rad}F_0\supseteq W_0=\langle p_x,p_y\rangle$, and $F_1$ generic. Then the lowest $\varepsilon$-coefficient of
+$\det M$ has order $t_P$ and equals
+\[
+  \prod_{i\in\Pi}F_1(p_x,p_y)\,\Lambda(R_i)\cdot\det M_{\alpha'}(F_0,W_0)\cdot\det M_{\beta'}(F_0,W_0),
+\]
+where $\Lambda(R)=(p_x\wedge p_y)(R)$ is the Pl\"ucker vector of $W_0$, $\alpha'=\{(A_i\setminus x,B_i\setminus y):i\in\alpha\}$ and $\beta'=\{(A_i\setminus y,B_i\setminus x):i\in\beta\}$
+are the split families of type $(a-1,b-1)$ on $K$, and $M_{\alpha'}(F_0,W_0)$ is their Lemma-J1 matrix on $K$ with kernel $W_0$. So property N for $\alpha'$ and
+$\beta'$ implies property N for the family.
+\end{theorem}
+
+\begin{proof}
+$F_0(p_x,\cdot)=F_0(p_y,\cdot)=0$, so entries whose label meets $P$ have order at least $1$, and the $\Pi$-diagonal $G(x,y)=\varepsilon F_1(p_x,p_y)$ has order exactly $1$. With
+$o=\emptyset$, an off-diagonal entry has order $0$ only if $A_i\cap P$ and $B_j\cap P$ are disjoint, i.e.\ for $\alpha\to\alpha$ and $\beta\to\beta$; so every $\Pi$ row costs at least $1$,
+and equality forces $\Pi$ to be fixed (there are no $\Pi\to\Pi$ arcs) and $\alpha,\beta$ to be permuted internally. On $\alpha\times\alpha$ the entries are those of Lemma~\ref{lem:J1}
+for $\alpha'$ on $K$ with $(G_0,W_0)$; similarly for $\beta$. Every pair $(G',W')$ with $G'W'=0$ on $K$ arises as $(F_0,\langle p_x,p_y\rangle)$.
+\end{proof}
+
+\begin{remark}[Lemma L7 and Theorem L10]\label{rem:L7}
+To separate the items of $o_P$ one may restrict $F$ to $H=\T_K\cup L$, where $L$ is the set of pairs $W\subseteq K$ that label some arc inside $J_K$ but no arc touching an $o$-item.
+The claimed factorisation $\det N^H_K=\prod_{i\notin J}g_{T_i}\pi(R_i)\det N^H_K[J]$ (``Lemma L7'') is \emph{false as stated} when $U\ne X$: singleton labels $\{w\}\subseteq K$ with
+$\{w,u\}\in L$ let $o$-items lie on support cycles. A counterexample at $(4,4)$, $X=\{0,\dots,7\}$, is
+$A_0=\{1,2,3,7\}$, $B_0=\{0,1,4,7\}$; $A_1=\{4,5,6,7\}$, $B_1=\{0,3,6,7\}$; $A_2=\{0,1,2,4\}$, $B_2=\{2,3,4,7\}$; $A_3=\{0,2,3,7\}$, $B_3=\{1,2,4,7\}$, with $P=\{2,4\}$ and
+$L=\{\{0,7\}\}$: the arc $2\to1$ has label $\{0\}$ and its term $Q=\{0,2\}$ is non-zero. The statement is true when $U=X$ (no singleton labels), or after removing from $L$ every pair through a
+point $w$ such that $\{w\}$ labels an arc touching an $o$-item. The corresponding both-null factorisation with $o$-items (``Theorem L10'') is proved for $U=X$; for $U\ne X$ it has the
+same gap and is unproved (no counterexample is known). Neither is used anywhere in this paper.
+\end{remark}
+
+%======================================================================
+\section{Results proved by hand, not independently checked}\label{sec:hand}
+
+The results in this section have hand proofs, and the computational claims attached to them were checked by two implementations, but \emph{they have not been
+through an independent referee}. Nothing else in the paper depends on them.
+
+Throughout, we are in the setting of Theorem~\ref{thm:Dprime} with $t=t_P$, $S^x=\sum_w\mu_wN_w$ the Schur complement of Lemma~\ref{lem:schur}, and $S^{x'}$ the analogous
+matrix for the orientation $(x',x)$. A \emph{double failure} at $P$ means $\det M_0(x)\equiv0\equiv\det M_0(x')$.
+
+\begin{hlemma}[Lemma K2, excursion ratios; hand]\label{lem:K2}
+Let $\Pi=\{p\}$. For an excursion $p\to\alpha_j\to p$ with $x'$-label $u\in S_p$ and $x$-label $v\in C_p$, $T_j\subseteq\{u,v,r_p\}$. Hence its ratio $\lambda_{Q(u)}/\lambda_{T_j}$ equals $1$
+unless $T_j=\{v,r_p\}$, i.e.\ $v=\bar r_p$. The same holds for excursions through $\beta$. So for $w\notin\{r_p,\bar r_p\}$ every single-item excursion with $x$-label $w$ contributes
+exactly $1$, which cancels the $1$ from $s$ in characteristic~$2$.
+\end{hlemma}
+
+\begin{proof}
+$T_j\cap S_p\subseteq(B_j\setminus x')\cap S_p=\{u\}$ and $T_j\cap C_p\subseteq(A_j\setminus x)\cap C_p=\{v\}$, while $T_j\in\Mt$ avoids $P$; so $T_j\subseteq\{u,v,r_p\}$.
+\end{proof}
+
+This ``$1+1$'' cancellation is the mechanism of every failure with $|\Pi|=1$ that we have seen.
+
+\begin{hlemma}[principal submatrices; hand]\label{lem:principal}
+For $\Pi'\subseteq\Pi$, $S^x[\Pi',\Pi']$ is the Schur complement of $M_0(x)$ for the subfamily $(\cF\setminus\Pi)\cup\Pi'$. So
+$\det M_0^{\rm sub}(x)=\det D_\alpha\det D_\beta\det S^x[\Pi',\Pi']$.
+\end{hlemma}
+
+\begin{proof}
+Classes relative to $P$ depend only on the item. $M_0$ of the subfamily is the principal submatrix of $M_0$ on $\Pi'\cup\alpha\cup\beta$, and its Schur complement uses only the rows and
+columns $\Pi'$ of the off-diagonal blocks and the same $\alpha\cup\beta$ block.
+\end{proof}
+
+\begin{definition}[types of failure]\label{def:types}
+A failure at $x$ is of \emph{type A at $p\in\Pi$} if there is $J\subseteq\Pi\setminus\{p\}$ with $S^x[\Pi\setminus J,\,J\cup\{p\}]\equiv0$ (a coordinate compression). It is of
+\emph{type L} if the $N_w$ have a common non-zero left kernel vector. The space $\operatorname{span}\{N_w\}$ is a \emph{compression space} if there are subspaces $V',W'$ with
+$\dim W'=\dim V'-1$ and $N_wV'\subseteq W'$ for all $w$.
+\end{definition}
+
+\begin{hlemma}[Lemma K4; hand]\label{lem:K4}
+For $p\in\Pi$, the subfamily $(\cF\setminus\Pi)\cup\{p\}$ fails at both orientations of $P$ (so it is a counterexample to Conjecture~\ref{conj:K}) if and only if
+$S^x_{pp}\equiv0\equiv S^{x'}_{pp}$. In particular, if a double failure at $P$ is of type~A at $x$ and at $x'$ with the same $p$, then $(\cF\setminus\Pi)\cup\{p\}$ is a counterexample
+to Conjecture~K.
+\end{hlemma}
+
+\begin{proof}
+By Lemma~\ref{lem:principal} with $\Pi'=\{p\}$, the determinant of $M_0$ of the subfamily is $\det D_\alpha\det D_\beta\,S^x_{pp}$, and $D_\alpha,D_\beta$ are non-zero diagonal; the same at $x'$.
+Under type A at $p$, the entry $(p,p)$ lies in the zero block, since $p\in\Pi\setminus J$ and $p\in J\cup\{p\}$.
+\end{proof}
+
+\begin{hlemma}[type A is a reachability property; hand]\label{lem:reachA}
+Let $G(S)$ be the digraph on $\Pi$ with an arc $i\to j$ iff $S_{ij}\not\equiv0$ (a loop iff $S_{ii}\not\equiv0$). Then $S$ is of type A at $p$ iff $p$ lies on no directed cycle of
+$G(S)$, loops included; the minimal $J$ is then the set of proper ancestors of $p$. If at most one diagonal entry of $S$ vanishes identically, then $S$ has a $k\times(t-k+1)$ zero block
+iff it is of type A.
+\end{hlemma}
+
+\begin{proof}
+The zero-block condition says that every arc into $J\cup\{p\}$ starts in $J$; so $J$ contains the ancestors of $p$ and $p\notin J$ forces $p$ not to be its own ancestor; conversely the
+ancestor set works. For the second claim, a zero block with rows $R$ and columns $C$, $|R|+|C|=t+1$, contains the diagonal entries on $R\cap C\ne\emptyset$; with at most one vanishing
+diagonal entry, $|R\cap C|=1$ and $R\cup C=\Pi$; put $J=\Pi\setminus R$.
+\end{proof}
+
+\begin{hlemma}[a non-compression certificate; hand]\label{lem:noncomp}
+Let $\mathcal S=\operatorname{span}\{N_w\}$ have generic rank $t-1$, and let $U_R$, $U_L$ be the spans of the generic right and left kernel vectors. If
+$\dim\mathcal SU_R+\dim\mathcal S^{\top}U_L\ge t$, then $\mathcal S$ is not a compression space.
+\end{hlemma}
+
+\begin{proof}
+If $\mathcal SV'\subseteq W'$ with $\dim V'=k$, $\dim W'=k-1$, then $U_R\subseteq V'$ and $\mathcal SU_R\subseteq W'$; and the induced map $\F^t/V'\to\F^t/W'$ is not onto while the left kernel
+is $1$-dimensional, so $U_L\subseteq W'^{\perp}$ and $\mathcal S^{\top}U_L\subseteq V'^{\perp}$. Hence $\dim\mathcal SU_R+1\le k\le t-\dim\mathcal S^{\top}U_L$. Generic rank $t-1$ excludes
+compressions of any other deficiency.
+\end{proof}
+
+\begin{hprop}[the subspace analogue is false; hand]\label{prop:S}
+Let $a=b=3$ and $V=\F^4$. Let $H_1,\dots,H_m$ be hyperplanes whose normals are in general position (any three independent), $\sigma$ a fixed-point-free involution of $[m]$, and put
+$A_i=H_i$, $B_i=H_{\sigma(i)}$, $T_i=A_i\cap B_i$. Then $\dim T_i=2$ and $A_i\cap B_j\not\subseteq T_k$ for all $i\ne j$ and all $k$; since $m$ is arbitrary, no bound holds.
+\end{hprop}
+
+\begin{proof}
+If $\sigma(j)=i$, then $A_i\cap B_j=H_i$ has dimension $3$. Otherwise $H_i\cap H_{\sigma(j)}$ is a plane, contained in at most two of the $H$'s; so $H_i\cap H_{\sigma(j)}=T_k$ forces
+$\{i,\sigma(j)\}=\{k,\sigma(k)\}$, and either case gives $i=j$.
+\end{proof}
+
+So a proof of Lemma~N must use that small cross intersections come from points in general position, not merely that the cross meet planes differ from the $T$-planes.
+
+%======================================================================
+\section{Reduction of the conjecture, and the two open problems}\label{sec:reduction}
+
+\subsection{The reduction theorem}
+
+\begin{conjecture}[Conjecture D$'$]\label{conj:Dprime}
+Every Hole-1 family (Definition~\ref{def:hole1}) has an orientation $(x,x')$ of some $T$-pair with $\det M_0(x)\not\equiv0$.
+\end{conjecture}
+
+\begin{conjecture}[compression conjecture]\label{conj:compress}
+Every maximal valid family with $|X|\ge n+2$ has a point $y$, an order of $X\setminus y$, and $b$-sets $B'_i\subseteq X\setminus y$ such that, with $A_i^*$ the pushed $A$-sets,
+$\cG=\{(A_i^*,B'_i)\}$ is a valid family with $m$ distinct items.
+\end{conjecture}
+
+\begin{theorem}[reduction]\label{thm:reduction}
+Fix $b\ge a\ge2$.
+\begin{enumerate}[label=(\alph*)]
+\item Every valid family with $|X|\le n+1$ that is not a Hole-1 family has property N.
+\item A Hole-1 family that satisfies the conclusion of Conjecture~D$'$ has property N.
+\item If Conjecture~D$'$ holds for Hole-1 families of type $(a,b)$, then Conjecture~\ref{conj:main} holds for all families of type $(a,b)$ on ground sets of at most $n+1$ points.
+\item If Conjecture~D$'$ and the compression conjecture hold for type $(a,b)$, then every valid family of type $(a,b)$ has property $\NA$, and Conjecture~\ref{conj:main} holds for type $(a,b)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) If $|X|=n$, Theorem~\ref{thm:U} applies ($U\subseteq X=Y_i$). If $|X|=n+1$ and $U\ne X$, Corollary~\ref{cor:O1}. If $U=X$ and $\T$ is not a perfect matching, Theorem~\ref{thm:Qsharp}. If $\T$ is a
+perfect matching and some non-$T$ pair is free, Theorem~\ref{thm:Qplus}. (b) is Theorem~\ref{thm:Dprime}. (c) follows from (a), (b) and Corollary~\ref{cor:nonsing}.
+
+(d) We prove property $\NA$ for all valid families of type $(a,b)$ by induction on the excess $e$. For $e\le1$ it follows from (a), (b) and Corollary~\ref{cor:nonsing}. Let $e\ge2$.
+Property $\NA$ is inherited by subfamilies (Corollary~\ref{cor:nonsing}), and every valid family on $X$ lies in a maximal one on $X$ (Lemma~\ref{lem:hered}), so we may assume the
+family $\cF$ is maximal. The compression conjecture gives $\cG=\{(A_i^*,B'_i)\}$, valid of type $(a,b)$ on at most $|X|-1$ points, hence of excess at most $e-1$. By induction $\cG$
+has property $\NA$, i.e.\ the vectors $\iota_F\varphi(A^*_i)$ are independent for generic data, and Lemma~\ref{lem:L11} gives property $\NA$ for $\cF$. Finally $\NA$ implies the bound.
+\end{proof}
+
+\begin{remark}\label{rem:reduction}
+\begin{enumerate}[label=(\alph*)]
+\item Parts (a)--(c) restate checked results. The induction in (d) is new here, but its only non-trivial step is Lemma~\ref{lem:L11}; the referee's observation that a chain of same-side
+push-outs carries $c$-vector independence back to the original family is exactly this step.
+\item Hole-1 families exist only when $a+b$ is odd, and for $a\le4$ the bound for them is Theorem~\ref{thm:4}; so for the bound, (c) is needed only for $a\ge5$ and $a+b$ odd.
+For $a\ge5$ there are at least five $T$-pairs, and the smallest open type is $(5,6)$ on $10$ points, where $f(5,6)=75$.
+\item The one-sidedness in the compression conjecture matters: a chain mixing $A$-side and $B$-side pushes does not transfer independence (Remark~\ref{rem:L11read}). A $B$-side form of the
+conjecture would give property $\mathrm N_{\mathsf B}$ by the same argument.
+\item Without the $A$-side constraint the compression statement would be equivalent to the conjecture itself (given the case $e\le1$), since a restricted family of any size $m\le f$ exists.
+With the constraint it is a genuine structural statement, but the evidence for it is weak (\S\ref{sec:compressknown}); it may be as hard as the conjecture.
+\item By Theorem~\ref{thm:cores}, it would be enough to prove the bound for cores; but cores are closed upwards on a fixed ground set (Lemma~\ref{lem:M}), so this does not shrink the
+open cases in an essential way.
+\end{enumerate}
+\end{remark}
+
+\subsection{Conjecture D\texorpdfstring{$'$}{'}: precise targets}
+
+\begin{conjecture}[Conjecture K-two]\label{conj:Ktwo}
+In every Hole-1 family with $a\ge5$, a double failure ($\det M_0\equiv0$ at both orientations) occurs at no more than two $T$-pairs.
+\end{conjecture}
+
+Since there are at least five $T$-pairs when $a\ge5$, Conjecture K-two implies Conjecture~D$'$ for $a\ge5$, hence (Theorem~\ref{thm:reduction}(c)) the conjecture on all ground sets with at most
+$n+1$ points.
+
+\begin{conjecture}[Conjecture D$''$, two-pair degeneration]\label{conj:Dpp}
+For a Hole-1 family and distinct $P_0=\{x_0,x_0'\}$, $P_1=\{x_1,x_1'\}\in\T$, let
+\[
+h=\sum_{Q\subseteq X\setminus(P_0\cup P_1)}\lambda_Q\,\mathbf 1_{\triangle(x_0';Q)}+\varepsilon\sum_wa_w\,\mathbf 1_{\square(x_0,w,\bar w,x_0')}+\delta\sum_wb_w\,\mathbf 1_{\square(x_1,w,\bar w,x_1')},
+\]
+a combination of triangles $x_0'$-$q$-$\bar q$ and $4$-cycles, so $h\in\cZ$. Then for a suitable pair $(P_0,P_1)$ the coefficient of $\varepsilon^{t_{P_0}}\delta^{t_{P_1}}$ in $\det H(h)$ is non-zero.
+\end{conjecture}
+
+Any non-zero coefficient shows $\det H\not\equiv0$, so Conjecture~D$''$ implies property N for the family. The coefficient was non-zero in every test, including every family where
+Conjecture~D$'$ fails at some pair [computed]. But cross-pair cycles can push the order \emph{below} $(t_{P_0},t_{P_1})$, so the order count of Lemma~\ref{lem:D2} does not extend as it stands,
+and the coefficient is not always leading.
+
+\subsection{What is known about Conjecture D\texorpdfstring{$'$}{'}}\label{sec:Dknown}
+
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{It holds in all stored families} [computed]. In $26\,915$ saturated (Hole-1) families from two independent generators, at $(4,5)$, $(4,7)$, $(5,6)$, $(5,8)$, $(6,7)$, $(6,9)$ and $(7,8)$
+with $m$ up to $259$, every orientation tested has $\det M_0\not\equiv0$; in $26\,319$ non-saturated perfect-matching families some orientation works (in $7$ small $a=4$ families one orientation fails).
+\item \emph{It can fail at a fixed $T$-pair} [computed; independently re-derived]. Conjecture~K is false at $(5,8)$ and $(6,7)$ (Computation~\ref{comp:K}); the resulting Hole-1 families with $m=117,114$
+at $(5,8)$ fail at both orientations of one pair and satisfy D$'$ at the other ten orientations. So no induction on $|\Pi_P|$ at a fixed $P$ can prove D$'$.
+\item \emph{It can fail at two $T$-pairs at once} [computed, two solvers, two implementations]. At $(6,7)$, $24$ of the $446$ symmetry classes of pairs of single-item configurations
+$(p_1,p_2)$ fail at all four orientations. Extending them gives Hole-1 families with $m=128$ in which D$'$ fails at $4$ of the $12$ orientations. At $(5,8)$ no two pairs fail together in this way
+($22$ of $22$ classes infeasible).
+\item \emph{It never failed at three $T$-pairs} [computed; evidence only]. With $|\Pi|=1$ at each failing pair, $27\,084$ exact searches over every failing two-pair class at $(6,7)$ were all
+infeasible (CP-SAT; CaDiCaL agrees on a re-checked sample). With arbitrarily many extra $\Pi$ items, a sample of $2\,400$ searches (about $9\%$ of the candidates, and one failure mechanism) was
+also infeasible.
+\item \emph{Natural selection rules fail} [computed]. In a $(5,8)$ Hole-1 family with $m=79$, D$'$ fails at the $T$-pair with both the most $\Pi$ items ($38$) and the most split positions.
+\item \emph{Anatomy of failures} [computed]. Every failure found has Schur complement $S^x$ of corank exactly $1$. Usually some $\Pi$ item has $S^x_{pp}\equiv0$ through forced ``$1+1$''
+cancellations (Lemma~\ref{lem:K2}), but not always. The specialisation $\lambda\equiv1$ already fails at $(5,6)$, so a proof must use the ratios of the $\lambda$'s.
+\item \emph{Types A and L} [computed]. All single-item failures are of type A; the small $(4,5)$ single-orientation failures are of type L; the multi-item failures grown from single-item ones are of type A
+on their supports, with the same $p$ at both orientations.
+\item \emph{Conjecture T is false} [computed exactly, by symbolic determinants, but not independently checked]. The statement ``every double failure is of type A with the same $p$ at both orientations''
+fails in Hole-1 families at $(5,8)$ ($m=68$) and $(6,7)$ ($m=110$). In the $(6,7)$ core, at one orientation, the span of the $N_w$ is certified not to be a compression space by
+Lemma~\ref{lem:noncomp}. So ``every failure is a compression space'' is false.
+\item \emph{Conjecture T$^*$ is open for $a\ge5$} [computed]. T$^*$ asserts that every double failure has some $p\in\Pi$ with $S^x_{pp}\equiv0\equiv S^{x'}_{pp}$; by Lemma~\ref{lem:K4} this is
+exactly what is needed to reduce double failures to Conjecture~K. T$^*$ is false at $(4,5)$ (exact $9$- and $10$-item examples). At $(5,8)$ and $(6,7)$ it held in about $1.2\times10^6$ double-failing states
+visited by random walks, but these walks all started from Conjecture-K counterexamples. At $(5,6)$ no double failure was found among $3.7\times10^6$ single-failing states.
+\item \emph{The provable necessary condition is too weak} (Remark~\ref{rem:necessary}).
+\item \emph{Classification theorems for singular matrix spaces do not apply.} The spaces $\operatorname{span}\{N_w\}$ have dimension at most $n-1$, while the theorems of Dieudonn\'e~\cite{Die49}, Flanders~\cite{Fla62}
+and Atkinson--Lloyd~\cite{AL80} need dimension about $(t-1)^2$ or more.
+\end{enumerate}
+
+\begin{counterexample}[Lemma N1 is false]\label{cex:N1}
+Our earlier sufficient condition ``Lemma N1'' asserted that every valid family has an $n$-set $K\subseteq X$ with $\det N_K\not\equiv0$. It fails for perfect matchings: if $|X|=n+1$, $\T$ is a
+perfect matching and $K=X\setminus x$, the partner $v$ of $x$ is isolated in $\T_K$, so Lemma~\ref{lem:L0} gives a zero block of excess $\#\{i:v\in T_i\}-\#\{i:Y_i=X\setminus v\}$, and this is
+positive for every $x$ in explicit valid families at $(4,5)$, $(5,6)$, $(5,8)$ and $(6,7)$ (e.g.\ excesses $1,1,1,1,2,1,2,1$ for an $(4,5)$ family with $m=10$). The generic $M$ of these families
+is non-singular. Allowing dummy basis vectors in $K$ (``N1$^+$'') repairs the examples.
+The choice of $K$ also matters in general (Example~\ref{ex:E1}).
+\end{counterexample}
+
+\begin{example}[a bad base]\label{ex:E1}
+Let $a=b=4$, $X=\{1,\dots,7\}$, and take the five items $(S\mid T\mid C)$: $(\{1,4\}\mid\{2,6\}\mid\{5,7\})$, $(\{2,7\}\mid\{3,5\}\mid\{4,6\})$, $(\{4,5\}\mid\{2,3\}\mid\{1,7\})$,
+$(\{6,7\}\mid\{2,3\}\mid\{4,5\})$, $(\{2,5\}\mid\{1,6\}\mid\{4,7\})$. With $K=X\setminus\{2\}$ and $\psi=\psi(2)$, the block on items $1,3$ is
+$\begin{pmatrix}\psi_1\psi_3g_{16}&\psi_5\psi_6g_{16}\\ \psi_1\psi_3g_{35}&\psi_5\psi_6g_{35}\end{pmatrix}$, whose determinant vanishes identically, and $\det N_K\equiv0$. But
+$4\notin U$, so $K'=X\setminus\{4\}$ satisfies Corollary~O1. A two-cycle of $D_K$ can cancel the diagonal exactly.
+\end{example}
+
+\subsection{What is known about the excess-\texorpdfstring{$\ge2$}{>=2} case}\label{sec:compressknown}
+
+\begin{itemize}
+\item Push-outs (Lemma~\ref{lem:L9}) are a determinant-level step from excess $e$ to $e-1$ for every family, and a bound-level step whenever the pushed family is valid. Free $B$-sides
+(Lemma~\ref{lem:L11}) relax validity to the existence of \emph{some} completion. A single shift breaks exactly the items that split the pair $\{y,t\}$ (Lemma~\ref{lem:shiftchar}).
+\item For a perfect matching at $e=2$, Lemma~\ref{lem:L0} leaves only pair-out bases, and Proposition~\ref{prop:L3} reduces those to the P6-shaped subfamily $\Pi\cup\alpha\cup\beta$, the
+excess-$2$ analogue of Conjecture~D$'$. ``Every pair-out works'' is false (four $(4,6)$ families and one maximal $(5,7)$ family with $m=38$), exactly as ``D$'$ at every orientation'' is false.
+\item On the $245$ stored excess cores, the chains of Computation~\ref{comp:excesscover} close everything at the $c$-vector level; but on maximal adversarial families a valid completion was found in only
+$8$ of $72$ cases, and in none of $48$ at $(6,6)$. Adding items destroys valid completions as it destroys push-outs.
+\item In every excess-$\ge2$ family generated ($26\,101$ maximal adversarial families in regime $\beta$, of types $(5,6)$ to $(6,8)$ with $m$ up to $250$, and $157\,550$ small
+perfect-matching families), the generic $\det M$ is non-zero [computed].
+\end{itemize}
+
+%======================================================================
+\section{Computational evidence}\label{sec:comp}
+
+Nothing in this section is used in the proofs above, except the computation behind Lemma~\ref{lem:K1prime}. Every family quoted was re-checked by a short independent validity checker that
+tests~\ref{cond2} literally for all $i\ne j$ and all $k$. Determinants were evaluated exactly at random points over $\mathrm{GF}(2^{16})$ (several implementations, with different
+moduli); a non-zero value proves $\not\equiv0$, while a zero value was re-drawn and is reported as ``$\equiv0$'' only after many independent zeros or a symbolic computation.
+Maxima were computed with CP-SAT, MIP and SAT solvers (CaDiCaL); results tagged ``solver'' are exact if the solvers are correct, but come without independent certificates.
+
+\subsection{No counterexample}
+
+No valid family with $|I|>f(a,b)$ was found. Of the order of $2\times10^5$ families were generated \emph{adversarially} against the certificates of this paper, among them
+$53\,234$ perfect-matching families with $|X|=n+1$ (of which $26\,915$ are Hole-1 families), $43\,180$ random families with $|X|=n+1$ and $U=X$, about $32\,600$ near-perfect-matching families,
+and $26\,101$ maximal regime-$\beta$ families at excess $2$ and $3$; in addition $157\,550$ small perfect-matching families at excess $2$ were tested, and every valid family containing a fixed item
+was enumerated for $(3,4)$ on $6$ points ($682$ families), $(3,5)$ on $7$ points ($51\,068$) and $(4,4)$ on $6$ points ($839\,028$). In every family in which it was tested, Lemma~N held
+(generic $\det M\ne0$). The largest families met are far below $f$ unless they are nearly restricted: in the adversarial batteries $m/f\le0.84$.
+
+\subsection{Exact maxima on small ground sets}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}ccccl@{}}
+\toprule
+$(a,b)$ & $f$ & $N$ & maximum on $[N]$ & status\\
+\midrule
+$(3,3)$ & 4 & 4, 5, 6 & 4 & solver; known ($a=3$)\\
+$(3,4)$ & 5 & 5 & 5 & solver; known\\
+$(4,4)$ & 14 & 6, 7, 8, 9 & 14; non-restricted maximum $11$ ($N=7,8,9$) & solver; Theorem 4\\
+$(4,5)$ & 20 & 7 & 20 & solver; Theorem R\\
+$(4,6)$ & 27 & 8 & 27 & solver; Theorem R\\
+$(5,5)$ & 48 & 8 & 48 & solver; Theorem R\\
+$(5,5)$ & 48 & 9 & $\ge48$; whether $49$ is possible is unresolved (SAT timeout) & solver\\
+$(5,6)$ & 75 & 9 & 75 & solver; Theorem R\\
+\bottomrule
+\end{tabular}
+\caption{Maximum size of a valid family on $[N]$. For $(4,4)$, $m=15$ is infeasible for every $N\le9$, and among non-restricted families $m=12$ is infeasible for $N=7,8,9$.}
+\label{tab:opt}
+\end{table}
+
+\paragraph{Non-restricted families are strictly smaller.} On $[n+1]$ with core $X_0=[n]$, the largest valid family with exactly $t$ pairs having $Y_i\ne X_0$ (solver) is:
+$(4,4)$: $10$ for $t=1$, $11$ for $t=2$, and $9,9,10,9$ for $t=3,\dots,6$; $(4,5)$: $18,17$ for $t=1,2$; $(4,6)$: $25$ for $t=1$; $(4,7)$: $33$ for $t=1$; $(5,5)$: $45$ for $t=1$ and at most $45$ for $t=2$.
+Adding a single outside pair to Calbet's family forces the deletion of at least $5$, $3$ and $4$ of its pairs for $(4,4)$, $(4,5)$ and $(5,5)$. In every computed case, families of size $f$ are restricted.
+Extremal families are not unique for $b>a$: $(4,5)$ on $[7]$ has at least $27$ non-isomorphic optima, some using $4$ distinct $T$-pairs.
+
+\subsection{The smallest open case: \texorpdfstring{$(5,6)$}{(5,6)} on ten points}
+
+For Hole-1 families of type $(5,6)$ (ten points, $\T$ a fixed perfect matching, every pair a $T$-pair of some item) the maximum lies in $[69,79]$, against $f=75$ [solver]:
+\begin{itemize}
+\item CP-SAT with random objectives found families with $m=69$ more than twenty times; every one is a restricted family of $68$ items sharing one missing point $z$, plus one item whose $T$-pair contains $z$.
+\item The CP-SAT bound stalls at $79$; the MIP root bound is $80$; the LP with all class cuts gives $90$.
+\item Adding the cut of Lemma~\ref{lem:K1prime} and symmetry breaking made the bound \emph{worse} ($82$, $83$ after four hours). Restricting to $t_P\ge2$ for all $P$ (sound, by Lemma~\ref{lem:K1prime})
+gave incumbent $66$ and bound $84$ after two hours.
+\item The analogous maximum at $(4,5)$ is $17<20$ (CP-SAT and HiGHS agree).
+\end{itemize}
+So the obstacle at $(5,6)$ is algebraic rather than combinatorial: Theorem R is tight on whole classes of items with a common missing point, and counting arguments see only bounds of $90$ or more.
+
+\subsection{Coverage of the certificates}
+
+\begin{itemize}
+\item All $344$ stored test families of the early rounds ($249$ non-restricted) are certified by Theorems~C1, O$'$, O3 over strong components, plus three exact symbolic computations.
+\item Proposition~\ref{prop:P4} or~\ref{prop:E} was certified, end to end, on every family it was tried on (about $2.6\times10^4$ families).
+\item Theorem~$\Qs$ was checked on more than $7\times10^4$ non-perfect-matching families with $|X|=n+1$, $U=X$ (special point and generic point), with no failure.
+\item Theorem~C with a disjoint perfect matching $\mu$ certifies all $26\,915$ stored Hole-1 families, but the fraction of good $\mu$ drops to $0.2\%$ at $(6,7)$.
+\item Theorem~D$'$ certifies all $53\,234$ stored perfect-matching families with $|X|=n+1$.
+\item The $245$ distinct excess cores: $238$ by Theorem O$'$, $2$ by P6, $2$ by $MD_2$ and $3$ by Theorem~J4 (Computation~\ref{comp:excesscover} for the excess-reducing chains).
+\end{itemize}
+
+%======================================================================
+\section{Methods that fail}\label{sec:fail}
+
+We list briefly the approaches that were tried and shown not to work, each by an explicit family or a short argument.
+\begin{itemize}
+\item \emph{Uniform term orders} for a unique leading monomial of $\det M$, and \emph{fixed order rules} for Proposition~\ref{prop:P4}: each fails on some family where another succeeds.
+\item \emph{Test matrices depending only on $S_i\cup C_j$} (such as $M'$ of Theorem~C1): for the valid $(4,4)$ family $(\{0,4\}\mid\{1,2\}\mid\{5,7\})$, $(\{2,6\}\mid\{5,7\}\mid\{0,4\})$,
+$(\{5,7\}\mid\{0,1\}\mid\{2,6\})$ one has $S_1=C_2$, $S_2=C_3$, $S_3=C_1$ and $M'=\left(\begin{smallmatrix}\alpha&0&\beta\\ \gamma&\beta&0\\0&\alpha&\gamma\end{smallmatrix}\right)$, so
+$\det M'=2\alpha\beta\gamma=0$ in characteristic $2$ for every $\omega$ and $\varphi$; the meet matrix of this family is non-singular (Corollary~O1).
+\item \emph{The subspace analogue} (Proposition~\ref{prop:S}): no bound at all.
+\item \emph{Real-field tools} (moment curves, total positivity): the method is intrinsically of characteristic $2$ (Remark~\ref{rem:R}(b)).
+\item \emph{Compressions and shifting}: simultaneous shifts, merging two points, and single-item moves towards a core all fail on explicit $(4,4)$ families of $2$, $3$ and $11$ items.
+\item \emph{Folding} onto a restricted family (a map $X\to[n]$ injective on every $Y_i$ with valid image): impossible for $116$ of $120$ random maximal non-restricted families.
+\item \emph{Stability alone}: non-restricted Bollob\'as systems of type $(3,5)$ on $9$ points reach $53>48=f(5,5)$, so the conditions with $k\notin\{i,j\}$ are essential.
+\item \emph{Using the $A$-sides alone combinatorially}: property P1 does not imply $c$-independence (Remark~\ref{rem:Arec}).
+\item \emph{All non-$T$-points as ghosts} (rank-$2$ data): fails for valid families with an item having $Y_0\cap U=T_0$ and $m>\binom{n-2}{a-2}$, e.g.\ $m=11>10$ at $(4,5)$.
+\item \emph{Fixed bases} (Lemma N1): Counterexample~\ref{cex:N1}; in regime $\alpha$, Counterexample~\ref{cex:alpha}.
+\item \emph{Averaging over auxiliary matchings} $\mu$ in Theorem~C: good $\mu$ are $0.2\%$ at $(6,7)$; the disjoint form of the matching conjecture is false for one $(4,5)$ family.
+\item \emph{Block factorisation of $M_0$} across $\Pi,\alpha,\beta$: the diagonal blocks are scalar or diagonal, so the cross blocks carry everything ($646$ of $646$ cases tested have cross entries in both directions).
+\item \emph{Per-pair arguments and induction on $|\Pi_P|$}: Conjecture~K is false (Computation~\ref{comp:K}).
+\item \emph{Parity-only arguments} ($\lambda\equiv1$): false already at $(5,6)$.
+\item \emph{Label-pattern counting for Conjecture K-two}: the necessary condition of Remark~\ref{rem:necessary} holds at all orientations of families satisfying D$'$.
+\item \emph{Compression structure of singular spaces}: Conjecture~T is false, and the classification theorems do not apply (\S\ref{sec:Dknown}).
+\item \emph{The combination L6$+$L7 for $o$-items}: applicable to $1$ of $12$ maximal pair-outs tested; the Lemma~V route at excess $2$ gives a non-zero specialisation for only $2$ of $36$ cases at $(6,6)$.
+\end{itemize}
+
+%======================================================================
+\section{Open problems}\label{sec:open}
+
+\begin{enumerate}[label=(\alph*)]
+\item Prove Conjecture~K-two, or directly Conjecture~D$'$. Any argument must choose the $T$-pair globally (Computation~\ref{comp:K}) and must use the ratios of the parameters $\lambda_Q$ (the parity form fails).
+By Theorem~\ref{thm:reduction}(c) this settles every ground set of size $n+1$.
+\item Prove Conjecture~D$''$, or find any other certificate that is non-zero for every Hole-1 family.
+\item Prove Conjecture T$^*$ for $a\ge5$; with Lemma~\ref{lem:K4} it reduces double failures to the single-item configurations of Conjecture~K, which are finite searches for each $(a,b)$.
+\item Prove the compression conjecture, or prove the bound for maximal families with $|X|\ge n+2$ by any other route (for example, an excess-$2$ analogue of Theorem~D$'$ for the pair-out blocks of
+Proposition~\ref{prop:L3}).
+\item Decide whether every valid family admits the data of Proposition~\ref{prop:P4} (over a field of characteristic $2$).
+\item Find a counterexample: a valid family with $|I|>f(a,b)$. It must have $\det M\equiv0$ for every $(\varphi,F)$ and $c$-vectors that are dependent for every specialisation. The smallest open place to
+look is $(5,6)$ on $10$ points with a perfect-matching $T$-graph and between $76$ and $79$ items.
+\end{enumerate}
+
+\section*{Acknowledgements}
+The computations reported here, and the independent re-checking of the proofs and of the computational claims, were carried out with the assistance of AI tools.
+
+{\small
+\begin{thebibliography}{99}
+
+\bibitem{AL80}
+M.~D.~Atkinson and S.~Lloyd,
+\emph{Large spaces of matrices of bounded rank},
+Quart. J. Math. Oxford \textbf{31} (1980).
+
+\bibitem{L60}
+R.~Baber, N.~Behague, A.~Calbet, D.~Ellis, J.~Erde, R.~Gray, M.-R.~Ivan, B.~Janzer, R.~Johnson,
+L.~Mili\'cevi\'c, J.~Talbot, T.~S.~Tan and B.~Wickes,
+\emph{A collection of open problems in celebration of Imre Leader's 60th birthday},
+arXiv:2310.18163, 2023. Problem~3 (A.~Calbet).
+
+\bibitem{Bol65}
+B.~Bollob\'as,
+\emph{On generalized graphs},
+Acta Math. Acad. Sci. Hungar. \textbf{16} (1965), 447--452.
+
+\bibitem{Cal24}
+A.~Calbet,
+\emph{$K_r$-saturated graphs and the two families theorem},
+Electron. J. Combin. \textbf{31}(4) (2024), \#P4.68. arXiv:2302.13389.
+
+\bibitem{BCC30}
+P.~J.~Cameron (ed.),
+\emph{Problems from BCC30},
+arXiv:2409.07216, 2024. Section~30.4.
+
+\bibitem{Die49}
+J.~Dieudonn\'e,
+\emph{Sur une g\'en\'eralisation du groupe orthogonal \`a quatre variables},
+Arch. Math. \textbf{1} (1949).
+
+\bibitem{Fla62}
+H.~Flanders,
+\emph{On spaces of linear transformations with bounded rank},
+J. London Math. Soc. \textbf{37} (1962).
+
+\bibitem{Fra82}
+P.~Frankl,
+\emph{An extremal problem for two families of sets},
+European J. Combin. \textbf{3} (1982), 125--127.
+
+\bibitem{Fur84}
+Z.~F\"uredi,
+\emph{Geometrical solution of an intersection problem for two hypergraphs},
+European J. Combin. \textbf{5} (1984), 133--136.
+
+\bibitem{Kal84}
+G.~Kalai,
+\emph{Intersection patterns of convex sets},
+Israel J. Math. \textbf{48} (1984), 161--174.
+
+\bibitem{Lov77}
+L.~Lov\'asz,
+\emph{Flats in matroids and geometric graphs},
+in: Combinatorial Surveys (Proc. Sixth British Combinatorial Conf.), P.~J.~Cameron (ed.),
+Academic Press, London, 1977, 45--86.
+
+\bibitem{SW21}
+A.~Scott and E.~Wilmer,
+\emph{Combinatorics in the exterior algebra and the Bollob\'as two families theorem},
+J. Lond. Math. Soc. (2) \textbf{104} (2021), 1812--1839. arXiv:1907.06019.
+
+\bibitem{Wil90}
+R.~M.~Wilson,
+\emph{A diagonal form for the incidence matrices of $t$-subsets vs.\ $k$-subsets},
+European J. Combin. \textbf{11} (1990), 609--615.
+
+\bibitem{YKXZG21}
+W.~Yu et al.,
+\emph{Bollob\'as type theorems for hemi-bundled two families},
+arXiv:1911.07011.
+
+\end{thebibliography}
+}
+
+\end{document}

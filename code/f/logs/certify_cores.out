@@ -1,0 +1,3 @@
+jobs 171 excess>=2 or nonU; 400 even non-PM sample of 3078 ; 50 PM sample of 3650
+621 {('nonU', True): 53, ('UX', True): 518, ('pm', True): 50}
+done

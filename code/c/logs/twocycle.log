@@ -1,0 +1,2 @@
+{"file": "greedy_a4_b4_N8_s11_e0.json", "idx": 17, "K_out": [2], "pair": [0, 2]}
+TOTAL {('diag!=0', 'minor!=0'): 425, ('diag0', 'minor!=0'): 137, ('diag!=0', 'minor0'): 1}

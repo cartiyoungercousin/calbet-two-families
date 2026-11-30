@@ -1,0 +1,5 @@
+fcores {"nonPM/none": 10826, "nonPM/split": 3, "PM/none": 3653}
+pm {"PM/split": 5555, "PM/none": 15473}
+cex {"PM/none": 4}
+pmnodisj {"PM/split": 1}
+np1 {"nonPM/none": 42851, "nonPM/split": 328, "PM/none": 1}

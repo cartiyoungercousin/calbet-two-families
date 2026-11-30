@@ -1,0 +1,22 @@
+{"blocks": 1, "sizes": [2], "sep": false, "o3x": false, "diag_ok": true, "name": "hst#10:reduce_hard.jsonl:hard_5_5_10.jsonl#85/core0", "K": [0, 1, 2, 3, 4, 5, 8, 9], "m": 13, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": false, "o3x": true, "diag_ok": true, "name": "hst#11:reduce_hard.jsonl:hard_5_5_10.jsonl#120/core0", "K": [0, 1, 2, 3, 4, 5, 6, 7], "m": 13, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": false, "o3x": false, "diag_ok": true, "name": "hst#12:reduce_hard.jsonl:hard_5_5_10.jsonl#160/core0", "K": [1, 2, 3, 4, 5, 6, 7, 9], "m": 13, "e": 2}
+{"blocks": 1, "sizes": [3], "sep": false, "o3x": true, "diag_ok": true, "name": "hst#13:reduce_hard.jsonl:hard_5_5_10.jsonl#273/core0", "K": [0, 1, 2, 3, 5, 6, 7, 9], "m": 13, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": true, "o3x": true, "diag_ok": true, "name": "hst#14:reduce_hard.jsonl:hard_5_5_10.jsonl#291/core0", "K": [0, 1, 2, 3, 4, 7, 8, 9], "m": 12, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": false, "o3x": false, "diag_ok": true, "name": "hst#15:reduce_hard.jsonl:hard_5_5_10.jsonl#286/core0", "K": [1, 2, 4, 5, 6, 7, 8, 9], "m": 12, "e": 2}
+{"blocks": 1, "sizes": [4], "sep": false, "o3x": false, "diag_ok": true, "name": "hst#16:reduce_hard.jsonl:hard_5_5_10.jsonl#305/core0", "K": [1, 2, 3, 4, 5, 6, 7, 9], "m": 15, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": false, "o3x": false, "diag_ok": true, "name": "hst#17:reduce_hard.jsonl:hard_5_5_10.jsonl#316/core0", "K": [1, 2, 4, 5, 6, 7, 8, 9], "m": 12, "e": 2}
+{"blocks": 2, "sizes": [2, 2], "sep": false, "o3x": false, "diag_ok": true, "name": "hst#18:reduce_hard.jsonl:hard_5_5_10.jsonl#308/core0", "K": [0, 1, 3, 4, 5, 6, 7, 9], "m": 13, "e": 2}
+{"blocks": 1, "sizes": [5], "sep": false, "o3x": false, "diag_ok": true, "name": "hst#19:reduce_hard.jsonl:hard_5_5_11.jsonl#50/core0", "K": [0, 1, 2, 4, 5, 6, 7, 9], "m": 11, "e": 3}
+{"blocks": 1, "sizes": [4], "sep": true, "o3x": true, "diag_ok": true, "name": "hst#20:reduce_hard.jsonl:hard_5_6_11.jsonl#30/core0", "K": [0, 1, 2, 4, 5, 6, 7, 8, 10], "m": 18, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": true, "o3x": true, "diag_ok": true, "name": "hst#21:reduce_hard.jsonl:hard_5_6_11.jsonl#86/core0", "K": [0, 1, 4, 5, 6, 7, 8, 9, 10], "m": 16, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": false, "o3x": false, "diag_ok": true, "name": "hst#22:reduce_hard.jsonl:hard_5_6_11.jsonl#148/core0", "K": [0, 1, 2, 3, 5, 7, 8, 9, 10], "m": 20, "e": 2}
+{"blocks": 1, "sizes": [6], "sep": false, "o3x": false, "diag_ok": true, "name": "hst#103:reduce_np1pm_full.jsonl:np1_5_7.jsonl#2246/core0", "K": [1, 2, 3, 4, 5, 6, 7, 8], "m": 11, "e": 3}
+{"blocks": 1, "sizes": [2], "sep": true, "o3x": true, "diag_ok": true, "name": "hg1#11:gen_5_5_10_s102_12", "K": [0, 1, 2, 3, 4, 5, 6, 7], "m": 38, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": true, "o3x": true, "diag_ok": true, "name": "hg1#17:gen_5_5_10_s102_18", "K": [0, 1, 2, 3, 4, 5, 6, 7], "m": 37, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": true, "o3x": true, "diag_ok": true, "name": "hg2#10:gen_5_5_10_s300_11", "K": [0, 1, 2, 3, 4, 5, 6, 7], "m": 36, "e": 2}
+{"blocks": 1, "sizes": [3], "sep": false, "o3x": true, "diag_ok": true, "name": "hg2#14:gen_5_5_10_s300_15", "K": [0, 1, 2, 3, 4, 5, 6, 7], "m": 36, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": true, "o3x": true, "diag_ok": true, "name": "hg2#18:gen_5_5_10_s300_19", "K": [0, 1, 2, 3, 4, 5, 6, 7], "m": 38, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": true, "o3x": true, "diag_ok": true, "name": "hsv#0:gen_5_5_10_s102_12", "K": [0, 1, 2, 3, 4, 5, 6, 7], "m": 38, "e": 2}
+{"blocks": 1, "sizes": [2], "sep": true, "o3x": true, "diag_ok": true, "name": "hsv#1:gen_5_5_10_s300_11", "K": [0, 1, 2, 3, 4, 5, 6, 7], "m": 36, "e": 2}
+{"blocks": 1, "sizes": [3], "sep": false, "o3x": true, "diag_ok": true, "name": "hsv#2:gen_5_5_10_s300_15", "K": [0, 1, 2, 3, 4, 5, 6, 7], "m": 36, "e": 2}

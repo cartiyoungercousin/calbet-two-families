@@ -1,0 +1,1 @@
+{"test": "L10", "seed": 11, "L10_tests U!=X": 39428, "L10_tests U!=X,o-singletons": 58666, "L10_def<2": 1507, "L10_pred_nonzero U!=X,o-singletons": 398, "L10_pred_nonzero U!=X": 512, "secs": 500}

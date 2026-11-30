@@ -1,0 +1,1 @@
+{"test": "L10", "seed": 12, "L10_def<2": 69947, "L10_tests U!=X": 61843, "L10_tests U=X": 12226, "L10_pred_nonzero U!=X": 2815, "L10_pred_nonzero U=X": 28, "secs": 500}

@@ -1,0 +1,6 @@
+np1 43180 {('OK', 'nonPM', 'odd'): 29862, ('OK', 'nonPM', 'even'): 13317, ('no_pivot', 'PM', 'even'): 1} 57.5
+fcores 14482 {('OK', 'nonPM', 'odd'): 7751, ('OK', 'nonPM', 'even'): 3078, ('no_pivot', 'PM', 'even'): 3653} 83.2
+cex 4 {('no_pivot', 'PM', 'even'): 4} 83.2
+pmnodisj 1 {('no_pivot', 'PM', 'even'): 1} 83.2
+pm 21028 {('no_pivot', 'PM', 'even'): 21028} 94.7
+TOTAL {('OK', 'nonPM', 'odd'): 37613, ('OK', 'nonPM', 'even'): 16395, ('no_pivot', 'PM', 'even'): 24687}

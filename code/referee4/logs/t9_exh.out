@@ -1,0 +1,2 @@
+exh {"fams": 136, "orient": 816, "cyc_ok": 816, "lowcoef_ok": 816, "lowcoef_bad": 0, "ctrl_diff": 240, "M0_zero": 0, "D1_bad": 0, "D_hyp": 2304, "D_fail": 0, "Dwf_hyp": 2304, "Dwf_not_acyclic": 0, "D0_hyp": 2304, "SS_i_bad": 0, "SS_hyp": 816, "SS_fail": 0, "fam_some_x": 136, "fam_every_x": 136, "fam_Dwf": 136, "fam_D0": 136, "fam_SS": 136, "fam_Dsingle": 136}
+secs 0

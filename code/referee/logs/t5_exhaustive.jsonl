@@ -1,0 +1,4 @@
+{"a": 3, "b": 3, "N": 5, "items": 60, "valid_families": {"1": 1, "2": 13, "3": 3, "4": 1}, "bound_viol": 0, "detM_zero_after_retries": 0, "C1_hyp": 18, "C1_det_zero": 0, "sec": 0.0, "zero_examples": []}
+{"a": 3, "b": 3, "N": 6, "items": 180, "valid_families": {"1": 1, "2": 20, "3": 3}, "bound_viol": 0, "detM_zero_after_retries": 0, "C1_hyp": 24, "C1_det_zero": 0, "sec": 0.0, "zero_examples": []}
+{"a": 4, "b": 4, "N": 7, "items": 630, "valid_families": {"1": 1, "2": 401}, "bound_viol": 0, "detM_zero_after_retries": 0, "C1_hyp": 402, "C1_det_zero": 0, "sec": 0.0, "zero_examples": []}
+{"a": 3, "b": 4, "N": 6, "items": 180, "valid_families": {"1": 1, "2": 72, "3": 400}, "bound_viol": 0, "detM_zero_after_retries": 0, "C1_hyp": 473, "C1_det_zero": 0, "sec": 0.0, "zero_examples": []}

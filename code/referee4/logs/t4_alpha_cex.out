@@ -1,0 +1,14 @@
+type 4 6 m 9 N 10 n 8 |U| 8 valid True
+T-pairs [[0, 7], [1, 3], [2, 5], [4, 6]]
+regime-alpha K's: [[0, 1, 2, 3, 4, 5, 6, 7]]
+det N_U = 0 in 30 / 30 independent draws
+rank N_U at a random point: 8 of 9
+generic Lemma N: det M != 0 in 5 / 5
+free pairs in K: 10
+N1+ (free pairs): det != 0 in 5 / 5
+cyclic blocks of D_U: [[1, 5], [2, 4, 6, 8]] types: {0: 'xy', 1: 'xy', 2: 'xy', 3: 'xy', 4: 'xy', 5: 'yx', 6: 'yx', 7: 'yx', 8: 'yx'}
+  block [1, 5] generic block det zero in 5/5: False
+    certificates on this block: {'one': 192, 'tri': 192, 'two': 10240}
+  block [2, 4, 6, 8] generic block det zero in 5/5: True
+    certificates on this block: {'one': 0, 'tri': 0, 'two': 0}
+J4 certificates found on the zero family (must be 0 on every zero block): {'one': 192, 'tri': 192, 'two': 10240}

@@ -1,0 +1,7 @@
+bat_5_6_2_pm.jsonl {(2, 'Hole1'): 29, (2, 'Qsharp'): 47, (2, 'stuck_e2'): 437}
+bat_5_6_2_random.jsonl {(2, 'Hole1'): 4, (2, 'Qsharp'): 30, (2, 'stuck_e2'): 701}
+bat_5_6_3_pm.jsonl {(3, 'Hole1'): 1, (3, 'Qsharp'): 4, (3, 'stuck_e2'): 100, (3, 'stuck_e3'): 67}
+bat_5_7_2_pmx1.jsonl {(2, 'Qsharp'): 8, (2, 'stuck_e2'): 212}
+bat_6_6_2_pm.jsonl {(2, 'Qsharp'): 9, (2, 'stuck_e2'): 88}
+bat_6_6_2_random.jsonl {(2, 'stuck_e2'): 126}
+bat_6_7_2_pm.jsonl {(2, 'Qsharp'): 1, (2, 'stuck_e2'): 27}

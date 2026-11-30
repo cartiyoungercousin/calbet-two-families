@@ -1,0 +1,31 @@
+{"tag": "st#4", "a": 5, "b": 5, "m": 13, "e": 2, "UX": false, "result": "stuck", "chain": []}
+{"tag": "st#12", "a": 5, "b": 5, "m": 13, "e": 2, "UX": false, "result": "stuck", "chain": []}
+{"tag": "st#20", "a": 5, "b": 6, "m": 18, "e": 2, "UX": false, "result": "stuck", "chain": []}
+{"tag": "st#28", "a": 5, "b": 5, "m": 12, "e": 2, "UX": false, "result": "stuck", "chain": []}
+{"tag": "st#36", "a": 5, "b": 5, "m": 12, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#44", "a": 5, "b": 5, "m": 11, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#52", "a": 5, "b": 5, "m": 12, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#60", "a": 5, "b": 5, "m": 13, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#68", "a": 5, "b": 5, "m": 14, "e": 2, "UX": false, "result": "stuck", "chain": []}
+{"tag": "st#76", "a": 5, "b": 6, "m": 17, "e": 2, "UX": false, "result": "stuck", "chain": []}
+{"tag": "st#84", "a": 5, "b": 6, "m": 16, "e": 2, "UX": false, "result": "stuck", "chain": []}
+{"tag": "st#92", "a": 5, "b": 6, "m": 14, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#100", "a": 5, "b": 6, "m": 17, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#108", "a": 5, "b": 6, "m": 16, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#116", "a": 5, "b": 6, "m": 15, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#124", "a": 5, "b": 6, "m": 17, "e": 2, "UX": false, "result": "stuck", "chain": []}
+{"tag": "st#132", "a": 5, "b": 6, "m": 17, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#140", "a": 5, "b": 6, "m": 15, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#148", "a": 5, "b": 6, "m": 16, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#156", "a": 5, "b": 6, "m": 18, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "st#164", "a": 5, "b": 6, "m": 16, "e": 2, "UX": true, "result": "stuck", "chain": []}
+{"tag": "g1#1", "a": 5, "b": 5, "m": 39, "e": 2, "UX": false, "result": "Qsharp", "chain": [["merge", 6, 9]]}
+{"tag": "g1#9", "a": 5, "b": 5, "m": 33, "e": 2, "UX": true, "result": "Qsharp", "chain": [["merge", 0, 8]]}
+{"tag": "g1#17", "a": 5, "b": 5, "m": 37, "e": 2, "UX": false, "result": "stuck", "chain": []}
+{"tag": "g1#25", "a": 5, "b": 5, "m": 37, "e": 2, "UX": false, "result": "O1", "chain": [["merge", 2, 9]]}
+{"tag": "g1#33", "a": 5, "b": 5, "m": 35, "e": 2, "UX": false, "result": "O1", "chain": [["merge", 3, 8]]}
+{"tag": "g1#41", "a": 5, "b": 6, "m": 66, "e": 2, "UX": false, "result": "Qsharp", "chain": [["merge", 1, 9]]}
+{"tag": "g2#5", "a": 5, "b": 5, "m": 37, "e": 2, "UX": false, "result": "O1", "chain": [["merge", 3, 9]]}
+{"tag": "g2#13", "a": 5, "b": 5, "m": 37, "e": 2, "UX": false, "result": "Qsharp", "chain": [["merge", 8, 9]]}
+{"tag": "g2#21", "a": 5, "b": 5, "m": 32, "e": 2, "UX": false, "result": "Qsharp", "chain": [["merge", 2, 8]]}
+{"tag": "g2#29", "a": 5, "b": 6, "m": 66, "e": 2, "UX": false, "result": "O1", "chain": [["merge", 4, 9]]}

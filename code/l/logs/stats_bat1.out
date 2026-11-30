@@ -1,0 +1,5 @@
+bat_5_6_2_pm.jsonl m (30, 63) max m/f 0.840 {'fam': 513, 'generic_nonzero': 513, 'nonPM': 513, 'isofree_all_ok': 513, 'has_isofree': 513, 'Tmerge': 76, 'p6': 51}
+bat_5_6_2_random.jsonl m (20, 63) max m/f 0.840 {'fam': 735, 'generic_nonzero': 735, 'nonPM': 735, 'isofree_all_ok': 480, 'has_isofree': 735, 'Tmerge': 34, 'p6': 26, 'isofree_some_ok': 255}
+bat_5_6_3_pm.jsonl m (21, 57) max m/f 0.760 {'fam': 172, 'generic_nonzero': 172, 'PM': 172, 'isofree_all_ok': 172, 'has_isofree': 0, 'Tmerge': 105, 'p6': 6}
+bat_5_7_2_pmx1.jsonl m (47, 83) max m/f 0.755 {'fam': 220, 'generic_nonzero': 220, 'nonPM': 220, 'isofree_all_ok': 220, 'has_isofree': 220, 'Tmerge': 8, 'p6': 1}
+TOTAL {'fam': 1640, 'generic_nonzero': 1640, 'nonPM': 1468, 'isofree_all_ok': 1385, 'has_isofree': 1468, 'Tmerge': 223, 'p6': 84, 'isofree_some_ok': 255, 'PM': 172}

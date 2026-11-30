@@ -1,0 +1,245 @@
+{"tag": "st#0", "a": 5, "b": 5, "m": 14, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "how": "rest"}
+{"tag": "st#1", "a": 5, "b": 5, "m": 15, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#2", "a": 5, "b": 5, "m": 14, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#3", "a": 5, "b": 5, "m": 14, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#4", "a": 5, "b": 5, "m": 13, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#5", "a": 5, "b": 5, "m": 14, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#6", "a": 5, "b": 5, "m": 29, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#7", "a": 5, "b": 5, "m": 28, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#8", "a": 5, "b": 5, "m": 29, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#9", "a": 5, "b": 5, "m": 30, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#10", "a": 5, "b": 5, "m": 13, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#11", "a": 5, "b": 5, "m": 13, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#12", "a": 5, "b": 5, "m": 13, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#13", "a": 5, "b": 5, "m": 13, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#14", "a": 5, "b": 5, "m": 12, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#15", "a": 5, "b": 5, "m": 12, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#16", "a": 5, "b": 5, "m": 15, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#17", "a": 5, "b": 5, "m": 12, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#18", "a": 5, "b": 5, "m": 13, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 3, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#19", "a": 5, "b": 5, "m": 11, "e": 3, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 5, 6, 7, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#20", "a": 5, "b": 6, "m": 18, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#21", "a": 5, "b": 6, "m": 16, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#22", "a": 5, "b": 6, "m": 20, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#23", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#24", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#25", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#26", "a": 5, "b": 5, "m": 11, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 3, 4, 6, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#27", "a": 5, "b": 5, "m": 13, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#28", "a": 5, "b": 5, "m": 12, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#29", "a": 5, "b": 5, "m": 14, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#30", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 6, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#31", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#32", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#33", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#34", "a": 5, "b": 5, "m": 13, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#35", "a": 5, "b": 5, "m": 13, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#36", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#37", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#38", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#39", "a": 5, "b": 5, "m": 14, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#40", "a": 5, "b": 5, "m": 13, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#41", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 5, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#42", "a": 5, "b": 5, "m": 13, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#43", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#44", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#45", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#46", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#47", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#48", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#49", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#50", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#51", "a": 5, "b": 5, "m": 13, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#52", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#53", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#54", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#55", "a": 5, "b": 5, "m": 11, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#56", "a": 5, "b": 5, "m": 13, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#57", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#58", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 2, 3, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#59", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 5, 6, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#60", "a": 5, "b": 5, "m": 13, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#61", "a": 5, "b": 5, "m": 12, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#62", "a": 5, "b": 5, "m": 11, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#63", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#64", "a": 5, "b": 5, "m": 13, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#65", "a": 5, "b": 5, "m": 13, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#66", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#67", "a": 5, "b": 5, "m": 12, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#68", "a": 5, "b": 5, "m": 14, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#69", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#70", "a": 5, "b": 5, "m": 11, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "how": "rest"}
+{"tag": "st#71", "a": 5, "b": 5, "m": 11, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#72", "a": 5, "b": 5, "m": 14, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#73", "a": 5, "b": 6, "m": 19, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#74", "a": 5, "b": 6, "m": 16, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#75", "a": 5, "b": 6, "m": 19, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#76", "a": 5, "b": 6, "m": 17, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#77", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#78", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#79", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 5, 6, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#80", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#81", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#82", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#83", "a": 5, "b": 6, "m": 14, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 2, 3, 4, 5, 6, 7, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#84", "a": 5, "b": 6, "m": 16, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#85", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 3, 4, 5, 6, 7, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#86", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#87", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 6, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#88", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#89", "a": 5, "b": 6, "m": 17, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#90", "a": 5, "b": 6, "m": 23, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#91", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#92", "a": 5, "b": 6, "m": 14, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 7, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#93", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#94", "a": 5, "b": 6, "m": 19, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#95", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#96", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 6, 7, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#97", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#98", "a": 5, "b": 6, "m": 18, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#99", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 6, 7, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#100", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#101", "a": 5, "b": 6, "m": 17, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#102", "a": 5, "b": 6, "m": 18, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#103", "a": 5, "b": 5, "m": 11, "e": 3, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#104", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#105", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#106", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#107", "a": 5, "b": 6, "m": 18, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#108", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 7, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#109", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#110", "a": 5, "b": 6, "m": 18, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#111", "a": 5, "b": 6, "m": 16, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#112", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#113", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#114", "a": 5, "b": 6, "m": 18, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#115", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#116", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#117", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 6, 7, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#118", "a": 5, "b": 6, "m": 16, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#119", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#120", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#121", "a": 5, "b": 5, "m": 10, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#122", "a": 5, "b": 6, "m": 17, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#123", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 6, 7, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#124", "a": 5, "b": 6, "m": 17, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#125", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#126", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#127", "a": 5, "b": 6, "m": 14, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 6, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#128", "a": 5, "b": 6, "m": 18, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#129", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#130", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#131", "a": 5, "b": 6, "m": 15, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#132", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#133", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#134", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#135", "a": 5, "b": 6, "m": 18, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#136", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 7, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#137", "a": 5, "b": 6, "m": 18, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#138", "a": 5, "b": 6, "m": 18, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#139", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#140", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#141", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#142", "a": 5, "b": 6, "m": 18, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 7, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#143", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 6, 7, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#144", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#145", "a": 5, "b": 6, "m": 18, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#146", "a": 5, "b": 5, "m": 12, "e": 3, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#147", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#148", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 5, 6, 7, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#149", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#150", "a": 5, "b": 6, "m": 17, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 7, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#151", "a": 5, "b": 6, "m": 16, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#152", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#153", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 7, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#154", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#155", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 6, 7, 8, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#156", "a": 5, "b": 6, "m": 18, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 5, 6, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#157", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 5, 6, 7, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#158", "a": 5, "b": 5, "m": 12, "e": 3, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#159", "a": 5, "b": 6, "m": 17, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#160", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#161", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 7, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#162", "a": 5, "b": 6, "m": 17, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#163", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#164", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#165", "a": 5, "b": 6, "m": 16, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#166", "a": 5, "b": 6, "m": 17, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#167", "a": 5, "b": 6, "m": 18, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 4, 6, 7, 8, 9, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#168", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#169", "a": 5, "b": 6, "m": 19, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 8, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "st#170", "a": 5, "b": 6, "m": 15, "e": 2, "U": 11, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 9], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#0", "a": 5, "b": 5, "m": 30, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#1", "a": 5, "b": 5, "m": 39, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#2", "a": 5, "b": 5, "m": 37, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#3", "a": 5, "b": 5, "m": 38, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#4", "a": 5, "b": 5, "m": 33, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#5", "a": 5, "b": 5, "m": 34, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#6", "a": 5, "b": 5, "m": 37, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#7", "a": 5, "b": 5, "m": 39, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#8", "a": 5, "b": 5, "m": 33, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#9", "a": 5, "b": 5, "m": 33, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#10", "a": 5, "b": 5, "m": 42, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#11", "a": 5, "b": 5, "m": 38, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "how": "rest"}
+{"tag": "g1#12", "a": 5, "b": 5, "m": 31, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#13", "a": 5, "b": 5, "m": 33, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#14", "a": 5, "b": 5, "m": 35, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#15", "a": 5, "b": 5, "m": 42, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#16", "a": 5, "b": 5, "m": 35, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#17", "a": 5, "b": 5, "m": 37, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "P6": ["P6", [0, 1], 15, [[9, [4, 4]], [13, [4, 4]]]], "how": "P6"}
+{"tag": "g1#18", "a": 5, "b": 5, "m": 35, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#19", "a": 5, "b": 5, "m": 38, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#20", "a": 5, "b": 5, "m": 34, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#21", "a": 5, "b": 5, "m": 33, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#22", "a": 5, "b": 5, "m": 31, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#23", "a": 5, "b": 5, "m": 35, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#24", "a": 5, "b": 5, "m": 33, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#25", "a": 5, "b": 5, "m": 37, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#26", "a": 5, "b": 5, "m": 35, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#27", "a": 5, "b": 5, "m": 35, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#28", "a": 5, "b": 5, "m": 32, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#29", "a": 5, "b": 5, "m": 37, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#30", "a": 5, "b": 5, "m": 34, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#31", "a": 5, "b": 5, "m": 37, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#32", "a": 5, "b": 5, "m": 38, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#33", "a": 5, "b": 5, "m": 35, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#34", "a": 5, "b": 5, "m": 34, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#35", "a": 5, "b": 5, "m": 32, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#36", "a": 5, "b": 5, "m": 30, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#37", "a": 5, "b": 5, "m": 36, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#38", "a": 5, "b": 6, "m": 61, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#39", "a": 5, "b": 6, "m": 64, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#40", "a": 5, "b": 6, "m": 68, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#41", "a": 5, "b": 6, "m": 66, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#42", "a": 5, "b": 6, "m": 68, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g1#43", "a": 5, "b": 6, "m": 66, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#0", "a": 5, "b": 5, "m": 35, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#1", "a": 5, "b": 5, "m": 40, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#2", "a": 5, "b": 5, "m": 36, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#3", "a": 5, "b": 5, "m": 34, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#4", "a": 5, "b": 5, "m": 38, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#5", "a": 5, "b": 5, "m": 37, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#6", "a": 5, "b": 5, "m": 33, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#7", "a": 5, "b": 5, "m": 35, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#8", "a": 5, "b": 5, "m": 29, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#9", "a": 5, "b": 5, "m": 34, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#10", "a": 5, "b": 5, "m": 36, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "how": "rest"}
+{"tag": "g2#11", "a": 5, "b": 5, "m": 30, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#12", "a": 5, "b": 5, "m": 42, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#13", "a": 5, "b": 5, "m": 37, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#14", "a": 5, "b": 5, "m": 36, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "how": "rest"}
+{"tag": "g2#15", "a": 5, "b": 5, "m": 38, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#16", "a": 5, "b": 5, "m": 37, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#17", "a": 5, "b": 5, "m": 35, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#18", "a": 5, "b": 5, "m": 38, "e": 2, "U": 8, "m_le_f": true, "generic_det_nonzero": true, "P6": ["P6", [0, 1], 17, [[10, [4, 4]], [11, [4, 4]]]], "how": "P6"}
+{"tag": "g2#19", "a": 5, "b": 5, "m": 33, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#20", "a": 5, "b": 5, "m": 32, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#21", "a": 5, "b": 5, "m": 32, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#22", "a": 5, "b": 5, "m": 34, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#23", "a": 5, "b": 5, "m": 35, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#24", "a": 5, "b": 5, "m": 36, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#25", "a": 5, "b": 5, "m": 27, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#26", "a": 5, "b": 6, "m": 66, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 10], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#27", "a": 5, "b": 6, "m": 68, "e": 2, "U": 9, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#28", "a": 5, "b": 6, "m": 66, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}
+{"tag": "g2#29", "a": 5, "b": 6, "m": 66, "e": 2, "U": 10, "m_le_f": true, "generic_det_nonzero": true, "Oprime_K": [0, 1, 2, 3, 4, 5, 6, 7, 8], "Oprime_det_nonzero": true, "how": "O'(whole)"}

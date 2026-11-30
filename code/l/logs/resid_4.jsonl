@@ -1,0 +1,9 @@
+{"line": 4, "viol": 2, "types": {"T3": 1, "T1": 0, "empty": 0, "sing": 1, "Tlabel": 0, "dup": 0}, "detFstar_nonzero": true, "y": 3, "order": [7, 5, 0, 1, 6, 2, 4, 9, 8]}
+{"line": 12, "viol": 2, "types": {"T3": 2, "T1": 0, "empty": 0, "sing": 0, "Tlabel": 0, "dup": 0}, "detFstar_nonzero": false, "y": 0, "order": [3, 7, 1, 6, 2, 4, 5, 9, 8]}
+{"line": 20, "viol": 4, "types": {"T3": 3, "T1": 0, "empty": 0, "sing": 0, "Tlabel": 1, "dup": 0}, "detFstar_nonzero": true, "y": 0, "order": [10, 5, 8, 4, 3, 7, 6, 2, 9, 1]}
+{"line": 28, "viol": 1, "types": {"T3": 1, "T1": 0, "empty": 0, "sing": 0, "Tlabel": 0, "dup": 0}, "detFstar_nonzero": true, "y": 3, "order": [4, 6, 1, 2, 0, 7, 5, 8, 9]}
+{"line": 36, "viol": 2, "types": {"T3": 2, "T1": 0, "empty": 0, "sing": 0, "Tlabel": 0, "dup": 0}, "detFstar_nonzero": false, "y": 2, "order": [9, 4, 7, 3, 8, 6, 5, 0, 1]}
+{"line": 44, "viol": 1, "types": {"T3": 0, "T1": 0, "empty": 0, "sing": 0, "Tlabel": 1, "dup": 0}, "detFstar_nonzero": true, "y": 3, "order": [4, 9, 5, 0, 6, 8, 2, 1, 7]}
+{"line": 52, "viol": 1, "types": {"T3": 0, "T1": 0, "empty": 0, "sing": 0, "Tlabel": 1, "dup": 0}, "detFstar_nonzero": true, "y": 1, "order": [4, 9, 3, 2, 0, 8, 7, 5, 6]}
+{"line": 60, "viol": 1, "types": {"T3": 1, "T1": 0, "empty": 0, "sing": 0, "Tlabel": 0, "dup": 0}, "detFstar_nonzero": true, "y": 3, "order": [9, 4, 1, 6, 8, 5, 7, 2, 0]}
+{"line": 68, "viol": 1, "types": {"T3": 1, "T1": 0, "empty": 0, "sing": 0, "Tlabel": 0, "dup": 0}, "detFstar_nonzero": true, "y": 0, "order": [5, 3, 7, 1, 9, 6, 4, 8, 2]}

@@ -1,0 +1,23 @@
+{"solver": "propE", "families": 74, "certified": 52, "e2e_fail": 0}
+FAIL {'ok': False, 'tries': 38940, 'sec': 20.0, 'name': 'pm10_5_8.jsonl#2', 'a': 5, 'b': 8, 'm': 68, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 38100, 'sec': 20.02, 'name': 'pm10_5_8.jsonl#0', 'a': 5, 'b': 8, 'm': 74, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 36900, 'sec': 20.03, 'name': 'pm10_5_8.jsonl#1', 'a': 5, 'b': 8, 'm': 56, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 38100, 'sec': 20.02, 'name': 'pm10_5_8.jsonl#5', 'a': 5, 'b': 8, 'm': 72, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 36780, 'sec': 20.03, 'name': 'pm10_5_8.jsonl#3', 'a': 5, 'b': 8, 'm': 77, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 36120, 'sec': 20.02, 'name': 'pm10_5_8.jsonl#7', 'a': 5, 'b': 8, 'm': 74, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 38040, 'sec': 20.02, 'name': 'pm10_5_8.jsonl#8', 'a': 5, 'b': 8, 'm': 68, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 85008, 'sec': 20.01, 'name': 'pm20_5_6.jsonl#0', 'a': 5, 'b': 6, 'm': 36, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 88704, 'sec': 20.0, 'name': 'pm20_5_6.jsonl#3', 'a': 5, 'b': 6, 'm': 31, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 76464, 'sec': 20.01, 'name': 'pm20_5_6.jsonl#4', 'a': 5, 'b': 6, 'm': 35, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 82464, 'sec': 20.0, 'name': 'pm20_5_6.jsonl#8', 'a': 5, 'b': 6, 'm': 34, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 78480, 'sec': 20.0, 'name': 'pm20_5_6.jsonl#9', 'a': 5, 'b': 6, 'm': 37, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 67296, 'sec': 20.0, 'name': 'pm20_5_6.jsonl#13', 'a': 5, 'b': 6, 'm': 36, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 80736, 'sec': 20.0, 'name': 'pm20_5_6.jsonl#15', 'a': 5, 'b': 6, 'm': 37, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 79536, 'sec': 20.01, 'name': 'pm20_5_6.jsonl#14', 'a': 5, 'b': 6, 'm': 34, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 79872, 'sec': 20.01, 'name': 'pm20_5_6.jsonl#16', 'a': 5, 'b': 6, 'm': 35, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 81408, 'sec': 20.01, 'name': 'pm20_5_6.jsonl#17', 'a': 5, 'b': 6, 'm': 34, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 76656, 'sec': 20.01, 'name': 'pm20_5_6.jsonl#18', 'a': 5, 'b': 6, 'm': 40, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 82128, 'sec': 20.01, 'name': 'pm20_5_6.jsonl#19', 'a': 5, 'b': 6, 'm': 36, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 77280, 'sec': 20.01, 'name': 'n1cex#1', 'a': 5, 'b': 6, 'm': 40, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 33120, 'sec': 20.01, 'name': 'n1cex#2', 'a': 5, 'b': 8, 'm': 83, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 29940, 'sec': 20.01, 'name': 'n1cex#3', 'a': 6, 'b': 7, 'm': 118, 'X': 12, 'U': 12}

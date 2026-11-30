@@ -1,0 +1,31 @@
+{'name': 'gen_5_5_10_s300_1', 'a': 5, 'b': 5, 'm': 35, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 20.1}
+{'name': 'gen_5_5_10_s300_4', 'a': 5, 'b': 5, 'm': 34, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 20.2}
+{'name': 'gen_5_5_10_s300_3', 'a': 5, 'b': 5, 'm': 36, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 28.1}
+{'name': 'gen_5_5_10_s300_2', 'a': 5, 'b': 5, 'm': 40, 'X': 10, 'U': 8, 'thmO': 'whole:O', 'propE': True, 'd': 8, 'MD2': False, 'secs': 29.4}
+{'name': 'gen_5_5_10_s300_6', 'a': 5, 'b': 5, 'm': 37, 'X': 10, 'U': 8, 'thmO': 'whole:O', 'propE': True, 'd': 8, 'MD2': False, 'secs': 24.2}
+{'name': 'gen_5_5_10_s300_7', 'a': 5, 'b': 5, 'm': 33, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 18.0}
+{'name': 'gen_5_5_10_s300_5', 'a': 5, 'b': 5, 'm': 38, 'X': 10, 'U': 8, 'thmO': 'whole:O', 'propE': True, 'd': 8, 'MD2': False, 'secs': 30.0}
+{'name': 'gen_5_5_10_s300_8', 'a': 5, 'b': 5, 'm': 35, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 21.3}
+{'name': 'gen_5_5_10_s300_9', 'a': 5, 'b': 5, 'm': 29, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 22.5}
+{'name': 'gen_5_5_10_s300_12', 'a': 5, 'b': 5, 'm': 30, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 16.4}
+{'name': 'gen_5_5_10_s300_11', 'a': 5, 'b': 5, 'm': 36, 'X': 10, 'U': 8, 'thmO': None, 'propE': True, 'd': 8, 'MD2': False, 'secs': 19.1}
+{'name': 'gen_5_5_10_s300_10', 'a': 5, 'b': 5, 'm': 34, 'X': 10, 'U': 10, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 23.4}
+{'name': 'gen_5_5_10_s300_14', 'a': 5, 'b': 5, 'm': 37, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 22.6}
+{'name': 'gen_5_5_10_s300_15', 'a': 5, 'b': 5, 'm': 36, 'X': 10, 'U': 8, 'thmO': None, 'propE': True, 'd': 8, 'MD2': False, 'secs': 22.6}
+{'name': 'gen_5_5_10_s300_16', 'a': 5, 'b': 5, 'm': 38, 'X': 10, 'U': 8, 'thmO': 'whole:O', 'propE': True, 'd': 8, 'MD2': False, 'secs': 25.5}
+{'name': 'gen_5_5_10_s300_18', 'a': 5, 'b': 5, 'm': 35, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 22.2}
+{'name': 'gen_5_5_10_s300_17', 'a': 5, 'b': 5, 'm': 37, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 25.0}
+{'name': 'gen_5_5_10_s300_13', 'a': 5, 'b': 5, 'm': 42, 'X': 10, 'U': 8, 'thmO': 'whole:O', 'propE': True, 'd': 8, 'MD2': False, 'secs': 54.0}
+{'name': 'gen_5_5_10_s300_19', 'a': 5, 'b': 5, 'm': 38, 'X': 10, 'U': 8, 'thmO': None, 'propE': True, 'd': 8, 'MD2': False, 'secs': 27.4}
+{'name': 'gen_5_5_10_s300_21', 'a': 5, 'b': 5, 'm': 32, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 15.6}
+{'name': 'gen_5_5_10_s300_20', 'a': 5, 'b': 5, 'm': 33, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 21.1}
+{'name': 'gen_5_5_10_s300_22', 'a': 5, 'b': 5, 'm': 32, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 15.3}
+{'name': 'gen_5_5_10_s300_26', 'a': 5, 'b': 5, 'm': 27, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': True, 'secs': 5.0}
+{'name': 'gen_5_6_11_s400_1', 'a': 5, 'b': 6, 'm': 66, 'X': 11, 'U': 10, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'secs': 0.2}
+{'name': 'gen_5_6_11_s400_2', 'a': 5, 'b': 6, 'm': 68, 'X': 11, 'U': 9, 'thmO': 'whole:O', 'propE': True, 'd': 8, 'secs': 0.2}
+{'name': 'gen_5_6_11_s400_3', 'a': 5, 'b': 6, 'm': 66, 'X': 11, 'U': 10, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'secs': 0.2}
+{'name': 'gen_5_6_11_s400_4', 'a': 5, 'b': 6, 'm': 66, 'X': 11, 'U': 10, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'secs': 0.2}
+{'name': 'gen_5_5_10_s300_23', 'a': 5, 'b': 5, 'm': 34, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 21.9}
+{'name': 'gen_5_5_10_s300_24', 'a': 5, 'b': 5, 'm': 35, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 23.2}
+{'name': 'gen_5_5_10_s300_25', 'a': 5, 'b': 5, 'm': 36, 'X': 10, 'U': 9, 'thmO': "whole:O'", 'propE': True, 'd': 8, 'MD2': False, 'secs': 21.6}
+(thmO, propE, MD2): {(True, True, False): 22, (False, True, False): 3, (True, True, True): 1, (True, True, None): 4}

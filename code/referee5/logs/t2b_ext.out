@@ -1,0 +1,6 @@
+{"file": "dprime_fail_both_orient_5_8.jsonl", "name": "K_5_8_ext0", "m": 117, "valid": true, "strong": true, "allT": true, "saturated": true, "failing_orientations": [0, 1], "t_P": {"2-3": 39, "4-5": 8, "0-1": 1, "6-7": 30, "8-9": 14, "10-11": 25}, "f": 154}
+{"file": "dprime_fail_both_orient_5_8.jsonl", "name": "K_5_8_ext1", "m": 114, "valid": true, "strong": true, "allT": true, "saturated": true, "failing_orientations": [0, 1], "t_P": {"2-3": 39, "4-5": 9, "0-1": 1, "6-7": 34, "8-9": 21, "10-11": 10}, "f": 154}
+{"file": "dprime_fail_maxT_maxsplit_5_8.jsonl", "name": "K3_5_8_m79", "m": 79, "valid": true, "strong": true, "allT": true, "saturated": false, "failing_orientations": [0, 1], "t_P": {"2-3": 11, "4-5": 7, "0-1": 38, "6-7": 14, "8-9": 3, "10-11": 6}, "f": 154}
+K_5_8_ext0 free pairs: 0
+K_5_8_ext1 free pairs: 0
+K3_5_8_m79 free pairs: 0

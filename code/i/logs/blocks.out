@@ -1,0 +1,15 @@
+block_triangular 0
+det==prod(diag blocks) 2
+diagblock_offdiag_PP 0
+diagblock_offdiag_aa 0
+diagblock_offdiag_bb 0
+fam_x 646
+has PiA&APi cross 646
+red_PM 416
+red_U=K 416
+red_arcs_inside_K 24872
+red_lemmaN_generic 416
+red_np1_U=X 416
+red_on_K(|X'|=n'+1) 640
+red_total 646
+red_valid 646

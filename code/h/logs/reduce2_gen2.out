@@ -1,0 +1,3 @@
+CORE2 gen_5_5_10_s300_11 [(5, 5, 36, 2, 2)]
+CORE2 gen_5_5_10_s300_15 [(5, 5, 36, 2, 2)]
+{'families': 30, 'fully_closed': 28, 'closed_except_np1UX': 0, 'with_cores2': 2, 'steps': {'split': 0, 'shrink': 0, 'move': 0, 'P6': 1, 'MD2': 0}}

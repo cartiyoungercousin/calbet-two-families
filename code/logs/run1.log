@@ -1,0 +1,6 @@
+{"N": 5, "a": 3, "b": 3, "items": 60, "npair": 1380, "ntri": 1080, "status": "OPTIMAL", "obj": 4.0, "bound": 4.0, "secs": 0.0, "f": 4, "check": true}
+{"N": 6, "a": 3, "b": 3, "items": 180, "npair": 14310, "ntri": 8100, "status": "OPTIMAL", "obj": 4.0, "bound": 4.0, "secs": 0.1, "f": 4, "check": true}
+{"N": 7, "a": 4, "b": 4, "items": 630, "npair": 71820, "ntri": 153090, "status": "OPTIMAL", "obj": 14.0, "bound": 14.0, "secs": 2.5, "f": 14, "check": true}
+{"N": 7, "a": 4, "b": 5, "items": 210, "npair": 1470, "ntri": 9450, "status": "OPTIMAL", "obj": 20.0, "bound": 20.0, "secs": 0.1, "f": 20, "check": true}
+{"N": 8, "a": 4, "b": 6, "items": 420, "npair": 3990, "ntri": 29400, "status": "OPTIMAL", "obj": 27.0, "bound": 27.0, "secs": 0.5, "f": 27, "check": true}
+{"N": 8, "a": 5, "b": 5, "items": 560, "npair": 5040, "ntri": 45360, "status": "OPTIMAL", "obj": 48.0, "bound": 48.0, "secs": 2.1, "f": 48, "check": true}

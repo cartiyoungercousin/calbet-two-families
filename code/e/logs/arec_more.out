@@ -1,0 +1,3 @@
+data/stress_near_sample.jsonl {"nonrestricted": 349, "thmAn": 118, "recursion": 227}
+np1 {"nonrestricted": 43180, "thmAn": 0, "recursion": 0}
+pm {"nonrestricted": 21028, "thmAn": 0, "recursion": 0}

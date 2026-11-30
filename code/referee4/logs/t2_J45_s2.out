@@ -1,0 +1,2 @@
+{"fams": 1565, "Ks": 986, "j5_entries": 29711, "j5_bad": 0, "j5_det_bad": 0, "nonJ_bad": 0, "blocks": 1080, "one_hyp": 195436, "one_fail": 0, "one_nontri": 0, "tri_hyp": 3170, "tri_fail": 0, "two_hyp": 66299, "two_fail": 0, "blocks_one": 1080, "blocks_tri": 0, "blocks_two": 0, "blocks_none": 0, "ctrl_fail": 147, "ctrl_tests": 2403, "block_generic_zero": 0}
+secs 150

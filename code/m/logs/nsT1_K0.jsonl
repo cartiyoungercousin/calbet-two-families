@@ -1,0 +1,1 @@
+{"done": true, "seed": "../k/data/conjK_failing_configs.jsonl#0", "x": 0, "a": 5, "b": 8, "steps": 546126, "accepted": 354132, "distinct": 350157, "found": 0, "doubles_seen": 13112}

@@ -1,0 +1,403 @@
+{"name": "stress_exceed#0", "a": 4, "b": 5, "m": 11, "X": 9, "U": 4, "nonU": 5, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "stress_exceed#1", "a": 4, "b": 5, "m": 11, "X": 9, "U": 4, "nonU": 5, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "stress_exceed#2", "a": 4, "b": 5, "m": 11, "X": 9, "U": 4, "nonU": 5, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "stress_exceed#3", "a": 4, "b": 5, "m": 11, "X": 9, "U": 4, "nonU": 5, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "stress_exceed#4", "a": 4, "b": 6, "m": 16, "X": 10, "U": 4, "nonU": 6, "f": 27, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "hard_stress_6_6#0", "a": 6, "b": 6, "m": 48, "X": 12, "U": 4, "nonU": 8, "f": 166, "splitter_free": true, "nodes": 11, "direct": 3, "via_move": 2, "stuck": []}
+{"name": "pm_no_disjoint_mu#0", "a": 4, "b": 5, "m": 13, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "n1cex#0", "a": 4, "b": 5, "m": 10, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "n1cex#1", "a": 5, "b": 6, "m": 40, "X": 10, "U": 10, "nonU": 0, "f": 75, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 6, "m": 40, "X": 10, "U": 10, "nonU": 0, "f": 75}]}
+{"name": "n1cex#2", "a": 5, "b": 8, "m": 83, "X": 12, "U": 12, "nonU": 0, "f": 154, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 8, "m": 83, "X": 12, "U": 12, "nonU": 0, "f": 154}]}
+{"name": "n1cex#3", "a": 6, "b": 7, "m": 118, "X": 12, "U": 12, "nonU": 0, "f": 276, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 6, "b": 7, "m": 118, "X": 12, "U": 12, "nonU": 0, "f": 276}]}
+{"name": "gen_greedy_3_3_5_s1_0", "a": 3, "b": 3, "m": 2, "X": 4, "U": 3, "nonU": 1, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_3_3_5_s1_1", "a": 3, "b": 3, "m": 2, "X": 5, "U": 4, "nonU": 1, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_3_3_5_s1_2", "a": 3, "b": 3, "m": 2, "X": 5, "U": 4, "nonU": 1, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_pert_3_3_5_s1_0", "a": 3, "b": 3, "m": 2, "X": 5, "U": 4, "nonU": 1, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_pert_3_3_5_s1_1", "a": 3, "b": 3, "m": 2, "X": 5, "U": 4, "nonU": 1, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_3_3_6_s1_0", "a": 3, "b": 3, "m": 2, "X": 4, "U": 3, "nonU": 1, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_3_3_6_s1_1", "a": 3, "b": 3, "m": 4, "X": 4, "U": 4, "nonU": 0, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_3_3_6_s1_2", "a": 3, "b": 3, "m": 2, "X": 5, "U": 3, "nonU": 2, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_3_4_6_s1_0", "a": 3, "b": 4, "m": 4, "X": 6, "U": 5, "nonU": 1, "f": 5, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_3_4_6_s1_1", "a": 3, "b": 4, "m": 3, "X": 6, "U": 5, "nonU": 1, "f": 5, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_3_4_6_s1_2", "a": 3, "b": 4, "m": 4, "X": 6, "U": 5, "nonU": 1, "f": 5, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_pert_3_4_6_s1_0", "a": 3, "b": 4, "m": 3, "X": 6, "U": 5, "nonU": 1, "f": 5, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_pert_3_4_6_s1_1", "a": 3, "b": 4, "m": 2, "X": 6, "U": 3, "nonU": 3, "f": 5, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_3_4_7_s1_0", "a": 3, "b": 4, "m": 3, "X": 7, "U": 6, "nonU": 1, "f": 5, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_3_4_7_s1_1", "a": 3, "b": 4, "m": 4, "X": 6, "U": 5, "nonU": 1, "f": 5, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_3_4_7_s1_2", "a": 3, "b": 4, "m": 4, "X": 7, "U": 5, "nonU": 2, "f": 5, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_4_7_s1_0", "a": 4, "b": 4, "m": 7, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_4_7_s1_1", "a": 4, "b": 4, "m": 6, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_4_7_s1_2", "a": 4, "b": 4, "m": 6, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_pert_4_4_7_s1_0", "a": 4, "b": 4, "m": 7, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_pert_4_4_7_s1_1", "a": 4, "b": 4, "m": 6, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_4_8_s1_0", "a": 4, "b": 4, "m": 6, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_4_8_s1_1", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_4_8_s1_2", "a": 4, "b": 4, "m": 5, "X": 8, "U": 5, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_4_9_s1_0", "a": 4, "b": 4, "m": 5, "X": 9, "U": 5, "nonU": 4, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_4_9_s1_1", "a": 4, "b": 4, "m": 4, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_4_9_s1_2", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_5_8_s1_0", "a": 4, "b": 5, "m": 11, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_5_8_s1_1", "a": 4, "b": 5, "m": 8, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_5_8_s1_2", "a": 4, "b": 5, "m": 9, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_pert_4_5_8_s1_0", "a": 4, "b": 5, "m": 10, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_pert_4_5_8_s1_1", "a": 4, "b": 5, "m": 13, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_5_9_s1_0", "a": 4, "b": 5, "m": 8, "X": 9, "U": 7, "nonU": 2, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_5_9_s1_1", "a": 4, "b": 5, "m": 7, "X": 9, "U": 8, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_4_5_9_s1_2", "a": 4, "b": 5, "m": 9, "X": 9, "U": 8, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_5_5_9_s1_0", "a": 5, "b": 5, "m": 16, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 16, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "gen_greedy_5_5_9_s1_1", "a": 5, "b": 5, "m": 15, "X": 9, "U": 7, "nonU": 2, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 15, "X": 9, "U": 7, "nonU": 2, "f": 48}]}
+{"name": "gen_greedy_5_5_9_s1_2", "a": 5, "b": 5, "m": 16, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 16, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "gen_pert_5_5_9_s1_0", "a": 5, "b": 5, "m": 38, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_pert_5_5_9_s1_1", "a": 5, "b": 5, "m": 42, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_greedy_5_5_10_s1_0", "a": 5, "b": 5, "m": 11, "X": 10, "U": 7, "nonU": 3, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "gen_greedy_5_5_10_s1_1", "a": 5, "b": 5, "m": 11, "X": 10, "U": 10, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 11, "X": 10, "U": 10, "nonU": 0, "f": 48}]}
+{"name": "gen_greedy_5_5_10_s1_2", "a": 5, "b": 5, "m": 13, "X": 10, "U": 9, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 13, "X": 10, "U": 9, "nonU": 1, "f": 48}]}
+{"name": "gen_greedy_5_6_10_s1_0", "a": 5, "b": 6, "m": 20, "X": 10, "U": 10, "nonU": 0, "f": 75, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 6, "m": 20, "X": 10, "U": 10, "nonU": 0, "f": 75}]}
+{"name": "gen_greedy_5_6_10_s1_1", "a": 5, "b": 6, "m": 21, "X": 10, "U": 10, "nonU": 0, "f": 75, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 6, "m": 21, "X": 10, "U": 10, "nonU": 0, "f": 75}]}
+{"name": "gen_greedy_5_6_10_s1_2", "a": 5, "b": 6, "m": 21, "X": 10, "U": 8, "nonU": 2, "f": 75, "splitter_free": true, "nodes": 5, "direct": 0, "via_move": 2, "stuck": []}
+{"name": "gen_pert_5_6_10_s1_0", "a": 5, "b": 6, "m": 65, "X": 9, "U": 8, "nonU": 1, "f": 75, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "gen_pert_5_6_10_s1_1", "a": 5, "b": 6, "m": 52, "X": 10, "U": 9, "nonU": 1, "f": 75, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 6, "m": 52, "X": 10, "U": 9, "nonU": 1, "f": 75}]}
+{"name": "b/data/addout_a4_b4.json#0", "a": 4, "b": 4, "m": 10, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/addout_a4_b5.json#0", "a": 4, "b": 5, "m": 18, "X": 8, "U": 6, "nonU": 2, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/addout_a5_b5.json#0", "a": 5, "b": 5, "m": 45, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 45, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "b/data/cyc_a4_b4_N8_m3_L2.json#0", "a": 4, "b": 4, "m": 3, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/cyc_a4_b4_N8_m3_L3.json#0", "a": 4, "b": 4, "m": 3, "X": 7, "U": 5, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/cyc_a4_b4_N9_m4_L2.json#0", "a": 4, "b": 4, "m": 4, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/cyc_a5_b5_N10_m3_L3.json#0", "a": 5, "b": 5, "m": 3, "X": 10, "U": 5, "nonU": 5, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "b/data/cyc_a5_b5_N9_m3_L3.json#0", "a": 5, "b": 5, "m": 3, "X": 9, "U": 5, "nonU": 4, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "b/data/ils_a4_b4_N7_s1.json#0", "a": 4, "b": 4, "m": 8, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/nr_a4_b4_N7_m11.json#0", "a": 4, "b": 4, "m": 11, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/nr_a4_b4_N8_m11.json#0", "a": 4, "b": 4, "m": 11, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/nr_a4_b4_N9_m11.json#0", "a": 4, "b": 4, "m": 11, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/sa_a4_b4_N7_m11_s2.json#0", "a": 4, "b": 4, "m": 11, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tcp_a4_b4_t1.json#0", "a": 4, "b": 4, "m": 10, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tcp_a4_b4_t2.json#0", "a": 4, "b": 4, "m": 11, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tcp_a4_b5_t1.json#0", "a": 4, "b": 5, "m": 18, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tcp_a4_b5_t2.json#0", "a": 4, "b": 5, "m": 17, "X": 8, "U": 6, "nonU": 2, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tcp_a4_b6_t1.json#0", "a": 4, "b": 6, "m": 25, "X": 9, "U": 8, "nonU": 1, "f": 27, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tcp_a4_b7_t1.json#0", "a": 4, "b": 7, "m": 33, "X": 10, "U": 9, "nonU": 1, "f": 35, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tcp_a5_b5_t1.json#0", "a": 5, "b": 5, "m": 45, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 45, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "b/data/tout_a4_b4_N7_t1_m10.json#0", "a": 4, "b": 4, "m": 10, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tout_a4_b4_N7_t2_m11.json#0", "a": 4, "b": 4, "m": 11, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tout_a4_b4_N7_t3_m9.json#0", "a": 4, "b": 4, "m": 9, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tout_a4_b4_N7_t4_m9.json#0", "a": 4, "b": 4, "m": 9, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tout_a4_b4_N7_t5_m10.json#0", "a": 4, "b": 4, "m": 10, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "b/data/tout_a4_b4_N7_t6_m9.json#0", "a": 4, "b": 4, "m": 9, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a5_b5_N10_s32_e15.json#0", "a": 5, "b": 5, "m": 44, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a5_b5_N10_s32_e15.json#1", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a5_b5_N10_s32_e15.json#2", "a": 5, "b": 5, "m": 45, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a5_b5_N10_s32_e15.json#3", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a5_b5_N10_s32_e15.json#4", "a": 5, "b": 5, "m": 45, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a5_b5_N10_s32_e15.json#5", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a5_b5_N10_s32_e15.json#6", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a5_b5_N10_s32_e15.json#7", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a6_b6_N11_s31_e30.json#0", "a": 6, "b": 6, "m": 166, "X": 10, "U": 10, "nonU": 0, "f": 166, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a6_b6_N11_s31_e30.json#1", "a": 6, "b": 6, "m": 165, "X": 10, "U": 10, "nonU": 0, "f": 166, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a6_b6_N11_s31_e30.json#2", "a": 6, "b": 6, "m": 166, "X": 10, "U": 10, "nonU": 0, "f": 166, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a6_b6_N11_s31_e30.json#3", "a": 6, "b": 6, "m": 165, "X": 10, "U": 10, "nonU": 0, "f": 166, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a6_b6_N11_s31_e30.json#4", "a": 6, "b": 6, "m": 165, "X": 10, "U": 10, "nonU": 0, "f": 166, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/greedy_a6_b6_N11_s31_e30.json#5", "a": 6, "b": 6, "m": 164, "X": 10, "U": 10, "nonU": 0, "f": 166, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#0", "a": 4, "b": 4, "m": 5, "X": 9, "U": 7, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#1", "a": 4, "b": 4, "m": 5, "X": 9, "U": 7, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#2", "a": 4, "b": 4, "m": 5, "X": 9, "U": 8, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#3", "a": 4, "b": 4, "m": 5, "X": 9, "U": 8, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#4", "a": 4, "b": 4, "m": 5, "X": 9, "U": 8, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#5", "a": 4, "b": 4, "m": 5, "X": 9, "U": 8, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#6", "a": 4, "b": 4, "m": 5, "X": 9, "U": 8, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#7", "a": 4, "b": 4, "m": 5, "X": 9, "U": 8, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#8", "a": 4, "b": 4, "m": 5, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#9", "a": 4, "b": 4, "m": 5, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#10", "a": 4, "b": 4, "m": 5, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a4_b4_N9_m5.json#11", "a": 4, "b": 4, "m": 5, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#0", "a": 5, "b": 5, "m": 4, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#1", "a": 5, "b": 5, "m": 4, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#2", "a": 5, "b": 5, "m": 4, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#3", "a": 5, "b": 5, "m": 4, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#4", "a": 5, "b": 5, "m": 4, "X": 9, "U": 7, "nonU": 2, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#5", "a": 5, "b": 5, "m": 4, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#6", "a": 5, "b": 5, "m": 4, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#7", "a": 5, "b": 5, "m": 4, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#8", "a": 5, "b": 5, "m": 4, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#9", "a": 5, "b": 5, "m": 4, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#10", "a": 5, "b": 5, "m": 4, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "c/data/mdense_a5_b5_N9_m4.json#11", "a": 5, "b": 5, "m": 4, "X": 9, "U": 7, "nonU": 2, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b4_N8.json#0", "a": 4, "b": 4, "m": 9, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b4_N8.json#1", "a": 4, "b": 4, "m": 9, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b4_N8.json#2", "a": 4, "b": 4, "m": 9, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b4_N8.json#3", "a": 4, "b": 4, "m": 9, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b4_N8.json#4", "a": 4, "b": 4, "m": 8, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b4_N8.json#5", "a": 4, "b": 4, "m": 9, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b4_N8.json#6", "a": 4, "b": 4, "m": 9, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b4_N8.json#7", "a": 4, "b": 4, "m": 9, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b4_N8.json#8", "a": 4, "b": 4, "m": 10, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b4_N8.json#9", "a": 4, "b": 4, "m": 8, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b5_N9.json#0", "a": 4, "b": 5, "m": 11, "X": 8, "U": 6, "nonU": 2, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b5_N9.json#1", "a": 4, "b": 5, "m": 12, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b5_N9.json#2", "a": 4, "b": 5, "m": 11, "X": 9, "U": 7, "nonU": 2, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b5_N9.json#3", "a": 4, "b": 5, "m": 11, "X": 9, "U": 7, "nonU": 2, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b5_N9.json#4", "a": 4, "b": 5, "m": 11, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b5_N9.json#5", "a": 4, "b": 5, "m": 11, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b5_N9.json#6", "a": 4, "b": 5, "m": 11, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b5_N9.json#7", "a": 4, "b": 5, "m": 12, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b5_N9.json#8", "a": 4, "b": 5, "m": 11, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a4_b5_N9.json#9", "a": 4, "b": 5, "m": 12, "X": 9, "U": 8, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/fams_a5_b5_N9.json#0", "a": 5, "b": 5, "m": 23, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 23, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/fams_a5_b5_N9.json#1", "a": 5, "b": 5, "m": 23, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 23, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/fams_a5_b5_N9.json#2", "a": 5, "b": 5, "m": 27, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 27, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/fams_a5_b5_N9.json#3", "a": 5, "b": 5, "m": 23, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 23, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/fams_a5_b5_N9.json#4", "a": 5, "b": 5, "m": 23, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 23, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/fams_a5_b5_N9.json#5", "a": 5, "b": 5, "m": 27, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 27, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/fams_a5_b5_N9.json#6", "a": 5, "b": 5, "m": 26, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 26, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/fams_a5_b5_N9.json#7", "a": 5, "b": 5, "m": 21, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 21, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/fams_a5_b5_N9.json#8", "a": 5, "b": 5, "m": 23, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 23, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/fams_a5_b5_N9.json#9", "a": 5, "b": 5, "m": 25, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 25, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#0", "a": 4, "b": 4, "m": 11, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#1", "a": 4, "b": 4, "m": 8, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#2", "a": 4, "b": 4, "m": 10, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#3", "a": 4, "b": 4, "m": 10, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#4", "a": 4, "b": 4, "m": 9, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#5", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#6", "a": 4, "b": 4, "m": 10, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#7", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#8", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#9", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#10", "a": 4, "b": 4, "m": 10, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#11", "a": 4, "b": 4, "m": 10, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#12", "a": 4, "b": 4, "m": 10, "X": 6, "U": 5, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#13", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#14", "a": 4, "b": 4, "m": 8, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#15", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#16", "a": 4, "b": 4, "m": 9, "X": 6, "U": 5, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#17", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#18", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N7_s23_e8.json#19", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#0", "a": 4, "b": 4, "m": 6, "X": 8, "U": 7, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#1", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#2", "a": 4, "b": 4, "m": 7, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#3", "a": 4, "b": 4, "m": 5, "X": 8, "U": 5, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#4", "a": 4, "b": 4, "m": 6, "X": 8, "U": 7, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#5", "a": 4, "b": 4, "m": 6, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#6", "a": 4, "b": 4, "m": 6, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#7", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#8", "a": 4, "b": 4, "m": 5, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#9", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#10", "a": 4, "b": 4, "m": 7, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#11", "a": 4, "b": 4, "m": 5, "X": 8, "U": 5, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#12", "a": 4, "b": 4, "m": 5, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#13", "a": 4, "b": 4, "m": 7, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#14", "a": 4, "b": 4, "m": 4, "X": 8, "U": 5, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#15", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#16", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#17", "a": 4, "b": 4, "m": 5, "X": 7, "U": 5, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#18", "a": 4, "b": 4, "m": 6, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#19", "a": 4, "b": 4, "m": 5, "X": 8, "U": 7, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#20", "a": 4, "b": 4, "m": 6, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#21", "a": 4, "b": 4, "m": 5, "X": 8, "U": 7, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#22", "a": 4, "b": 4, "m": 6, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#23", "a": 4, "b": 4, "m": 7, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#24", "a": 4, "b": 4, "m": 5, "X": 8, "U": 7, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#25", "a": 4, "b": 4, "m": 6, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#26", "a": 4, "b": 4, "m": 6, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#27", "a": 4, "b": 4, "m": 6, "X": 8, "U": 5, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#28", "a": 4, "b": 4, "m": 5, "X": 8, "U": 7, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s11_e0.json#29", "a": 4, "b": 4, "m": 6, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s1_e0.json#0", "a": 4, "b": 4, "m": 4, "X": 8, "U": 5, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s1_e0.json#1", "a": 4, "b": 4, "m": 6, "X": 8, "U": 7, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s1_e0.json#2", "a": 4, "b": 4, "m": 6, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s1_e0.json#3", "a": 4, "b": 4, "m": 5, "X": 7, "U": 5, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#0", "a": 4, "b": 4, "m": 10, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#1", "a": 4, "b": 4, "m": 7, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#2", "a": 4, "b": 4, "m": 8, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#3", "a": 4, "b": 4, "m": 10, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#4", "a": 4, "b": 4, "m": 8, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#5", "a": 4, "b": 4, "m": 10, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#6", "a": 4, "b": 4, "m": 8, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#7", "a": 4, "b": 4, "m": 11, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#8", "a": 4, "b": 4, "m": 10, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#9", "a": 4, "b": 4, "m": 10, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#10", "a": 4, "b": 4, "m": 7, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#11", "a": 4, "b": 4, "m": 6, "X": 8, "U": 5, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#12", "a": 4, "b": 4, "m": 6, "X": 8, "U": 7, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#13", "a": 4, "b": 4, "m": 8, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#14", "a": 4, "b": 4, "m": 8, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#15", "a": 4, "b": 4, "m": 10, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#16", "a": 4, "b": 4, "m": 7, "X": 7, "U": 7, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#17", "a": 4, "b": 4, "m": 8, "X": 7, "U": 5, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#18", "a": 4, "b": 4, "m": 7, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s24_e10.json#19", "a": 4, "b": 4, "m": 8, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s2_e4.json#0", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s2_e4.json#1", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N8_s2_e4.json#2", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#0", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#1", "a": 4, "b": 4, "m": 4, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#2", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#3", "a": 4, "b": 4, "m": 6, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#4", "a": 4, "b": 4, "m": 5, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#5", "a": 4, "b": 4, "m": 5, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#6", "a": 4, "b": 4, "m": 6, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#7", "a": 4, "b": 4, "m": 4, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#8", "a": 4, "b": 4, "m": 6, "X": 8, "U": 7, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#9", "a": 4, "b": 4, "m": 6, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#10", "a": 4, "b": 4, "m": 5, "X": 8, "U": 7, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#11", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#12", "a": 4, "b": 4, "m": 4, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#13", "a": 4, "b": 4, "m": 6, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#14", "a": 4, "b": 4, "m": 5, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#15", "a": 4, "b": 4, "m": 6, "X": 9, "U": 7, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#16", "a": 4, "b": 4, "m": 5, "X": 9, "U": 7, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#17", "a": 4, "b": 4, "m": 6, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#18", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#19", "a": 4, "b": 4, "m": 6, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#20", "a": 4, "b": 4, "m": 5, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#21", "a": 4, "b": 4, "m": 6, "X": 7, "U": 6, "nonU": 1, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#22", "a": 4, "b": 4, "m": 5, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#23", "a": 4, "b": 4, "m": 5, "X": 8, "U": 6, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#24", "a": 4, "b": 4, "m": 4, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#25", "a": 4, "b": 4, "m": 6, "X": 8, "U": 7, "nonU": 1, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#26", "a": 4, "b": 4, "m": 5, "X": 8, "U": 8, "nonU": 0, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#27", "a": 4, "b": 4, "m": 4, "X": 9, "U": 6, "nonU": 3, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#28", "a": 4, "b": 4, "m": 5, "X": 9, "U": 7, "nonU": 2, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b4_N9_s12_e0.json#29", "a": 4, "b": 4, "m": 4, "X": 9, "U": 7, "nonU": 2, "f": 14, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#0", "a": 4, "b": 5, "m": 7, "X": 8, "U": 6, "nonU": 2, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#1", "a": 4, "b": 5, "m": 8, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#2", "a": 4, "b": 5, "m": 11, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#3", "a": 4, "b": 5, "m": 9, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#4", "a": 4, "b": 5, "m": 9, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#5", "a": 4, "b": 5, "m": 10, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#6", "a": 4, "b": 5, "m": 9, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#7", "a": 4, "b": 5, "m": 7, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#8", "a": 4, "b": 5, "m": 9, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#9", "a": 4, "b": 5, "m": 9, "X": 8, "U": 6, "nonU": 2, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#10", "a": 4, "b": 5, "m": 9, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#11", "a": 4, "b": 5, "m": 10, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#12", "a": 4, "b": 5, "m": 8, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#13", "a": 4, "b": 5, "m": 9, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#14", "a": 4, "b": 5, "m": 9, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#15", "a": 4, "b": 5, "m": 9, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#16", "a": 4, "b": 5, "m": 9, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#17", "a": 4, "b": 5, "m": 8, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#18", "a": 4, "b": 5, "m": 11, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s16_e0.json#19", "a": 4, "b": 5, "m": 10, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#0", "a": 4, "b": 5, "m": 13, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#1", "a": 4, "b": 5, "m": 19, "X": 7, "U": 7, "nonU": 0, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#2", "a": 4, "b": 5, "m": 15, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#3", "a": 4, "b": 5, "m": 16, "X": 7, "U": 6, "nonU": 1, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#4", "a": 4, "b": 5, "m": 16, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#5", "a": 4, "b": 5, "m": 16, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#6", "a": 4, "b": 5, "m": 14, "X": 7, "U": 7, "nonU": 0, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#7", "a": 4, "b": 5, "m": 15, "X": 7, "U": 6, "nonU": 1, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#8", "a": 4, "b": 5, "m": 14, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#9", "a": 4, "b": 5, "m": 18, "X": 7, "U": 7, "nonU": 0, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#10", "a": 4, "b": 5, "m": 12, "X": 8, "U": 8, "nonU": 0, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#11", "a": 4, "b": 5, "m": 16, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#12", "a": 4, "b": 5, "m": 12, "X": 7, "U": 6, "nonU": 1, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#13", "a": 4, "b": 5, "m": 15, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#14", "a": 4, "b": 5, "m": 16, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#15", "a": 4, "b": 5, "m": 15, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#16", "a": 4, "b": 5, "m": 14, "X": 7, "U": 6, "nonU": 1, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#17", "a": 4, "b": 5, "m": 14, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#18", "a": 4, "b": 5, "m": 14, "X": 8, "U": 7, "nonU": 1, "f": 20, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a4_b5_N8_s25_e12.json#19", "a": 4, "b": 5, "m": 16, "X": 7, "U": 7, "nonU": 0, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#0", "a": 5, "b": 5, "m": 14, "X": 10, "U": 9, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 14, "X": 10, "U": 9, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#1", "a": 5, "b": 5, "m": 10, "X": 10, "U": 7, "nonU": 3, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#2", "a": 5, "b": 5, "m": 15, "X": 10, "U": 9, "nonU": 1, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#3", "a": 5, "b": 5, "m": 14, "X": 10, "U": 9, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 14, "X": 10, "U": 9, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#4", "a": 5, "b": 5, "m": 14, "X": 10, "U": 10, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 14, "X": 10, "U": 10, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#5", "a": 5, "b": 5, "m": 12, "X": 10, "U": 8, "nonU": 2, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#6", "a": 5, "b": 5, "m": 15, "X": 10, "U": 9, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 15, "X": 10, "U": 9, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#7", "a": 5, "b": 5, "m": 14, "X": 10, "U": 8, "nonU": 2, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 14, "X": 10, "U": 8, "nonU": 2, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#8", "a": 5, "b": 5, "m": 14, "X": 10, "U": 9, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#9", "a": 5, "b": 5, "m": 14, "X": 10, "U": 9, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 14, "X": 10, "U": 9, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#10", "a": 5, "b": 5, "m": 13, "X": 10, "U": 8, "nonU": 2, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#11", "a": 5, "b": 5, "m": 13, "X": 10, "U": 8, "nonU": 2, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#12", "a": 5, "b": 5, "m": 13, "X": 10, "U": 8, "nonU": 2, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#13", "a": 5, "b": 5, "m": 12, "X": 10, "U": 8, "nonU": 2, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#14", "a": 5, "b": 5, "m": 13, "X": 10, "U": 9, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 13, "X": 10, "U": 9, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#15", "a": 5, "b": 5, "m": 13, "X": 10, "U": 8, "nonU": 2, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 13, "X": 10, "U": 8, "nonU": 2, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#16", "a": 5, "b": 5, "m": 13, "X": 10, "U": 8, "nonU": 2, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#17", "a": 5, "b": 5, "m": 14, "X": 10, "U": 8, "nonU": 2, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 14, "X": 10, "U": 8, "nonU": 2, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#18", "a": 5, "b": 5, "m": 13, "X": 10, "U": 9, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 13, "X": 10, "U": 9, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s14_e0.json#19", "a": 5, "b": 5, "m": 11, "X": 10, "U": 8, "nonU": 2, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#0", "a": 5, "b": 5, "m": 36, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 36, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#1", "a": 5, "b": 5, "m": 29, "X": 10, "U": 10, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 29, "X": 10, "U": 10, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#2", "a": 5, "b": 5, "m": 35, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 35, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#3", "a": 5, "b": 5, "m": 38, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 38, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#4", "a": 5, "b": 5, "m": 43, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 43, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#5", "a": 5, "b": 5, "m": 34, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#6", "a": 5, "b": 5, "m": 43, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 43, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#7", "a": 5, "b": 5, "m": 30, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 30, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#8", "a": 5, "b": 5, "m": 37, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 37, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#9", "a": 5, "b": 5, "m": 45, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#10", "a": 5, "b": 5, "m": 35, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 35, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#11", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#12", "a": 5, "b": 5, "m": 36, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 36, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#13", "a": 5, "b": 5, "m": 36, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N10_s22_e30.json#14", "a": 5, "b": 5, "m": 33, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#0", "a": 5, "b": 5, "m": 16, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 16, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#1", "a": 5, "b": 5, "m": 14, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 14, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#2", "a": 5, "b": 5, "m": 15, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 15, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#3", "a": 5, "b": 5, "m": 13, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 13, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#4", "a": 5, "b": 5, "m": 15, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 15, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#5", "a": 5, "b": 5, "m": 15, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#6", "a": 5, "b": 5, "m": 14, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 14, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#7", "a": 5, "b": 5, "m": 16, "X": 9, "U": 7, "nonU": 2, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#8", "a": 5, "b": 5, "m": 16, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#9", "a": 5, "b": 5, "m": 14, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#10", "a": 5, "b": 5, "m": 13, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#11", "a": 5, "b": 5, "m": 17, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 17, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#12", "a": 5, "b": 5, "m": 18, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#13", "a": 5, "b": 5, "m": 15, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 15, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#14", "a": 5, "b": 5, "m": 16, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 16, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#15", "a": 5, "b": 5, "m": 16, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 3, "direct": 0, "via_move": 1, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#16", "a": 5, "b": 5, "m": 15, "X": 9, "U": 9, "nonU": 0, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 15, "X": 9, "U": 9, "nonU": 0, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#17", "a": 5, "b": 5, "m": 14, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 14, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#18", "a": 5, "b": 5, "m": 17, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 17, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s13_e0.json#19", "a": 5, "b": 5, "m": 16, "X": 9, "U": 7, "nonU": 2, "f": 48, "splitter_free": false, "nodes": 3, "direct": 1, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s15_e8.json#0", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s15_e8.json#1", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s15_e8.json#2", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s15_e8.json#3", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s15_e8.json#4", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s15_e8.json#5", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s15_e8.json#6", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s15_e8.json#7", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s15_e8.json#8", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s15_e8.json#9", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#0", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#1", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#2", "a": 5, "b": 5, "m": 35, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#3", "a": 5, "b": 5, "m": 43, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 43, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#4", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#5", "a": 5, "b": 5, "m": 36, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 36, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#6", "a": 5, "b": 5, "m": 47, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#7", "a": 5, "b": 5, "m": 44, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 44, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#8", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#9", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#10", "a": 5, "b": 5, "m": 35, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 35, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#11", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#12", "a": 5, "b": 5, "m": 40, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#13", "a": 5, "b": 5, "m": 44, "X": 9, "U": 8, "nonU": 1, "f": 48, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 5, "m": 44, "X": 9, "U": 8, "nonU": 1, "f": 48}]}
+{"name": "data/greedy_a5_b5_N9_s21_e25.json#14", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b6_N10_s26_e40.json#0", "a": 5, "b": 6, "m": 69, "X": 10, "U": 9, "nonU": 1, "f": 75, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 6, "m": 69, "X": 10, "U": 9, "nonU": 1, "f": 75}]}
+{"name": "data/greedy_a5_b6_N10_s26_e40.json#1", "a": 5, "b": 6, "m": 67, "X": 9, "U": 9, "nonU": 0, "f": 75, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b6_N10_s26_e40.json#2", "a": 5, "b": 6, "m": 73, "X": 9, "U": 9, "nonU": 0, "f": 75, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b6_N10_s26_e40.json#3", "a": 5, "b": 6, "m": 75, "X": 9, "U": 8, "nonU": 1, "f": 75, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/greedy_a5_b6_N10_s26_e40.json#4", "a": 5, "b": 6, "m": 67, "X": 10, "U": 9, "nonU": 1, "f": 75, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 6, "m": 67, "X": 10, "U": 9, "nonU": 1, "f": 75}]}
+{"name": "data/greedy_a5_b6_N10_s26_e40.json#5", "a": 5, "b": 6, "m": 62, "X": 10, "U": 10, "nonU": 0, "f": 75, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 6, "m": 62, "X": 10, "U": 10, "nonU": 0, "f": 75}]}
+{"name": "data/greedy_a5_b6_N10_s26_e40.json#6", "a": 5, "b": 6, "m": 66, "X": 10, "U": 10, "nonU": 0, "f": 75, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 6, "m": 66, "X": 10, "U": 10, "nonU": 0, "f": 75}]}
+{"name": "data/greedy_a5_b6_N10_s26_e40.json#7", "a": 5, "b": 6, "m": 65, "X": 10, "U": 9, "nonU": 1, "f": 75, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 6, "m": 65, "X": 10, "U": 9, "nonU": 1, "f": 75}]}
+{"name": "data/greedy_a5_b6_N10_s26_e40.json#8", "a": 5, "b": 6, "m": 70, "X": 10, "U": 9, "nonU": 1, "f": 75, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 6, "m": 70, "X": 10, "U": 9, "nonU": 1, "f": 75}]}
+{"name": "data/greedy_a5_b6_N10_s26_e40.json#9", "a": 5, "b": 6, "m": 65, "X": 10, "U": 9, "nonU": 1, "f": 75, "splitter_free": true, "nodes": 1, "direct": 0, "via_move": 0, "stuck": [{"a": 5, "b": 6, "m": 65, "X": 10, "U": 9, "nonU": 1, "f": 75}]}
+{"name": "data/memsat_a3_b3_N6_m4.json#0", "a": 3, "b": 3, "m": 4, "X": 4, "U": 4, "nonU": 0, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/memsat_a4_b4_N7_m14.json#0", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/opt_a3_b3_N4.json#0", "a": 3, "b": 3, "m": 4, "X": 4, "U": 4, "nonU": 0, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/opt_a3_b3_N5.json#0", "a": 3, "b": 3, "m": 4, "X": 4, "U": 4, "nonU": 0, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/opt_a3_b3_N6.json#0", "a": 3, "b": 3, "m": 4, "X": 4, "U": 4, "nonU": 0, "f": 4, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/opt_a3_b4_N5.json#0", "a": 3, "b": 4, "m": 5, "X": 5, "U": 4, "nonU": 1, "f": 5, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/opt_a4_b4_N6.json#0", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/opt_a4_b4_N7.json#0", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/opt_a4_b4_N8.json#0", "a": 4, "b": 4, "m": 14, "X": 6, "U": 6, "nonU": 0, "f": 14, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/opt_a4_b5_N7.json#0", "a": 4, "b": 5, "m": 20, "X": 7, "U": 6, "nonU": 1, "f": 20, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/opt_a4_b6_N8.json#0", "a": 4, "b": 6, "m": 27, "X": 8, "U": 7, "nonU": 1, "f": 27, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/opt_a5_b5_N8.json#0", "a": 5, "b": 5, "m": 48, "X": 8, "U": 8, "nonU": 0, "f": 48, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}
+{"name": "data/opt_a5_b6_N9.json#0", "a": 5, "b": 6, "m": 75, "X": 9, "U": 8, "nonU": 1, "f": 75, "splitter_free": false, "nodes": 1, "direct": 0, "via_move": 0, "stuck": []}

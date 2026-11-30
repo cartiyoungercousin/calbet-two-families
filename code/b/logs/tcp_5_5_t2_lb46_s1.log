@@ -1,0 +1,2 @@
+{"mode": "t2", "jobs": 390}
+{"a": 5, "b": 5, "mode": "t2", "f": 48, "upper_bound_hist": {"2": 303}, "best_found": null, "unfinished": 303, "secs": 224.3}

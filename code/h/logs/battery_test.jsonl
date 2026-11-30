@@ -1,0 +1,6 @@
+{"name": "reduce_np1pm_full.jsonl:np1_5_6.jsonl#3189/core0", "a": 5, "b": 5, "m": 15, "X": 10, "U": 10, "thmO": "whole:O'", "propE": true, "d": 8, "MD2": true, "secs": 0.1}
+{"name": "reduce_np1pm_full.jsonl:np1_5_7.jsonl#3407/core0", "a": 5, "b": 5, "m": 15, "X": 10, "U": 10, "thmO": "whole:O'", "propE": true, "d": 8, "MD2": true, "secs": 0.2}
+{"name": "reduce_np1pm_full.jsonl:np1_5_6.jsonl#4158/core0", "a": 5, "b": 5, "m": 18, "X": 10, "U": 10, "thmO": "whole:O'", "propE": true, "d": 8, "MD2": true, "secs": 0.2}
+{"name": "reduce_np1pm_full.jsonl:np1_5_7.jsonl#4322/core0", "a": 5, "b": 6, "m": 20, "X": 11, "U": 10, "thmO": "whole:O'", "propE": true, "d": 8, "MD2": true, "secs": 0.6}
+{"name": "reduce_np1pm_full.jsonl:np1_5_7.jsonl#454/core0", "a": 5, "b": 6, "m": 22, "X": 11, "U": 10, "thmO": "whole:O'", "propE": true, "d": 8, "MD2": true, "secs": 0.7}
+{"name": "reduce_small.jsonl:stress_near#305/core0", "a": 5, "b": 5, "m": 42, "X": 10, "U": 8, "thmO": "whole:O", "propE": true, "d": 8, "MD2": false, "secs": 30.9}

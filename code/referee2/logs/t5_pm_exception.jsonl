@@ -1,0 +1,2 @@
+{"name": "e/data/pm_no_disjoint_mu.json", "m": 13, "a": 4, "b": 5, "X": 8, "disjoint_mu": false, "n_mu_disjoint": 60, "n_mu_other": 104, "n_good_shared": 24, "own_prop4_solver": true, "own_tri": true, "own_diag": true, "own_d": 6}
+{"summary": {"fams": 1, "notpm": 0, "invalid": 0, "good_disjoint": 0, "none_disjoint": 1, "constr_ok": 0, "constr_fail": 0, "rank_formula_fail": 0, "kernel_fail": 0, "factor_fail": 0, "unbalanced_control_d_gt_n": 0, "unbalanced_tested": 0, "secs": 0}}

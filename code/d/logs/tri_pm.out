@@ -1,0 +1,13 @@
+families 70 certified 58 diagonal 0 end-to-end failures 0
+FAIL {'ok': False, 'tries': 547104, 'sec': 150.01, 'orders': 22796, 'exhausted': False, 'name': 'sample/pm20_5_6.jsonl#0', 'a': 5, 'b': 6, 'm': 36, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 561480, 'sec': 150.0, 'orders': 23395, 'exhausted': False, 'name': 'sample/pm20_5_6.jsonl#8', 'a': 5, 'b': 6, 'm': 34, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 532680, 'sec': 150.0, 'orders': 22195, 'exhausted': False, 'name': 'sample/pm20_5_6.jsonl#15', 'a': 5, 'b': 6, 'm': 37, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 549816, 'sec': 150.01, 'orders': 22909, 'exhausted': False, 'name': 'sample/pm20_5_6.jsonl#17', 'a': 5, 'b': 6, 'm': 34, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 502920, 'sec': 150.01, 'orders': 20955, 'exhausted': False, 'name': 'sample/pm20_5_6.jsonl#18', 'a': 5, 'b': 6, 'm': 40, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 531744, 'sec': 150.0, 'orders': 22156, 'exhausted': False, 'name': 'sample/pm20_5_6.jsonl#19', 'a': 5, 'b': 6, 'm': 36, 'X': 10, 'U': 10}
+FAIL {'ok': False, 'tries': 214020, 'sec': 150.02, 'orders': 7134, 'exhausted': False, 'name': 'sample/pm10_5_8.jsonl#0', 'a': 5, 'b': 8, 'm': 74, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 233460, 'sec': 150.01, 'orders': 7782, 'exhausted': False, 'name': 'sample/pm10_5_8.jsonl#2', 'a': 5, 'b': 8, 'm': 68, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 205620, 'sec': 150.0, 'orders': 6854, 'exhausted': False, 'name': 'sample/pm10_5_8.jsonl#3', 'a': 5, 'b': 8, 'm': 77, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 239760, 'sec': 150.01, 'orders': 7992, 'exhausted': False, 'name': 'sample/pm10_5_8.jsonl#5', 'a': 5, 'b': 8, 'm': 72, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 234120, 'sec': 150.02, 'orders': 7804, 'exhausted': False, 'name': 'sample/pm10_5_8.jsonl#7', 'a': 5, 'b': 8, 'm': 74, 'X': 12, 'U': 12}
+FAIL {'ok': False, 'tries': 257850, 'sec': 150.01, 'orders': 8595, 'exhausted': False, 'name': 'sample/pm10_5_8.jsonl#8', 'a': 5, 'b': 8, 'm': 68, 'X': 12, 'U': 12}

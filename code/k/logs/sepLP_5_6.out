@@ -1,0 +1,11 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+arcs 370080
+round 0 LP 90.0 added 66
+round 1 LP 90.0 added 69
+round 2 LP 90.0 added 73
+round 3 LP 90.0 added 71
+round 4 LP 90.0 added 71
+round 5 LP 90.0 added 73
+round 6 LP 90.0 added 77
+round 7 LP 90.0 added 71

@@ -1,0 +1,13 @@
+k_5_6_s1_0 (5,6) m=69  A=OK B=OK C=OK D=2/512 odd sets nonsingular
+k_5_6_s1_1 (5,6) m=69  A=OK B=OK C=OK D=2/512 odd sets nonsingular
+k_5_6_s1_2 (5,6) m=53  A=OK B=OK C=OK D=56/512 odd sets nonsingular
+k_5_6_s1_3 (5,6) m=59  A=OK B=OK C=OK D=8/512 odd sets nonsingular
+k_5_6_s1_4 (5,6) m=56  A=OK B=OK C=OK D=22/512 odd sets nonsingular
+k_5_6_s1_5 (5,6) m=69  A=OK B=OK C=ZERO(sampled) D=0/512 odd sets nonsingular
+k_5_6_s1_6 (5,6) m=69  A=OK B=OK C=ZERO(sampled) D=8/512 odd sets nonsingular
+k_5_6_s1_7 (5,6) m=60  A=OK B=OK C=ZERO(sampled) D=8/512 odd sets nonsingular
+k_5_6_s1_8 (5,6) m=69  A=OK B=OK C=OK D=0/512 odd sets nonsingular
+k_5_6_s1_9 (5,6) m=69  A=OK B=OK C=OK D=2/512 odd sets nonsingular
+k_5_6_s1_10 (5,6) m=53  A=OK B=OK C=OK D=34/512 odd sets nonsingular
+k_5_6_s1_11 (5,6) m=57  A=OK B=OK C=ZERO(sampled) D=10/512 odd sets nonsingular
+SUMMARY big_5_6.jsonl: pm families 12; nonzero A 12, B 12, C 8, D 10

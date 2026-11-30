@@ -1,0 +1,2 @@
+sat {"fams": 501, "orient": 5450, "cyc_ok": 5450, "lowcoef_ok": 2552, "lowcoef_bad": 0, "ctrl_diff": 2370, "M0_zero": 0, "D1_bad": 0, "D_hyp": 7574, "D_fail": 0, "Dwf_hyp": 1173, "Dwf_not_acyclic": 0, "D0_hyp": 7574, "SS_i_bad": 0, "SS_hyp": 3304, "SS_fail": 0, "fam_some_x": 501, "fam_every_x": 501, "fam_Dwf": 329, "fam_D0": 487, "fam_SS": 487, "fam_Dsingle": 487}
+secs 150

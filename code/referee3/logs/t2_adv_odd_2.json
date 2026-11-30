@@ -1,0 +1,1 @@
+{"set": "adv_odd", "shard": 2, "seen": 3120, "np1UX": 3120, "invalid": 0, "pm": 0, "tested": 3120, "odd": 3120, "even": 0, "noncut_fail": 0, "special_fail": 0, "offx_nonzero": 0, "generic_zero_after_redraw": 0, "factor_fail": 0, "literal": 60, "literal_mism": 0, "control_generic_offdiag": 873, "redraws": 0, "cut_vertices_with_Qsharp": 0, "secs": 23.1, "bad": []}

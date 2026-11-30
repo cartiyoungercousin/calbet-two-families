@@ -1,0 +1,2 @@
+pm {"fams": 1294, "orient": 11124, "cyc_ok": 11124, "lowcoef_ok": 8190, "lowcoef_bad": 0, "ctrl_diff": 5009, "M0_zero": 0, "D1_bad": 0, "D_hyp": 23542, "D_fail": 0, "Dwf_hyp": 13058, "Dwf_not_acyclic": 0, "D0_hyp": 23542, "SS_i_bad": 0, "SS_hyp": 8940, "SS_fail": 0, "fam_some_x": 1294, "fam_every_x": 1294, "fam_Dwf": 1155, "fam_D0": 1286, "fam_SS": 1286, "fam_Dsingle": 1286}
+secs 151

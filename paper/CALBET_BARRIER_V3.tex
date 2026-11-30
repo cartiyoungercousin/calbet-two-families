@@ -1,0 +1,285 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt,topsep=3pt}
+\newcommand{\st}[1]{\textsf{\small[#1]}}
+\newcommand{\F}{\mathbb F}
+\newtheorem*{conj}{Conjecture}
+\newtheorem*{lem}{Lemma}
+\newtheorem*{thm}{Theorem}
+\title{Calbet's two-families conjecture:\\ the remaining blocker, with full context (brief v3)}
+\author{Draft brief for an outside reader}
+\date{27 November 2026}
+\begin{document}
+\maketitle
+
+\noindent\textbf{What this is.} A self-contained account of a long attack on Calbet's conjecture. It covers:
+\begin{itemize}
+\item what is proved and independently refereed;
+\item the one structural obstacle left;
+\item precise statements of the two lemmas that would remove it.
+\end{itemize}
+
+\noindent This brief supersedes v2. Since v2:
+\begin{itemize}
+\item a fifth referee round has passed;
+\item the excess cores are all reduced;
+\item the conjecture we called ``Conjecture K'' has been refuted;
+\item the obstacle is pinned to a single family of statements about one determinant.
+\end{itemize}
+
+\noindent\textbf{Status tags.}
+\begin{itemize}
+\item \st{refereed}: passed an independent adversarial referee with fresh code.
+\item \st{hand}: a hand proof that has not been refereed.
+\item \st{computed}: an exact or finite-field computation; two solvers where stated.
+\item \st{open}.
+\end{itemize}
+
+\noindent\textbf{Bottom line.}
+\begin{itemize}
+\item The conjecture is \emph{not} proved.
+\item The cases $|X|\le n+1$ outside the perfect-matching case are proved, and every stored excess core reduces to refereed results. For excess $\ge2$ in general this is not established.
+\item The saturated case reduces to Conjecture D$'$ (\S4), plus a compression statement for larger ground sets (\S5).
+\item No counterexample is known, across about $2\times10^5$ adversarially generated families.
+\end{itemize}
+
+\section{The problem}
+Let $b\ge a\ge2$ and $n=a+b-2$. A family $(A_i,B_i)_{i\in I}$ of pairs of subsets of a ground set $X$ is \emph{valid} if
+\[
+|A_i|=a,\quad |B_i|=b,\quad T_i:=A_i\cap B_i \text{ has } |T_i|=2,\quad
+A_i\cap B_j\not\subseteq T_k\ \text{ for all } i\ne j \text{ and \emph{all} } k.
+\]
+
+\begin{conj}[Calbet; BCC30 problems \S30.4; Leader-60 list, Problem 3]
+\[
+|I|\le f(a,b)=\sum_{c=2}^{a}2^{c-2}\binom{a+b-2c}{a-c}
+=\sum_{j\ge0}(-1)^j\binom{n}{a-2-2j}.
+\]
+\end{conj}
+
+\noindent\textbf{Remarks.}
+\begin{itemize}
+\item With ``distinct $i,j,k$'' in place of ``all $k$'' the bound is false: a triangle at $a=b=2$ gives $3>1$.
+\item The bound is attained on $|X|=n$.
+\item The case $a=3$ is known.
+\end{itemize}
+
+\noindent\textbf{Notation.}
+\begin{itemize}
+\item $S_i=A_i\setminus T_i$ and $C_i=B_i\setminus T_i$.
+\item $Y_i=A_i\cup B_i$ (so $|Y_i|=n$) and $R_i=X\setminus Y_i$.
+\item $U=\bigcup_k T_k$ is the set of T-points, and $e=|X|-n$ is the excess.
+\item The \emph{T-graph} $\mathcal T$ on $U$ has the pairs $T_k$ as its edges.
+\item An \emph{arc} $(i,j)$ is an ordered pair with $|A_i\cap B_j|=2$; its \emph{label} is $A_i\cap B_j$.
+\end{itemize}
+
+\section{The framework \st{refereed}}
+\begin{itemize}
+\item \textbf{Rank bound (Theorem R, Lemma R).} Work over characteristic~2. For a linear map $\varphi:\F^X\to\F^n$ and a 2-form $F$, the meet matrix
+\[
+M_{ij}=F(\varphi A_i\vee\varphi B_j)
+\]
+has rank at most $f(a,b)$. So if $\det M\not\equiv0$ for some $(\varphi,F)$ (``Lemma N''), then $|I|\le f$.
+\item \textbf{Only the A-sides matter} (Remark W, used in Lemma L11; refereed in round 5). The bound $|I|\le f$ already follows if the vectors $\iota_F\varphi(A_i)\in\Lambda^{a-2}(\F^n)$ are linearly independent for some $(\varphi,F)$. The B-sides enter only through validity.
+\item \textbf{Exact reductions.} Each of the following reduces the conjecture to the bound for irreducible \emph{cores}, using Calbet's recursions for $f$:
+  \begin{itemize}
+  \item splitters, using $f(a,b)=f(a-1,b)+f(a,b-1)$ for $b>a$;
+  \item merging two non-U points that never share a $Y_i$;
+  \item shrink and exchange moves;
+  \item the $MD_k$ decompositions;
+  \item a T-pair in split position (P6), using $f=\binom{n-2}{a-2}+2f(a-1,b-1)$.
+  \end{itemize}
+\item \textbf{Triangular symplectic criterion} (Proposition 4). Suppose there are an order, an alternating form and a lift $\bar\varphi$ such that:
+  \begin{itemize}
+  \item T-pairs are non-orthogonal;
+  \item each $Y_i$ spans;
+  \item the test pairs of backward arcs are orthogonal.
+  \end{itemize}
+  Then $M$ is triangular with a nonzero diagonal.
+\end{itemize}
+
+\section{What is proved}
+\begin{center}\small
+\begin{tabular}{p{0.52\textwidth}p{0.36\textwidth}}
+\toprule
+Case & Result, status\\
+\midrule
+$|X|=n$ & Theorem R \st{refereed}\\
+$a\le4$, any ground set & Theorem 4 \st{refereed}\\
+$|X|=n+1$, $U\ne X$ & Corollary O1 \st{refereed}\\
+$|X|=n+1$, $U=X$, $\mathcal T$ not a perfect matching (all $a+b$ even) & Theorem Q$^\sharp$ \st{refereed}\\
+$|X|=n+1$, perfect matching, some non-T pair labels no arc & \st{refereed}\\
+Excess $e\ge2$, T-merge chain to $e=1$ (Lemma L4) & 72 of 245 cores \st{refereed}\\
+Excess $e\ge2$, push-out chain (Lemmas L8, L9) & 103 of 245 cores \st{refereed}\\
+Excess $e\ge2$, one-sided push-out with free B-sides (Lemma L11) & 245 of 245 stored cores \st{refereed}\\
+\bottomrule
+\end{tabular}\end{center}
+
+\noindent\textbf{What the stored cores are.} They are the irreducible families met in our searches, up to $(6,8)$. They are mostly not saturated, and each already satisfies $m\le f$ by a direct exact evaluation of $\det M$. So the last rows show how far the reductions reach, not new truths.
+
+\noindent\textbf{On saturated families.} By \emph{saturated} we mean that no further item can be added without breaking validity. On saturated families the reductions mostly fail: L11 closes only 8 of 72 saturated test families, and none of the 48 at $(6,6)$. \textbf{This is the blocker.}
+
+\section{Blocker, part 1: $|X|=n+1$ with $\mathcal T$ a perfect matching}
+
+\subsection{Setting}
+\begin{itemize}
+\item $|X|=n+1$ and $U=X$.
+\item $\mathcal T$ is a perfect matching of $X$, so $a+b$ is odd and there are $(n+1)/2$ T-pairs.
+\item Every non-T pair labels an arc.
+\end{itemize}
+Since $a\le4$ is proved, $a\ge5$, so $n\ge9$ and there are at least 5 T-pairs. The smallest open type is $(5,6)$ on 10 points, where $f(5,6)=75$.
+
+\subsection{The reduction to one determinant \st{refereed}}
+\textbf{Lemma V.} Let $v$ have full support, and $G$ be alternating with $Gv=0$. Put $h_{uw}=G_{uw}v_uv_w$. Then:
+\begin{itemize}
+\item $h$ ranges over the cycle space $\mathcal Z=\{h:\sum_wh_{uw}=0\ \forall u\}$ of $K_X$;
+\item $\det M=\prod_i v(r_i)/v(T_i)\cdot\det H(h)$, where $H_{ii}=h(T_i)$, $H_{ij}=h(A_i\cap B_j)$ on arcs, and $H_{ij}=0$ otherwise.
+\end{itemize}
+
+\noindent\textbf{Pair-star degeneration.} Fix a T-pair $P=\{x,x'\}$, put $K=X\setminus P$, and write $\bar w$ for the T-partner of $w$. With parameters $\varepsilon$, $a'_w$ ($w\in K$), $\beta_Q$ ($Q\in\mathcal T\setminus\{P\}$) and $\sigma=\sum_w a'_w$, set:
+\begin{itemize}
+\item $h(x,w)=\varepsilon a'_w$ and $h(x',w)=\beta_{Q(w)}+\varepsilon a'_{\bar w}$;
+\item $h(Q)=\beta_Q+\varepsilon(a'_w+a'_{\bar w})$;
+\item $h(P)=\varepsilon\sigma$.
+\end{itemize}
+
+\noindent\textbf{Classes of items relative to $P$:}
+\begin{itemize}
+\item $\Pi$: $T_i=P$;
+\item $\alpha$: $x\in S_i$ and $x'\in C_i$;
+\item $\beta$: $x\in C_i$ and $x'\in S_i$;
+\item $o$: everything else.
+\end{itemize}
+
+\noindent\textbf{The arcs.} Only arcs whose label meets $P$ survive, and items on cycles lie in $\Pi\cup\alpha\cup\beta$. The arcs between these classes are:
+\begin{itemize}
+\item $x$-labelled: $\Pi\to\beta$, $\alpha\to\Pi$, $\alpha\to\beta$;
+\item $x'$-labelled: $\Pi\to\alpha$, $\beta\to\Pi$, $\beta\to\alpha$.
+\end{itemize}
+Every permutation term has $\varepsilon$-order at least $|\Pi|$, with equality iff it uses no $\beta\to\alpha$ arc (Lemma D2).
+
+\noindent\textbf{The matrix $M_0(x)$.} It lives on $\Pi\cup\alpha\cup\beta$:
+\begin{itemize}
+\item diagonal: $\sigma$ on $\Pi$, and $\beta_{T_i}$ on $\alpha$ and $\beta$;
+\item $x$-arcs labelled $\{x,u\}$: $a'_u$;
+\item $x'$-arcs labelled $\{x',u\}$, excluding $\beta\to\alpha$: $\beta_{Q(u)}$;
+\item all other entries: 0.
+\end{itemize}
+
+\begin{thm}[D$'$, refereed]
+If $\det M_0(x)\not\equiv0$ in $(a',\beta)$ for some orientation $x$ of some T-pair, then Lemma N holds, so $|I|\le f$.
+\end{thm}
+
+\begin{conj}[D$'$]
+Every such family has an orientation $x$ of some T-pair with $\det M_0(x)\not\equiv0$.
+\end{conj}
+
+\subsection{What is known about D$'$}
+\begin{itemize}
+\item \textbf{It holds in all stored families.} In 26{,}915 saturated families, some $x$ works \st{computed}.
+\item \textbf{It can fail at a fixed T-pair} \st{refereed, round 5}. In saturated $(5,8)$ families with $m=117$ and $114$, $\det M_0\equiv0$ at both orientations of one T-pair, while D$'$ holds at the other 10 orientations.
+  \begin{itemize}
+  \item So the sub-case ``$|\Pi_P|=1$ implies some orientation of $P$ works'' (``Conjecture K'') is false at $(5,8)$ and $(6,7)$, though true at $(4,5)$, $(5,6)$ and $(4,7)$.
+  \item Consequently no induction on $|\Pi_P|$ at a fixed $P$ can work.
+  \end{itemize}
+\item \textbf{It can fail at two T-pairs at once} \st{computed, two solvers, two implementations}. At $(6,7)$, 24 of the 446 orbits of $(p_1,p_2)$ configurations fail at all four orientations. Extending them gives saturated families with $m=128$ in which D$'$ fails at 4 of the 12 orientations.
+\item \textbf{It never failed at three T-pairs} \st{computed, evidence only}.
+  \begin{itemize}
+  \item With $|\Pi|=1$ at each failing pair, 27{,}084 exact searches over every failing two-pair orbit at $(6,7)$ were all infeasible, and CaDiCaL agrees on a re-checked sample.
+  \item With arbitrarily many extra $\Pi$ items, a sample of 2{,}400 searches was also infeasible. This covers about 9\% of candidates and one failure mechanism.
+  \item At $(5,8)$ no two T-pairs fail together.
+  \end{itemize}
+\item \textbf{Natural selection rules are refuted.} In a saturated $(5,8)$ family with $m=79$, D$'$ fails at the T-pair with both the most $\Pi$ items and the most split positions.
+\item \textbf{Anatomy of a failure} \st{computed}.
+  \begin{itemize}
+  \item Every failure seen has the Schur complement on $\Pi$ singular, with corank exactly 1.
+  \item Usually one $\Pi$ item has a zero diagonal, from forced ``$1+1$'' cancellations, but not always.
+  \item The $\beta\equiv1$ parity version already fails at $(5,6)$, so a proof must use the $\beta$-ratios.
+  \end{itemize}
+\item \textbf{The only provable necessary condition is too weak} \st{hand}. Failure at both orientations of $P$ forces a directed cycle in every one-label digraph $D_0(x,w_0)$. But families with this property at all 10 orientations still satisfy D$'$, so counting labels cannot prove what follows.
+\end{itemize}
+
+\subsection{The two precise targets}
+\begin{lem}[K-two, \st{open}]
+In every family of this section, $\det M_0(x)\equiv0$ holds at both orientations of at most two T-pairs.
+\end{lem}
+\noindent Since there are at least 5 T-pairs, K-two implies Conjecture D$'$, and hence the whole of part 1.
+
+\begin{conj}[D$''$, two-pair degeneration, \st{open}]
+This is the same construction as D$'$, with two T-pairs $P_0,P_1$ scaled at orders $\varepsilon$ and $\delta$. It asks that the coefficient of $\varepsilon^{|\Pi_{P_0}|}\delta^{|\Pi_{P_1}|}$ in $\det H(h)$ be nonzero for a suitable pair $(P_0,P_1)$.
+\end{conj}
+\noindent It is nonzero in every test, including every family where D$'$ fails \st{computed}. But cross-pair cycles can push the order below $(|\Pi_{P_0}|,|\Pi_{P_1}|)$, so the order count of Lemma D2 does not extend as it stands.
+
+\subsection{Other facts}
+\begin{itemize}
+\item Lemma K1: $m-t_P\le f$ for every T-pair $P$, where $t_P=|\Pi_P|$ \st{refereed}.
+\item Lemma K1$'$: at $(5,6)$, $m\le74+\min_Pt_P$. It rests on the computed $(5,6)$ case of Conjecture K \st{refereed}.
+\item Removing any vertex cover of the $a$-arcs of $D_0(x,w_0)$ leaves at most $f$ items \st{refereed}.
+\item At $(5,6)$ the maximum lies in $[69,79]$, against $f=75$ \st{computed}.
+  \begin{itemize}
+  \item Every 69-family found is a restricted 68-family plus one item.
+  \item CP-SAT reaches the bound 79; symmetry breaking and extra cuts made its bound worse.
+  \end{itemize}
+\end{itemize}
+
+\section{Blocker, part 2: excess $e\ge2$, saturated}
+\begin{itemize}
+\item \textbf{Push-out} (Lemmas L8, L9, \st{refereed}). Deform $\varphi(y)=\sum_k\varepsilon^{k-1}\varphi(t_k)$ along an order of $X-y$. Then every set $S\ni y$ has leading term the pushed set $S^*$.
+  \begin{itemize}
+  \item This is a det-level step from $e$ to $e-1$ for every family.
+  \item It is a bound-level step whenever the pushed family is valid.
+  \end{itemize}
+\item \textbf{Free B-sides} (Lemma L11, \st{refereed}). Only the A-side vectors matter, so it is enough that the pushed A-sets $A_i^*$ admit \emph{some} b-sets $B'_i\subseteq X-y$ making a valid family that satisfies Lemma N.
+\item \textbf{Which items break} \st{refereed}. One shift $y\to t$ gives $|A\cap B|=3$ exactly on items where $y$ and $t$ lie on opposite sides.
+\item \textbf{Isolated-vertex obstruction} (Lemma L0, \st{refereed}). If $u\in K$ has no T-neighbour in $K$ and lies in more T-sets than R-sets, then every fixed base containing $u$ fails. For a perfect matching at $e=2$, only the pair-outs $K=X\setminus P$ survive, and these lead back to part 1.
+\end{itemize}
+
+\begin{conj}[Compression, \st{open}]
+Every saturated valid family with $|X|\ge n+2$ has a point $y$ and an order of $X-y$ whose pushed A-sets (or B-sets) admit a valid completion on $X-y$ satisfying Lemma N.
+\end{conj}
+\noindent With L11 this reduces part 2 to part 1. On saturated test families such a completion was found in only 8 of 72. It may be as strong as the conjecture itself.
+
+\section{Methods that fail}
+\begin{itemize}
+\item \textbf{Earlier rounds:}
+  \begin{itemize}
+  \item uniform term orders;
+  \item fixed order rules;
+  \item cycle pairing;
+  \item identities valid for every base $K$;
+  \item real-field tools;
+  \item compressions and shifting;
+  \item stability-only arguments;
+  \item using the A-sides alone \emph{combinatorially};
+  \item averaging over auxiliary matchings: good ones are 0.2\% at $(6,7)$;
+  \item factoring $M_0$ across the three classes: the diagonal blocks are scalar, so the cross blocks carry everything.
+  \end{itemize}
+\item \textbf{This round:}
+  \begin{itemize}
+  \item per-pair arguments and induction on $|\Pi_P|$, since Conjecture K is false;
+  \item parity-only ($\beta\equiv1$) arguments;
+  \item label-pattern counting for K-two;
+  \item the combination L6+L7 for o-items, which applies to 1 of 12 saturated pair-outs;
+  \item the Lemma~V route for $e=2$, nonzero for 2 of 36 cases at $(6,6)$.
+  \end{itemize}
+\end{itemize}
+
+\section{What we are asking for}
+\begin{enumerate}[label=(\alph*)]
+\item A proof of Lemma K-two, or directly of Conjecture D$'$. Any argument must choose the T-pair globally and use the $\beta$-ratios.
+\item A proof of D$''$, or of any other certificate that is nonzero for every family of part 1.
+\item A proof of the compression conjecture of \S5, or of the bound for saturated families with $|X|\ge n+2$ by any other route.
+\item Or a counterexample. This is a valid family with $|I|>f(a,b)$, which forces $\det M\equiv0$ for every $(\varphi,F)$. The smallest open place to look is $(5,6)$ on 10 points, with a perfect matching T-graph and between 76 and 79 items.
+\end{enumerate}
+\noindent Please separate proofs from heuristics, and check any construction with an independent program. Data and code (families, certificates, solvers) are available on request.
+
+\section*{References}
+\begin{itemize}
+\item M.~Calbet, arXiv:2302.13389; \emph{Electron.\ J.\ Combin.}\ 31(4) (2024) \#P4.68.
+\item Problems from BCC30, arXiv:2409.07216, \S30.4.
+\item Open problems for Imre Leader's 60th birthday, arXiv:2310.18163, Problem~3.
+\item B.~Bollob\'as (1965); P.~Frankl (1982); L.~Lov\'asz (1977).
+\end{itemize}
+\end{document}

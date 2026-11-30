@@ -1,0 +1,26 @@
+Pi orbit reps 4 group 3840
+{"p": [[0, 1, 3, 4, 5], [0, 1, 6, 7, 8, 9, 10, 11]], "n_items": 1638, "empty_terms": 0, "status": "INFEASIBLE", "time": 1.6}
+{"p": [[0, 1, 3, 4, 6], [0, 1, 5, 7, 8, 9, 10, 11]], "n_items": 1656, "empty_terms": 0, "status": "OPTIMAL", "time": 1.2}
+{"p": [[0, 1, 4, 5, 6], [0, 1, 3, 7, 8, 9, 10, 11]], "n_items": 1650, "empty_terms": 0, "status": "INFEASIBLE", "time": 0.7}
+{"p": [[0, 1, 4, 6, 8], [0, 1, 3, 5, 7, 9, 10, 11]], "n_items": 1668, "empty_terms": 0, "status": "INFEASIBLE", "time": 0.6}
+ALL 5 8 cpsat ['INFEASIBLE', 'OPTIMAL', 'INFEASIBLE', 'INFEASIBLE']
+Pi orbit reps 4 group 3840
+{"p": [[0, 1, 3, 4, 5], [0, 1, 6, 7, 8, 9, 10, 11]], "n_items": 1638, "empty_terms": 0, "status": "INFEASIBLE", "time": 0.2}
+{"p": [[0, 1, 3, 4, 6], [0, 1, 5, 7, 8, 9, 10, 11]], "n_items": 1656, "empty_terms": 0, "status": "FEASIBLE", "time": 0.2}
+{"p": [[0, 1, 4, 5, 6], [0, 1, 3, 7, 8, 9, 10, 11]], "n_items": 1650, "empty_terms": 0, "status": "INFEASIBLE", "time": 0.1}
+{"p": [[0, 1, 4, 6, 8], [0, 1, 3, 5, 7, 9, 10, 11]], "n_items": 1668, "empty_terms": 0, "status": "INFEASIBLE", "time": 0.1}
+ALL 5 8 sat ['INFEASIBLE', 'FEASIBLE', 'INFEASIBLE', 'INFEASIBLE']
+Pi orbit reps 5 group 3840
+{"p": [[0, 1, 3, 4, 5, 6], [0, 1, 7, 8, 9, 10, 11]], "n_items": 2764, "empty_terms": 0, "status": "OPTIMAL", "time": 3.1}
+{"p": [[0, 1, 3, 4, 6, 8], [0, 1, 5, 7, 9, 10, 11]], "n_items": 2782, "empty_terms": 0, "status": "OPTIMAL", "time": 2.2}
+{"p": [[0, 1, 4, 5, 6, 7], [0, 1, 3, 8, 9, 10, 11]], "n_items": 2756, "empty_terms": 0, "status": "INFEASIBLE", "time": 2.5}
+{"p": [[0, 1, 4, 5, 6, 8], [0, 1, 3, 7, 9, 10, 11]], "n_items": 2774, "empty_terms": 0, "status": "OPTIMAL", "time": 2.1}
+{"p": [[0, 1, 4, 6, 8, 10], [0, 1, 3, 5, 7, 9, 11]], "n_items": 2792, "empty_terms": 0, "status": "OPTIMAL", "time": 2.2}
+ALL 6 7 cpsat ['OPTIMAL', 'OPTIMAL', 'INFEASIBLE', 'OPTIMAL', 'OPTIMAL']
+Pi orbit reps 5 group 3840
+{"p": [[0, 1, 3, 4, 5, 6], [0, 1, 7, 8, 9, 10, 11]], "n_items": 2764, "empty_terms": 0, "status": "FEASIBLE", "time": 0.5}
+{"p": [[0, 1, 3, 4, 6, 8], [0, 1, 5, 7, 9, 10, 11]], "n_items": 2782, "empty_terms": 0, "status": "FEASIBLE", "time": 0.4}
+{"p": [[0, 1, 4, 5, 6, 7], [0, 1, 3, 8, 9, 10, 11]], "n_items": 2756, "empty_terms": 0, "status": "INFEASIBLE", "time": 0.3}
+{"p": [[0, 1, 4, 5, 6, 8], [0, 1, 3, 7, 9, 10, 11]], "n_items": 2774, "empty_terms": 0, "status": "FEASIBLE", "time": 0.4}
+{"p": [[0, 1, 4, 6, 8, 10], [0, 1, 3, 5, 7, 9, 11]], "n_items": 2792, "empty_terms": 0, "status": "FEASIBLE", "time": 0.4}
+ALL 6 7 sat ['FEASIBLE', 'FEASIBLE', 'INFEASIBLE', 'FEASIBLE', 'FEASIBLE']

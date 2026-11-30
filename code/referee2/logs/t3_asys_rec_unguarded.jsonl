@@ -1,0 +1,404 @@
+{"part": "rec", "name": "data/fams_a4_b4_N8.json#0", "m": 9, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b4_N8.json#1", "m": 9, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b4_N8.json#2", "m": 9, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b4_N8.json#3", "m": 9, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b4_N8.json#4", "m": 8, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b4_N8.json#5", "m": 9, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b4_N8.json#6", "m": 9, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b4_N8.json#7", "m": 9, "cert": "ii"}
+{"part": "rec", "name": "data/fams_a4_b4_N8.json#8", "m": 10, "cert": "ii"}
+{"part": "rec", "name": "data/fams_a4_b4_N8.json#9", "m": 8, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b5_N9.json#0", "m": 11, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b5_N9.json#1", "m": 12, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b5_N9.json#2", "m": 11, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b5_N9.json#3", "m": 11, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b5_N9.json#4", "m": 11, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b5_N9.json#5", "m": 11, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b5_N9.json#6", "m": 11, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b5_N9.json#7", "m": 12, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b5_N9.json#8", "m": 11, "cert": null}
+{"part": "rec", "name": "data/fams_a4_b5_N9.json#9", "m": 12, "cert": null}
+{"part": "rec", "name": "data/fams_a5_b5_N9.json#0", "m": 23, "cert": null}
+{"part": "rec", "name": "data/fams_a5_b5_N9.json#1", "m": 23, "cert": null}
+{"part": "rec", "name": "data/fams_a5_b5_N9.json#2", "m": 27, "cert": null}
+{"part": "rec", "name": "data/fams_a5_b5_N9.json#3", "m": 23, "cert": null}
+{"part": "rec", "name": "data/fams_a5_b5_N9.json#4", "m": 23, "cert": null}
+{"part": "rec", "name": "data/fams_a5_b5_N9.json#5", "m": 27, "cert": null}
+{"part": "rec", "name": "data/fams_a5_b5_N9.json#6", "m": 26, "cert": null}
+{"part": "rec", "name": "data/fams_a5_b5_N9.json#7", "m": 21, "cert": null}
+{"part": "rec", "name": "data/fams_a5_b5_N9.json#8", "m": 23, "cert": null}
+{"part": "rec", "name": "data/fams_a5_b5_N9.json#9", "m": 25, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#0", "m": 11, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#1", "m": 8, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#2", "m": 10, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#3", "m": 10, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#4", "m": 9, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#5", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#6", "m": 10, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#7", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#8", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#9", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#10", "m": 10, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#11", "m": 10, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#12", "m": 10, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#13", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#14", "m": 8, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#15", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#16", "m": 9, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#17", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#18", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N7_s23_e8.json#19", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#0", "m": 6, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#1", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#2", "m": 7, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#3", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#4", "m": 6, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#5", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#6", "m": 6, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N8_s11_e0.json#7", "rule": "i", "N": 3, "sys": [[[0, 4, 6, 7], [0, 4]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N8_s11_e0.json#7", "rule": "iv", "N": 4, "sys": [[[0, 1, 6, 7], [0, 6]], [[0, 4, 6, 7], [0, 4]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#7", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#8", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#9", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#10", "m": 7, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#11", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#12", "m": 5, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#13", "m": 7, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#14", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#15", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#16", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#17", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#18", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#19", "m": 5, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#20", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#21", "m": 5, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#22", "m": 6, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#23", "m": 7, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#24", "m": 5, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#25", "m": 6, "cert": null}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N8_s11_e0.json#26", "rule": "i", "N": 3, "sys": [[[1, 3, 5, 7], [3, 5]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N8_s11_e0.json#26", "rule": "iv", "N": 4, "sys": [[[1, 3, 5, 7], [3, 5]], [[0, 3, 5, 7], [3, 5]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#26", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#27", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#28", "m": 5, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s11_e0.json#29", "m": 6, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s1_e0.json#0", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N8_s1_e0.json#1", "rule": "i", "N": 2, "sys": [[[1, 3, 5], [1, 3]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N8_s1_e0.json#1", "rule": "i", "N": 2, "sys": [[[1, 3, 5, 7], [1, 3]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N8_s1_e0.json#1", "rule": "iv", "N": 3, "sys": [[[1, 3, 5, 7], [1, 3]], [[1, 3, 4, 5], [1, 3]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N8_s1_e0.json#1", "rule": "iv", "N": 4, "sys": [[[1, 2, 4, 5], [4, 5]], [[1, 3, 5, 7], [1, 3]], [[1, 3, 4, 5], [1, 3]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s1_e0.json#1", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s1_e0.json#2", "m": 6, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s1_e0.json#3", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#0", "m": 10, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#1", "m": 7, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#2", "m": 8, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#3", "m": 10, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#4", "m": 8, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#5", "m": 10, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#6", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#7", "m": 11, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#8", "m": 10, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#9", "m": 10, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#10", "m": 7, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#11", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#12", "m": 6, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#13", "m": 8, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#14", "m": 8, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#15", "m": 10, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#16", "m": 7, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#17", "m": 8, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#18", "m": 7, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s24_e10.json#19", "m": 8, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s2_e4.json#0", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s2_e4.json#1", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N8_s2_e4.json#2", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#0", "m": 5, "cert": null}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#1", "rule": "i", "N": 2, "sys": [[[1, 2, 6], [1, 2]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#1", "rule": "iv", "N": 3, "sys": [[[1, 2, 6], [1, 2]], [[2, 6, 8], [2, 6]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#1", "rule": "iv", "N": 4, "sys": [[[1, 2, 6, 7], [1, 2]], [[2, 6, 7, 8], [2, 6]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#1", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#2", "rule": "i", "N": 3, "sys": [[[1, 4, 6, 8], [1, 6]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#2", "rule": "iv", "N": 4, "sys": [[[1, 2, 4, 8], [1, 4]], [[1, 4, 6, 8], [1, 6]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#2", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#3", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#4", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#5", "rule": "i", "N": 3, "sys": [[[5, 6, 7, 8], [6, 8]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#5", "rule": "iv", "N": 4, "sys": [[[2, 3, 6, 7], [3, 6]], [[5, 6, 7, 8], [6, 8]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#5", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#6", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#7", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#8", "m": 6, "cert": null}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#9", "rule": "i", "N": 2, "sys": [[[4, 5, 8], [4, 5]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#9", "rule": "i", "N": 2, "sys": [[[1, 4, 5, 8], [1, 8]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#9", "rule": "iv", "N": 3, "sys": [[[4, 5, 7, 8], [4, 5]], [[1, 4, 5, 8], [1, 8]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#9", "rule": "iv", "N": 4, "sys": [[[4, 5, 7, 8], [4, 5]], [[1, 4, 5, 8], [1, 8]], [[0, 1, 5, 7], [5, 7]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#9", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#10", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#11", "rule": "i", "N": 2, "sys": [[[0, 2, 8], [0, 2]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#11", "rule": "iv", "N": 3, "sys": [[[0, 2, 8], [0, 2]], [[2, 6, 7], [2, 7]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#11", "rule": "i", "N": 3, "sys": [[[0, 6, 7, 8], [0, 7]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#11", "rule": "iv", "N": 4, "sys": [[[0, 2, 3, 8], [0, 2]], [[0, 6, 7, 8], [0, 7]], [[2, 3, 6, 7], [2, 7]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#11", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#12", "m": 4, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#13", "rule": "i", "N": 2, "sys": [[[4, 6, 7], [4, 6]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#13", "rule": "iv", "N": 3, "sys": [[[2, 3, 7], [2, 7]], [[4, 6, 7], [4, 6]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#13", "rule": "iv", "N": 4, "sys": [[[1, 2, 3, 7], [2, 7]], [[1, 4, 6, 7], [4, 6]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#13", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#14", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#15", "rule": "i", "N": 3, "sys": [[[1, 2, 4, 5], [1, 2]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#15", "rule": "iv", "N": 4, "sys": [[[1, 2, 4, 5], [1, 2]], [[0, 1, 3, 4], [3, 4]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#15", "m": 6, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#16", "rule": "i", "N": 3, "sys": [[[4, 5, 6, 8], [6, 8]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#16", "rule": "iv", "N": 4, "sys": [[[4, 5, 6, 8], [6, 8]], [[1, 3, 4, 5], [1, 4]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#16", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#17", "m": 6, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#18", "m": 5, "cert": null}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#19", "rule": "i", "N": 3, "sys": [[[2, 3, 4, 5], [2, 5]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#19", "rule": "iv", "N": 4, "sys": [[[2, 3, 4, 5], [2, 5]], [[0, 3, 5, 8], [3, 8]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#19", "m": 6, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#20", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#21", "m": 6, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#22", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#23", "rule": "i", "N": 3, "sys": [[[1, 3, 6, 8], [1, 3]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#23", "rule": "iv", "N": 4, "sys": [[[0, 3, 5, 8], [5, 8]], [[1, 3, 6, 8], [1, 3]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#23", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#24", "rule": "i", "N": 3, "sys": [[[0, 1, 2, 7], [0, 1]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b4_N9_s12_e0.json#24", "rule": "iv", "N": 4, "sys": [[[2, 4, 6, 8], [2, 8]], [[0, 1, 2, 7], [0, 1]]]}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#24", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#25", "m": 6, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#26", "m": 5, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#27", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#28", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b4_N9_s12_e0.json#29", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#0", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#1", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#2", "m": 11, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#3", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#4", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#5", "m": 10, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#6", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#7", "m": 7, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#8", "m": 9, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#9", "m": 9, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#10", "m": 9, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#11", "m": 10, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#12", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#13", "m": 9, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#14", "m": 9, "cert": null}
+{"part": "node_fail", "name": "data/greedy_a4_b5_N8_s16_e0.json#15", "rule": "i", "N": 3, "sys": [[[2, 4, 6, 7], [2, 7]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b5_N8_s16_e0.json#15", "rule": "iv", "N": 4, "sys": [[[2, 4, 6, 7], [2, 7]], [[1, 4, 6, 7], [4, 7]]]}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#15", "m": 9, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#16", "m": 9, "cert": null}
+{"part": "node_fail", "name": "data/greedy_a4_b5_N8_s16_e0.json#17", "rule": "i", "N": 3, "sys": [[[2, 5, 6, 7], [2, 5]]]}
+{"part": "node_fail", "name": "data/greedy_a4_b5_N8_s16_e0.json#17", "rule": "iv", "N": 4, "sys": [[[2, 5, 6, 7], [2, 5]], [[0, 2, 5, 6], [5, 6]]]}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#17", "m": 8, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#18", "m": 11, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s16_e0.json#19", "m": 10, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#0", "m": 13, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#1", "m": 19, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#2", "m": 15, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#3", "m": 16, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#4", "m": 16, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#5", "m": 16, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#6", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#7", "m": 15, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#8", "m": 14, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#9", "m": 18, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#10", "m": 12, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#11", "m": 16, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#12", "m": 12, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#13", "m": 15, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#14", "m": 16, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#15", "m": 15, "cert": null}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#16", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#17", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#18", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a4_b5_N8_s25_e12.json#19", "m": 16, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#0", "m": 14, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#1", "m": 10, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#2", "m": 15, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#3", "m": 14, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#4", "m": 14, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#5", "m": 12, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#6", "m": 15, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#7", "m": 14, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#8", "m": 14, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#9", "m": 14, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#10", "m": 13, "cert": null}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#11", "rule": "i", "N": 3, "sys": [[[1, 6, 7, 8], [6, 7]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#11", "rule": "iv", "N": 4, "sys": [[[1, 6, 7, 8], [6, 7]], [[1, 5, 7, 9], [1, 9]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#11", "rule": "iv", "N": 5, "sys": [[[1, 3, 6, 7, 8], [6, 7]], [[1, 3, 5, 7, 9], [1, 9]]]}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#11", "m": 13, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#12", "m": 13, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#13", "m": 12, "cert": null}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#14", "rule": "i", "N": 3, "sys": [[[4, 5, 6, 9], [4, 5]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#14", "rule": "iv", "N": 4, "sys": [[[4, 5, 6, 9], [4, 5]], [[5, 6, 7, 8], [5, 6]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#14", "rule": "i", "N": 4, "sys": [[[0, 5, 7, 8, 9], [0, 9]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#14", "rule": "iv", "N": 5, "sys": [[[0, 4, 6, 7, 9], [0, 9]], [[0, 5, 7, 8, 9], [0, 9]]]}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#14", "m": 13, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#15", "rule": "i", "N": 2, "sys": [[[3, 4, 5], [3, 4]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#15", "rule": "iv", "N": 3, "sys": [[[3, 4, 5], [3, 4]], [[1, 5, 6], [1, 5]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#15", "rule": "i", "N": 3, "sys": [[[3, 4, 5, 6], [3, 6]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#15", "rule": "iv", "N": 4, "sys": [[[0, 3, 4, 5], [3, 4]], [[3, 4, 5, 6], [3, 6]], [[0, 1, 5, 6], [1, 5]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#15", "rule": "i", "N": 4, "sys": [[[0, 1, 3, 4, 5], [0, 4]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#15", "rule": "iv", "N": 5, "sys": [[[0, 1, 3, 4, 5], [0, 4]], [[0, 3, 4, 5, 9], [3, 4]], [[3, 4, 5, 6, 9], [3, 6]], [[0, 1, 5, 6, 9], [1, 5]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#15", "rule": "iv", "N": 6, "sys": [[[0, 1, 3, 4, 5], [0, 4]], [[0, 3, 4, 5, 9], [3, 4]], [[1, 2, 3, 4, 5], [3, 4]], [[3, 4, 5, 6, 9], [3, 6]], [[0, 1, 5, 6, 9], [1, 5]]]}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#15", "m": 13, "cert": "iv"}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#16", "rule": "i", "N": 3, "sys": [[[1, 2, 3, 9], [2, 3]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#16", "rule": "iv", "N": 4, "sys": [[[1, 2, 3, 9], [2, 3]], [[1, 3, 7, 8], [1, 3]]]}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#16", "m": 13, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#17", "m": 14, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#18", "m": 13, "cert": null}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#19", "rule": "i", "N": 3, "sys": [[[0, 6, 8, 9], [6, 8]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#19", "rule": "iv", "N": 4, "sys": [[[0, 3, 6, 8], [0, 8]], [[0, 6, 8, 9], [6, 8]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#19", "rule": "i", "N": 4, "sys": [[[0, 1, 3, 8, 9], [0, 1]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N10_s14_e0.json#19", "rule": "iv", "N": 5, "sys": [[[0, 1, 3, 8, 9], [0, 1]], [[0, 2, 3, 6, 8], [0, 8]], [[0, 2, 6, 8, 9], [6, 8]]]}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s14_e0.json#19", "m": 11, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#0", "m": 36, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#1", "m": 29, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#2", "m": 35, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#3", "m": 38, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#4", "m": 43, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#5", "m": 34, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#6", "m": 43, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#7", "m": 30, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#8", "m": 37, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#9", "m": 45, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#10", "m": 35, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#11", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#12", "m": 36, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#13", "m": 36, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N10_s22_e30.json#14", "m": 33, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#0", "m": 16, "cert": null}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N9_s13_e0.json#1", "rule": "i", "N": 3, "sys": [[[1, 2, 5, 8], [2, 5]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N9_s13_e0.json#1", "rule": "iv", "N": 4, "sys": [[[1, 2, 6, 8], [1, 2]], [[1, 2, 5, 8], [2, 5]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N9_s13_e0.json#1", "rule": "i", "N": 4, "sys": [[[1, 2, 5, 6, 8], [2, 8]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N9_s13_e0.json#1", "rule": "iv", "N": 5, "sys": [[[1, 2, 3, 6, 8], [1, 2]], [[1, 2, 3, 5, 8], [2, 5]], [[1, 2, 5, 6, 8], [2, 8]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N9_s13_e0.json#1", "rule": "iv", "N": 6, "sys": [[[0, 1, 2, 5, 8], [2, 8]], [[1, 2, 3, 6, 8], [1, 2]], [[0, 2, 3, 6, 8], [6, 8]], [[0, 1, 2, 5, 6], [5, 6]], [[1, 2, 3, 5, 8], [2, 5]], [[1, 2, 5, 6, 8], [2, 8]]]}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#1", "m": 14, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#2", "m": 15, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#3", "m": 13, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#4", "m": 15, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#5", "m": 15, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#6", "m": 14, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#7", "m": 16, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#8", "m": 16, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#9", "m": 14, "cert": null}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N9_s13_e0.json#10", "rule": "i", "N": 3, "sys": [[[2, 3, 7, 8], [2, 3]]]}
+{"part": "node_fail", "name": "data/greedy_a5_b5_N9_s13_e0.json#10", "rule": "iv", "N": 4, "sys": [[[3, 6, 7, 8], [7, 8]], [[2, 3, 7, 8], [2, 3]]]}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#10", "m": 13, "cert": "iv"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#11", "m": 17, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#12", "m": 18, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#13", "m": 15, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#14", "m": 16, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#15", "m": 16, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#16", "m": 15, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#17", "m": 14, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#18", "m": 17, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s13_e0.json#19", "m": 16, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s15_e8.json#0", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s15_e8.json#1", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s15_e8.json#2", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s15_e8.json#3", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s15_e8.json#4", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s15_e8.json#5", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s15_e8.json#6", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s15_e8.json#7", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s15_e8.json#8", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s15_e8.json#9", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#0", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#1", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#2", "m": 35, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#3", "m": 43, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#4", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#5", "m": 36, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#6", "m": 47, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#7", "m": 44, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#8", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#9", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#10", "m": 35, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#11", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#12", "m": 40, "cert": "ii"}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#13", "m": 44, "cert": null}
+{"part": "rec", "name": "data/greedy_a5_b5_N9_s21_e25.json#14", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "data/memsat_a3_b3_N6_m4.json", "m": 4, "cert": "ii"}
+{"part": "rec", "name": "data/memsat_a4_b4_N7_m14.json", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/opt_a3_b3_N4.json", "m": 4, "cert": "ii"}
+{"part": "rec", "name": "data/opt_a3_b3_N5.json", "m": 4, "cert": "ii"}
+{"part": "rec", "name": "data/opt_a3_b3_N6.json", "m": 4, "cert": "ii"}
+{"part": "rec", "name": "data/opt_a3_b4_N5.json", "m": 5, "cert": "ii"}
+{"part": "rec", "name": "data/opt_a4_b4_N6.json", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/opt_a4_b4_N7.json", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/opt_a4_b4_N8.json", "m": 14, "cert": "ii"}
+{"part": "rec", "name": "data/opt_a4_b5_N7.json", "m": 20, "cert": "ii"}
+{"part": "rec", "name": "data/opt_a4_b6_N8.json", "m": 27, "cert": "ii"}
+{"part": "rec", "name": "data/opt_a5_b5_N8.json", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "b/data/addout_a4_b4.json", "m": 10, "cert": "ii"}
+{"part": "rec", "name": "b/data/addout_a4_b5.json", "m": 18, "cert": "ii"}
+{"part": "rec", "name": "b/data/addout_a5_b5.json", "m": 45, "cert": null}
+{"part": "rec", "name": "b/data/cyc_a4_b4_N8_m3_L2.json", "m": 3, "cert": "iv"}
+{"part": "rec", "name": "b/data/cyc_a4_b4_N8_m3_L3.json", "m": 3, "cert": "iv"}
+{"part": "rec", "name": "b/data/cyc_a4_b4_N9_m4_L2.json", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "b/data/cyc_a5_b5_N10_m3_L3.json", "m": 3, "cert": "iv"}
+{"part": "rec", "name": "b/data/cyc_a5_b5_N9_m3_L3.json", "m": 3, "cert": "ii"}
+{"part": "rec", "name": "b/data/ils_a4_b4_N7_s1.json", "m": 8, "cert": null}
+{"part": "rec", "name": "b/data/nr_a4_b4_N7_m11.json", "m": 11, "cert": null}
+{"part": "rec", "name": "b/data/nr_a4_b4_N8_m11.json", "m": 11, "cert": null}
+{"part": "rec", "name": "b/data/nr_a4_b4_N9_m11.json", "m": 11, "cert": null}
+{"part": "rec", "name": "b/data/sa_a4_b4_N7_m11_s2.json", "m": 11, "cert": null}
+{"part": "rec", "name": "b/data/tcp_a4_b4_t1.json", "m": 10, "cert": "ii"}
+{"part": "rec", "name": "b/data/tcp_a4_b4_t2.json", "m": 11, "cert": null}
+{"part": "rec", "name": "b/data/tcp_a4_b5_t1.json", "m": 18, "cert": "ii"}
+{"part": "rec", "name": "b/data/tcp_a4_b5_t2.json", "m": 17, "cert": "ii"}
+{"part": "rec", "name": "b/data/tcp_a4_b6_t1.json", "m": 25, "cert": "ii"}
+{"part": "rec", "name": "b/data/tcp_a4_b7_t1.json", "m": 33, "cert": "ii"}
+{"part": "rec", "name": "b/data/tcp_a5_b5_t1.json", "m": 45, "cert": "ii"}
+{"part": "rec", "name": "b/data/tout_a4_b4_N7_t1_m10.json", "m": 10, "cert": null}
+{"part": "rec", "name": "b/data/tout_a4_b4_N7_t2_m11.json", "m": 11, "cert": null}
+{"part": "rec", "name": "b/data/tout_a4_b4_N7_t3_m9.json", "m": 9, "cert": null}
+{"part": "rec", "name": "b/data/tout_a4_b4_N7_t4_m9.json", "m": 9, "cert": null}
+{"part": "rec", "name": "b/data/tout_a4_b4_N7_t5_m10.json", "m": 10, "cert": null}
+{"part": "rec", "name": "b/data/tout_a4_b4_N7_t6_m9.json", "m": 9, "cert": null}
+{"part": "rec", "name": "c/data/greedy_a5_b5_N10_s32_e15.json#0", "m": 44, "cert": "ii"}
+{"part": "rec", "name": "c/data/greedy_a5_b5_N10_s32_e15.json#1", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "c/data/greedy_a5_b5_N10_s32_e15.json#2", "m": 45, "cert": "ii"}
+{"part": "rec", "name": "c/data/greedy_a5_b5_N10_s32_e15.json#3", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "c/data/greedy_a5_b5_N10_s32_e15.json#4", "m": 45, "cert": "ii"}
+{"part": "rec", "name": "c/data/greedy_a5_b5_N10_s32_e15.json#5", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "c/data/greedy_a5_b5_N10_s32_e15.json#6", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "c/data/greedy_a5_b5_N10_s32_e15.json#7", "m": 48, "cert": "ii"}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#0", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#1", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#2", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#3", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#4", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#5", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#6", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#7", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#8", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "c/data/mdense_a4_b4_N9_m5.json#9", "rule": "i", "N": 2, "sys": [[[4, 6, 8], [6, 8]]]}
+{"part": "node_fail", "name": "c/data/mdense_a4_b4_N9_m5.json#9", "rule": "iv", "N": 3, "sys": [[[4, 6, 8], [6, 8]], [[3, 5, 6], [5, 6]]]}
+{"part": "node_fail", "name": "c/data/mdense_a4_b4_N9_m5.json#9", "rule": "iv", "N": 4, "sys": [[[1, 4, 6, 8], [6, 8]], [[1, 3, 5, 6], [5, 6]]]}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#9", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "c/data/mdense_a4_b4_N9_m5.json#10", "rule": "i", "N": 2, "sys": [[[4, 6, 8], [6, 8]]]}
+{"part": "node_fail", "name": "c/data/mdense_a4_b4_N9_m5.json#10", "rule": "iv", "N": 3, "sys": [[[4, 6, 8], [6, 8]], [[3, 5, 7], [5, 7]]]}
+{"part": "node_fail", "name": "c/data/mdense_a4_b4_N9_m5.json#10", "rule": "iv", "N": 4, "sys": [[[1, 4, 6, 8], [6, 8]], [[1, 3, 5, 7], [5, 7]]]}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#10", "m": 5, "cert": "iv"}
+{"part": "node_fail", "name": "c/data/mdense_a4_b4_N9_m5.json#11", "rule": "i", "N": 2, "sys": [[[4, 6, 8], [6, 8]]]}
+{"part": "node_fail", "name": "c/data/mdense_a4_b4_N9_m5.json#11", "rule": "iv", "N": 3, "sys": [[[4, 6, 8], [6, 8]], [[3, 5, 7], [5, 7]]]}
+{"part": "node_fail", "name": "c/data/mdense_a4_b4_N9_m5.json#11", "rule": "iv", "N": 4, "sys": [[[1, 4, 6, 8], [6, 8]], [[1, 3, 5, 7], [5, 7]]]}
+{"part": "rec", "name": "c/data/mdense_a4_b4_N9_m5.json#11", "m": 5, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#0", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#1", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#2", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#3", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#4", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#5", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#6", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#7", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#8", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#9", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#10", "m": 4, "cert": "iv"}
+{"part": "rec", "name": "c/data/mdense_a5_b5_N9_m4.json#11", "m": 4, "cert": "iv"}
+{"summary": {"recursion_rec_unguarded": {"fams": 327, "certified": 186, "node_checks": 812, "node_fail": 76, "i_oversize": 0, "top_crank_fail": 0, "by_rule": {"ii": 95, "iv": 91}}, "secs": 1}}

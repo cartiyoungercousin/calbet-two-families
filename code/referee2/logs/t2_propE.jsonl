@@ -1,0 +1,441 @@
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 4, "N": 5}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 6}
+{"status": "none", "mode": "free", "a": 3, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 12}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 13}
+{"status": "none", "mode": "free", "a": 3, "b": 5, "N": 6}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 9}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 12}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 6}
+{"status": "none", "mode": "free", "a": 3, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 12}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 2, "mode": "free", "a": 3, "b": 4, "N": 5}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 2, "bonly": 0, "Zfree": 0, "mode": "free", "a": 3, "b": 3, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 3, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 2, "mode": "free", "a": 3, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 10}
+{"status": "none", "mode": "free", "a": 3, "b": 4, "N": 6}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 10}
+{"status": "none", "mode": "free", "a": 3, "b": 4, "N": 6}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 12}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 3, "mode": "free", "a": 3, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 2, "mode": "free", "a": 3, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 11}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "free", "a": 3, "b": 3, "N": 5}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 2, "bonly": 0, "Zfree": 0, "mode": "free", "a": 3, "b": 3, "N": 7}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 2, "mode": "free", "a": 3, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 9}
+{"status": "none", "mode": "free", "a": 3, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "free", "a": 3, "b": 3, "N": 6}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 12}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 11}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 12}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 4}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 4}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 4, "N": 5}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 6}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 10}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 9}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 3, "b": 3, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 6}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 2, "mode": "free", "a": 3, "b": 3, "N": 5}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 10}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 7}
+{"status": "none", "mode": "free", "a": 3, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 10}
+{"status": "none", "mode": "free", "a": 3, "b": 3, "N": 6}
+{"status": "none", "mode": "free", "a": 3, "b": 4, "N": 6}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 3, "mode": "free", "a": 3, "b": 5, "N": 7}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 13}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 3, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 3, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 4}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 6}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "free", "a": 3, "b": 3, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 3, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 9}
+{"status": "none", "mode": "free", "a": 3, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 4}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 11}
+{"status": "none", "mode": "free", "a": 3, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "free", "a": 3, "b": 3, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 10}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 3, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 6}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 9}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 13}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 5}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "free", "a": 3, "b": 3, "N": 4}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 9}
+{"status": "none", "mode": "free", "a": 3, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 9}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 9}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 6}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 2, "mode": "free", "a": 3, "b": 4, "N": 7}
+{"status": "none", "mode": "free", "a": 3, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 13}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 6}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 10}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 10}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 6}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 13}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "none", "mode": "free", "a": 5, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 8}
+{"status": "none", "mode": "free", "a": 5, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 1, "mode": "free", "a": 3, "b": 3, "N": 4}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 11}
+{"status": "none", "mode": "free", "a": 4, "b": 6, "N": 8}
+{"status": "none", "mode": "free", "a": 4, "b": 5, "N": 9}
+{"status": "none", "mode": "free", "a": 5, "b": 7, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 12, "m": 12, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 15, "m": 15, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 5}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 16, "m": 16, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 15, "m": 15, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 16, "m": 16, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 11, "m": 11, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 16, "m": 16, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 14, "m": 14, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 13}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 5}
+{"status": "cert", "tri": true, "diag": true, "crank": 12, "m": 12, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 11, "m": 11, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 15, "m": 15, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 13}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 10, "m": 10, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 15, "m": 15, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 15, "m": 15, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 13, "m": 13, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 13}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 14, "m": 14, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 15, "m": 15, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 15, "m": 15, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 11, "m": 11, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 16, "m": 16, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 5}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 10, "m": 10, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 13, "m": 13, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 5}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 13, "m": 13, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 11, "m": 11, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 14, "m": 14, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 13, "m": 13, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 13}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 5}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 12, "m": 12, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 17, "m": 17, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 11, "m": 11, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 13, "m": 13, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 13}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 17, "m": 17, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 10, "m": 10, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 15, "m": 15, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 10, "m": 10, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 4}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 15, "m": 15, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 13, "m": 13, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 13}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 4}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 14, "m": 14, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 10, "m": 10, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 10, "m": 10, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 16, "m": 16, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 5}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 14, "m": 14, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 13}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 5}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 13, "m": 13, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 10, "m": 10, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 15, "m": 15, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 8, "m": 8, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 11, "m": 11, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 4}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 14, "m": 14, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 17, "m": 17, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 16, "m": 16, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 5}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 5}
+{"status": "cert", "tri": true, "diag": true, "crank": 10, "m": 10, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 6, "N": 12}
+{"status": "cert", "tri": true, "diag": true, "crank": 18, "m": 18, "d": 10, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 7, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 4, "m": 4, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 5, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 11, "m": 11, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 3, "N": 4}
+{"status": "cert", "tri": true, "diag": true, "crank": 11, "m": 11, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 9, "m": 9, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 5, "b": 5, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 7, "m": 7, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 7}
+{"status": "cert", "tri": true, "diag": true, "crank": 2, "m": 2, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 8}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 3, "m": 3, "d": 4, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 3, "b": 4, "N": 6}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 10}
+{"status": "cert", "tri": true, "diag": true, "crank": 5, "m": 5, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 4, "N": 9}
+{"status": "cert", "tri": true, "diag": true, "crank": 6, "m": 6, "d": 8, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 6, "N": 11}
+{"status": "cert", "tri": true, "diag": true, "crank": 10, "m": 10, "d": 6, "bonly": 0, "Zfree": 0, "mode": "mixed", "a": 4, "b": 5, "N": 7}
+{"summary": {"gc_tests": 300, "gc_bad": 0, "bsharp_tests": 400, "bsharp_bad": 0, "bsharp_second_alt_only": 11, "propE_free": {"cert": 31, "none": 189, "bad": 0, "dsfail": 0, "nonB": 24, "bonly_arcs": 0}, "propE_mixed": {"cert": 220, "none": 0, "bad": 0, "dsfail": 0, "nonB": 0, "bonly_arcs": 0}, "secs": 5}}

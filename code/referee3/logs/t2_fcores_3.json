@@ -1,0 +1,1 @@
+{"set": "fcores", "shard": 3, "seen": 3650, "np1UX": 3616, "invalid": 0, "pm": 912, "tested": 2704, "odd": 1935, "even": 769, "noncut_fail": 0, "special_fail": 0, "offx_nonzero": 0, "generic_zero_after_redraw": 0, "factor_fail": 0, "literal": 60, "literal_mism": 0, "control_generic_offdiag": 1501, "redraws": 0, "cut_vertices_with_Qsharp": 1566, "secs": 12.0, "bad": []}

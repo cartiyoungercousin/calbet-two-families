@@ -1,0 +1,3 @@
+{"file": "gen_cores_run2.jsonl", "line": 26, "result": "Hole1", "steps": [[1, 0]], "tries": 6}
+{"file": "cores_excess.jsonl", "line": 91, "result": "Qsharp", "steps": [[8, 1]], "tries": 1}
+{"file": "cores_excess.jsonl", "line": 75, "result": "stuck_e2", "steps": [], "tries": 6}

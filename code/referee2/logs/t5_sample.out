@@ -1,0 +1,1 @@
+sample {"fams": 284, "notpm": 0, "invalid": 0, "good_disjoint": 284, "none_disjoint": 0, "constr_ok": 283, "constr_fail": 1, "rank_formula_fail": 0, "kernel_fail": 0, "factor_fail": 0, "unbalanced_control_d_gt_n": 30, "unbalanced_tested": 30, "secs": 14}

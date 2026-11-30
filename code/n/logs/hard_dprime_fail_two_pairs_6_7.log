@@ -1,0 +1,3 @@
+K3_6_7_twopair0 (6,7) m=128 f=276 hyper=OK@1 cycle=OK@1
+K3_6_7_twopair1 (6,7) m=128 f=276 hyper=OK@1 cycle=OK@1
+SUMMARY dprime_fail_two_pairs_6_7.jsonl: families 2, perfect-matching n+1 2, hyperplane nonzero 2, full cycle-space nonzero 2, hyperplane-zero 0

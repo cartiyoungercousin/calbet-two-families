@@ -1,0 +1,2 @@
+hard {'families': 3200, 'a_ge5': 1200, 'a_ge5_fully_reduced': 1187} 0.3 s
+   cores (a,b,|X|-n,nonU): {(5, 5, 2, 'nonU=2'): 9, (5, 5, 3, 'nonU=3'): 1, (5, 6, 2, 'nonU=2'): 3}

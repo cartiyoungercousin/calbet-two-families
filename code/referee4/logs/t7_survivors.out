@@ -1,0 +1,35 @@
+sv#0 gen_5_5_10_s102_12 m 38 |U| 8 n 8 regime alpha: True outside [8, 9] outside non-U: True
+  cyclic SCC blocks of D_U: [[19, 20]] claimed [[19, 20]]
+  J items: [19, 20] {19: ('S[8]', 'C[9]'), 20: ('S[9]', 'C[8]')}
+  block [19, 20] hypothesis (i)+(ii) with z=8 Sigma=[0, 2]: True
+    R_19 & K = [2, 3] meets Sigma: True
+    R_20 & K = [0, 1] meets Sigma: True
+    z-arc 19->20 monomial point sets: []
+    special point: block det != 0: True triangular: True diag nonzero: True
+    special point: block det != 0: True triangular: True diag nonzero: True
+    special point: block det != 0: True triangular: True diag nonzero: True
+  generic det N_U != 0: 3 / 3
+sv#1 gen_5_5_10_s300_11 m 36 |U| 8 n 8 regime alpha: True outside [8, 9] outside non-U: True
+  cyclic SCC blocks of D_U: [[20, 21]] claimed [[20, 21]]
+  J items: [18, 19, 20, 21] {18: ('S[9]', 'C[8]'), 19: ('S[8]', 'C[9]'), 20: ('S[9]', 'C[8]'), 21: ('S[8]', 'C[9]')}
+  block [20, 21] hypothesis (i)+(ii) with z=8 Sigma=[2, 4]: True
+    R_20 & K = [4, 5] meets Sigma: True
+    R_21 & K = [2, 3] meets Sigma: True
+    z-arc 21->20 monomial point sets: []
+    special point: block det != 0: True triangular: True diag nonzero: True
+    special point: block det != 0: True triangular: True diag nonzero: True
+    special point: block det != 0: True triangular: True diag nonzero: True
+  generic det N_U != 0: 3 / 3
+sv#2 gen_5_5_10_s300_15 m 36 |U| 8 n 8 regime alpha: True outside [8, 9] outside non-U: True
+  cyclic SCC blocks of D_U: [[19, 20, 21]] claimed [[19, 20, 21]]
+  J items: [19, 20, 21] {19: ('S[9]', 'C[8]'), 20: ('S[8]', 'C[9]'), 21: ('S[9]', 'C[8]')}
+  block [19, 20, 21] hypothesis (i)+(ii) with z=8 Sigma=[1, 6]: True
+    R_19 & K = [6, 7] meets Sigma: True
+    R_20 & K = [1, 5] meets Sigma: True
+    R_21 & K = [6, 7] meets Sigma: True
+    z-arc 20->19 monomial point sets: [[1, 5]]
+    z-arc 20->21 monomial point sets: [[4, 5]]
+    special point: block det != 0: True triangular: True diag nonzero: True
+    special point: block det != 0: True triangular: True diag nonzero: True
+    special point: block det != 0: True triangular: True diag nonzero: True
+  generic det N_U != 0: 3 / 3

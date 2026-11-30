@@ -1,0 +1,2 @@
+newsat {"fams": 318, "orient": 3568, "cyc_ok": 3568, "lowcoef_ok": 1400, "lowcoef_bad": 0, "ctrl_diff": 1312, "M0_zero": 0, "D1_bad": 0, "D_hyp": 6041, "D_fail": 0, "Dwf_hyp": 850, "Dwf_not_acyclic": 0, "D0_hyp": 6041, "SS_i_bad": 0, "SS_hyp": 2385, "SS_fail": 0, "fam_some_x": 318, "fam_every_x": 318, "fam_Dwf": 213, "fam_D0": 315, "fam_SS": 315, "fam_Dsingle": 315}
+secs 150

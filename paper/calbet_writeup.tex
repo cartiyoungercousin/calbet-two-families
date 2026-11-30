@@ -1,0 +1,304 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parskip}{3pt}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem*{conjecture*}{Conjecture}
+\newtheorem*{theoremR}{Theorem R}
+\newtheorem*{lemmaR}{Lemma R}
+
+\newcommand{\T}{\mathcal{T}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\GF}{\mathrm{GF}(2)}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\Qs}{Q^{\sharp}}
+\newcommand{\full}{\texttt{calbet\_full\_notes.pdf}}
+
+\title{On Calbet's two-families conjecture:\\ partial results, reductions, and the remaining obstacle}
+\author{Aarush Srivastava\thanks{Informal, unrefereed notes, not a formal paper. They were written with substantial AI assistance: AI agents (Claude) did much of the exploration and the computations, and separate AI passes re-checked the proofs. No human referee has checked these results.}}
+\date{Informal notes, November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This is the short version. The conjecture is still open and is not proved here. These notes state it, list what was
+proved, explain the one algebraic idea behind all the proofs with one worked example, and state the two problems that
+would finish it. Complete proofs are in the full version, \full{}, which is cited below by theorem number.
+Working notes are in \texttt{notes/} and the code in \texttt{code/}.
+\end{abstract}
+
+\section{The conjecture}
+
+Fix integers $b\ge a\ge2$ and put $n=a+b-2$ and
+\[
+  f(a,b)=\sum_{c=2}^{a}2^{c-2}\binom{a+b-2c}{a-c}.
+\]
+For example $f(3,b)=b+1$, $f(4,b)=\tfrac12(b^2+3b)$, $f(5,5)=48$ and $f(5,6)=75$.
+
+\begin{conjecture}[Calbet]\label{conj:main}
+Let $(A_i,B_i)_{i\in I}$ be pairs of finite sets such that
+\begin{itemize}
+\item[(H1)] $|A_i|=a$, $|B_i|=b$ and $T_i:=A_i\cap B_i$ has exactly two elements, for every $i$;
+\item[(H2)] $A_i\cap B_j\not\subseteq T_k$ for all $i,j,k\in I$ with $i\ne j$.
+\end{itemize}
+Then $|I|\le f(a,b)$.
+\end{conjecture}
+
+A family satisfying (H1) and (H2) is called \emph{valid}. The index $k$ in (H2) ranges over all of $I$, including
+$k=i$ and $k=j$, and this matters. If $k$ were only required to differ from $i$ and $j$, the bound would fail already for
+$a=b=2$, where $f(2,2)=1$: take $A_i=B_i$ to run over the three edges $\{0,1\}$, $\{1,2\}$, $\{0,2\}$ of a triangle. For
+distinct $i,j,k$ the set $A_i\cap B_j$ is the vertex shared by edges $i$ and $j$, which is not in edge $k$, so the weak
+condition holds with three pairs. The family is not valid, because $A_i\cap B_j\subseteq T_i$ (take $k=i$).
+
+The bound is tight. Calbet gave a valid family of size exactly $f(a,b)$ in which every set lies in an $n$-element ground set
+(Proposition~2.5 of the full notes). Taking $k=i$ in (H2) shows that $(A_i\setminus T_i,B_i)$ is a Bollob\'as system
+of type $(a-2,b)$, so $|I|\le\binom{a+b-2}{a-2}$; this equals $f(a,b)$ for $a=2,3$, so those cases are easy.
+
+\paragraph{Why it is interesting.} Bollob\'as's two-families theorem (1965) says that if $A_i\cap B_i=\emptyset$ and
+$A_i\cap B_j\ne\emptyset$ for $i\ne j$, then there are at most $\binom{a+b}{a}$ pairs, and it is one of the basic tools of
+extremal set theory. Calbet's conjecture asks what happens when every $A_i\cap B_i$ has size $2$. He came to it from a
+saturation problem for $K_r$-free graphs (A.~Calbet, arXiv:2302.13389, \emph{Electron.\ J.\ Combin.}\ 31(4), 2024), and
+it appears as Problem~3 in the open problems for Imre Leader's 60th birthday (arXiv:2310.18163) and in Problems from BCC30
+(arXiv:2409.07216, \S30.4).
+
+\paragraph{Notation.} $T_i=A_i\cap B_i$, $S_i=A_i\setminus T_i$, $C_i=B_i\setminus T_i$, $Y_i=A_i\cup B_i$ (so $|Y_i|=n$).
+The ground set is $X=\bigcup_iY_i$, so $|X|\ge n$. The \emph{$T$-pairs} are the distinct sets $T_k$; $U$ is their union,
+and the $T$-graph $\T$ is the graph on $U$ whose edges are the $T$-pairs.
+The family is \emph{restricted} if $|X|=n$.
+
+\section{What is proved}
+
+Table~\ref{tab:results} lists the results. ``Checked'' means that separate AI referee passes re-derived the statement and
+proof by hand and tested it with independently written code that shares nothing with the scripts that found it; where a
+referee asked for a correction, the full notes state the corrected version. No human referee has checked any of it. The
+names follow the repository README, and the numbers are those of the full notes.
+
+\begin{table}[ht]
+\centering\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.68\textwidth}@{}}
+\toprule
+Result (full notes) & Statement and status\\
+\midrule
+Lemma R, Theorem R (3.2, 3.4) & The bound holds when all sets lie in a ground set of size $n$. Calbet states this case; I know of no published proof. Checked.\\
+Theorem 4 (4.1) & The bound holds for $a\le4$, on every ground set. Checked; uses the equality case of Bollob\'as's theorem; bound level only.\\
+Theorems U, U$^*$, C1, O$'$, O3; Corollary O1 (5.1--5.9) & Structural sufficient conditions. Corollary O1: on a ground set of size $n+1$ the bound holds unless every point lies in some $T_k$. Checked.\\
+Theorem $\Qs$ (7.4), Corollary 7.5 & Ground set of size $n+1$ where the $T$-pairs cover every point but do not form a perfect matching. With the above, every case with $|X|\le n+1$ and $a+b$ even is settled. Checked.\\
+Reductions (\S6) & Merge, splitter, shrink/exchange (SD, XS), $MD_k$, and P6 (a split $T$-pair, Theorem 6.7) reduce the conjecture to irreducible cores. Checked; the bound-level steps assume the conjecture for smaller $a+b$.\\
+Proposition 4 (5.11) & A triangular symplectic certificate, from an outside note; re-derived and checked.\\
+Lemma V, Theorem D$'$ (7.10, 7.14) & Perfect-matching case on $n+1$ points: the bound follows if one determinant $\det M_0(x)$ is not identically zero at one orientation. Checked.\\
+J1, J3--J5; L0--L4, L6, L8, L9, L11 (\S8) & Ground sets of size $n+2$ or more. A push-out lowers the excess by one at the determinant level; by L11 only the $A$-sides matter. Every stored core reduces to checked endpoints. Checked.\\
+K1, K1$'$, K3 (7.19, 7.25, 7.22) & Bounds and certificates in the perfect-matching case. K1$'$ is computer-assisted and covers $(5,6)$ only. Checked.\\
+Theorem 10.3(d) & Conjecture D$'$ plus the $A$-side compression conjecture imply the full conjecture. \emph{Not refereed.}\\
+\bottomrule
+\end{tabular}
+\caption{Results. Section~9 of the full notes has further lemmas proved by hand only (K2, K4, Proposition~S).}
+\label{tab:results}
+\end{table}
+
+\section{The algebraic idea}
+
+The positive results above rest on one device. Over a field of characteristic $2$, attach to each item a vector built
+from its $A$-side, in a space whose dimension is at most $f(a,b)$. If the vectors can be shown to be linearly
+independent, the family has at most $f(a,b)$ items. Independence is shown by pairing the vectors against vectors built
+from the $B$-sides and proving that the resulting square ``meet'' matrix has a determinant that is not identically zero
+as a polynomial in the free parameters. The work in the full notes consists mostly of finding specialisations of the
+parameters at which this determinant is visibly non-zero, for example because the matrix becomes triangular.
+
+\subsection{The rank bound}
+
+Let $\F$ be a field of characteristic $2$ and
+\[
+  R=\F[x_1,\dots,x_n]/(x_1^2,\dots,x_n^2).
+\]
+The degree-$j$ part $R^{(j)}$ has basis $x^S=\prod_{r\in S}x_r$ for $j$-subsets $S\subseteq[n]$. In characteristic $2$ this
+commutative algebra is the exterior algebra of $\F^n$, since signs disappear. For $\omega\in R^{(2)}$ let
+$D^{(j)}_\omega:R^{(j)}\to R^{(j+2)}$ be multiplication by $\omega$ and $r_j(\omega)$ its rank. Every
+$\omega\in R^{(2)}$ satisfies $\omega^2=0$: each square $(x_rx_s)^2$ vanishes, and each cross term occurs twice.
+Put $g(n,d)=\sum_{j\ge0}(-1)^j\binom{n}{d-2j}$. Then $f(a,b)=g(n,a-2)$ and
+$\binom{n}{d}-g(n,d)=g(n,d-2)$ (Lemma~2.3 of the full notes).
+
+\begin{lemmaR}[Lemma 3.2]
+If $n\ge2d-2$, then $r_d(\omega)\le g(n,d)$ for every $\omega\in R^{(2)}$.
+\end{lemmaR}
+
+\begin{proof}
+For $d\le1$, $g(n,d)=\dim R^{(d)}$; assume $d\ge2$. Let $\omega_{\rm gen}=\sum_{r<s}t_{rs}x_rx_s$ with independent
+indeterminates $t_{rs}$. Every $\omega$ is a specialisation of $\omega_{\rm gen}$, so ranks can only drop:
+$r_j(\omega)\le r_j(\omega_{\rm gen})$. Since $\omega_{\rm gen}^2=0$, the image of $D^{(d-2)}_{\omega_{\rm gen}}$ lies in
+the kernel of $D^{(d)}_{\omega_{\rm gen}}$, so $r_d(\omega_{\rm gen})+r_{d-2}(\omega_{\rm gen})\le\binom nd$. It remains to
+show $r_{d-2}(\omega_{\rm gen})\ge g(n,d-2)$. Calbet's extremal family of type $(d,\,n-d+2)$ is a valid restricted family on
+$[n]$ of size $g(n,d-2)$ (this is where $n\ge2d-2$ is used), and Lemma~\ref{lem:id} below, applied to it, gives a
+specialisation $q$ of $\omega_{\rm gen}$ with $r_{d-2}(q)\ge g(n,d-2)$. Hence
+$r_d(\omega_{\rm gen})\le\binom nd-g(n,d-2)=g(n,d)$.
+\end{proof}
+
+Characteristic $2$ is essential: in characteristic $10007$ the analogous map has rank $15>14=g(6,2)$ for generic
+$\omega$ (Remark~3.3 of the full notes).
+
+\subsection{The worked case: ground sets of size \texorpdfstring{$n$}{n}}
+
+\begin{lemma}[Lemma 3.1]\label{lem:id}
+Let the family be valid and restricted, with $X=[n]$, and let $q=\sum_{P}x^P$, the sum over the $T$-pairs $P$, over
+$\GF$. Then the submatrix of $D^{(a-2)}_q$ with rows $x^{A_i}$ and columns $x^{S_j}$ ($i,j\in I$) is the identity matrix.
+\end{lemma}
+
+\begin{proof}
+Since $x^Px^S=x^{P\cup S}$ if $P\cap S=\emptyset$ and $0$ otherwise, the coefficient of $x^A$ in $q\,x^S$ is the number of
+$T$-pairs $P$ with $P\sqcup S=A$, which is $1$ if $S\subseteq A$ and $A\setminus S$ is a $T$-pair, and $0$ otherwise.
+On the diagonal, $A_i\setminus S_i=T_i$, so the entry is $1$. Off the diagonal, the family is restricted, so
+$B_j=X\setminus S_j$; if $S_j\subseteq A_i$ then $A_i\setminus S_j=A_i\cap B_j$, which is not a $T$-pair by (H2). So the
+off-diagonal entries are $0$. (Distinct items therefore have distinct $A_i$ and distinct $S_j$, since a repeated row
+or column index would put a diagonal entry off the diagonal.)
+\end{proof}
+
+\begin{theoremR}[Theorem 3.4]
+A valid family with all sets in a ground set of size $n$ has at most $f(a,b)$ members.
+\end{theoremR}
+
+\begin{proof}
+With $d=a-2$, Lemma~\ref{lem:id} and Lemma~R give $|I|\le r_d(q)\le g(n,d)=f(a,b)$; the hypothesis $n\ge2d-2$ holds
+because $n-2d+2=b-a+4>0$.
+\end{proof}
+
+This does not use Calbet's unpublished argument, and it is sharp by his example.
+For comparison, the case $a=4$ (Theorem~4) on an arbitrary ground set is a short argument on top of this: $(S_i,B_i)$ is a
+Bollob\'as system of type $(2,b)$, so $|I|\le\binom{b+2}{2}=f(4,b)+1$, and in the equality case Bollob\'as's
+characterisation puts every set inside one set of size $b+2=n$, where Theorem~R gives a contradiction.
+
+\subsection{The general form}
+
+For larger ground sets the same bound is used through a meet matrix. Take $V=\F^n$ over an infinite field of
+characteristic $2$, a map $\varphi:X\to V$, and an alternating form $F$ on $V$. Contraction with $F$ is the linear map
+$\iota_F:\Lambda^aV\to\Lambda^{a-2}V$, $\iota_F(v_1\wedge\dots\wedge v_a)=\sum_{r<s}F(v_r,v_s)\bigwedge_{t\ne r,s}v_t$, and
+its rank is at most $f(a,b)$ by Lemma~R (Lemma~3.6 of the full notes). Put
+\[
+  c_i=\iota_F\varphi(A_i)\in\Lambda^{a-2}V,\qquad M_{ij}=c_i\wedge\varphi(B_j)\in\Lambda^nV\cong\F .
+\]
+If the $c_i$ are independent for some choice of $(\varphi,F)$, then $|I|\le f(a,b)$; this needs only the $A$-sides
+(Lemma~3.7). If $\det M$ is not the zero polynomial in the coordinates of $\varphi$ and $F$, the $c_i$ are independent
+(Corollary~3.9). Validity enters through the shape of $M$: the term of $M_{ij}$ coming from a pair $Q\subseteq A_i$ vanishes
+unless $A_i\cap B_j\subseteq Q$, so $M_{ij}=0$ when $|A_i\cap B_j|\ge3$, and by (H2) no surviving off-diagonal term has $Q$
+equal to a $T$-pair (Lemma~3.11). Lemma~\ref{lem:id} is this matrix for $\varphi$ the coordinate embedding and $F$ the
+form dual to $q$, where it is the identity.
+
+Most criteria in the full notes are proved by choosing $F$ supported near the $T$-pairs, so that most off-diagonal
+entries vanish and the rest form an acyclic pattern, which makes $M$ triangular with non-zero diagonal. Theorem~U
+(5.1), for instance, takes $F$ from a generic Tutte-type matrix of the $T$-graph. It applies when $U\subseteq Y_i$ for
+every $i$ and makes $M$ diagonal. The statement ``$\det M\not\equiv0$ for every valid family'' is called Lemma~N in the
+notes (Conjecture~3.12). It would imply the conjecture, but the converse is not known: a family with $\det M\equiv0$ would
+not be a counterexample.
+
+\section{The reductions}
+
+Section~6 of the full notes gives exact reductions. Two points that lie outside every $T$-pair and never occur in a
+common $Y_i$ can be merged. A \emph{splitter}, a point outside every $T$-pair that lies in every $Y_i$, splits the family
+into valid families of types $(a-1,b)$ and $(a,b-1)$, and Pascal-type identities for $f$ bring the sum of the two bounds back to at
+most $f(a,b)$. Shrinking, exchange and multi-part decompositions ($MD_k$) generalise this, and Theorem~P6 handles a $T$-pair
+$P$ such that every item either has $T_i=P$ or contains one point of $P$ in $S_i$ and the other in $C_i$. At the bound
+level these steps are conditional on the conjecture for smaller $a+b$ (P6 is unconditional for $a\le5$). Together with
+the base cases they reduce the conjecture to \emph{cores}, families that admit none of the moves (Theorem~6.9). The
+reductions remove almost nothing in the hard cases, though: cores are closed upwards on a fixed ground set
+(Lemma~6.10), and only $3$ of $10\,829$ stored non-perfect-matching cores and none of $3\,653$ perfect-matching cores have
+a split $T$-pair.
+
+On ground sets of size $n+1$ the remaining case after Corollary~O1 and Theorems $\Qs$ and $\Qs{}^{+}$ is the
+\emph{Hole-1 family} (Definition~7.8): a valid family with $|X|=n+1$, $U=X$, the $T$-graph a perfect matching of $X$, and
+every pair of points that is not a $T$-pair equal to $A_i\cap B_j$ for some $i\ne j$. A perfect matching of $n+1$ points
+needs $n+1$ even, so this happens only when $a+b$ is odd. Lemma~V rewrites $\det M$ for these families in terms of the
+cycle space of the complete graph on $X$, and a one-parameter degeneration at one $T$-pair isolates the matrix $M_0(x)$
+defined below (Theorem~D$'$). For $|X|\ge n+2$, push-outs (Lemma~L9) move a point onto the rest of the ground set and
+lower the excess by one at the determinant level, and Lemma~L11 shows that a chain of such steps that all act on the
+$A$-sides carries independence of the $c$-vectors back to the original family.
+
+\section{The two open problems}
+
+Theorem~10.3 of the full notes reduces the conjecture to two statements, both about saturated families.
+
+\paragraph{Problem 1: Conjecture D$'$.} Let $\mathcal F$ be a Hole-1 family, $P=\{x,x'\}$ a $T$-pair with an orientation,
+$K=X\setminus P$, and for $u\in K$ let $Q(u)$ be the $T$-pair containing $u$. Split the items that meet $P$ into
+$\Pi=\{i:T_i=P\}$, $\alpha=\{i:x\in S_i,\ x'\in C_i\}$ and $\beta=\{i:x\in C_i,\ x'\in S_i\}$. Take indeterminates
+$\mu_w$ ($w\in K$) and $\lambda_Q$ ($Q$ a $T$-pair other than $P$), and put $s=\sum_w\mu_w$. The matrix $M_0(x)$ has rows
+and columns indexed by $\Pi\cup\alpha\cup\beta$; its diagonal entries are $s$ on $\Pi$ and $\lambda_{T_i}$ on
+$\alpha\cup\beta$; for $i\ne j$ with $A_i\cap B_j=\{x,u\}$ the entry is $\mu_u$; for $i\ne j$ with $A_i\cap B_j=\{x',u\}$
+the entry is $\lambda_{Q(u)}$, except that it is $0$ when $i\in\beta$ and $j\in\alpha$; all other entries are $0$. The
+determinant is taken over $\GF$ as a polynomial in $\mu$ and $\lambda$.
+
+\begin{conjecture*}[Conjecture D$'$, 10.1]
+Every Hole-1 family has an orientation $(x,x')$ of some $T$-pair with $\det M_0(x)\not\equiv0$.
+\end{conjecture*}
+
+By Theorem~D$'$ this would give the bound for every Hole-1 family, and so, by Theorem~10.3(c), the conjecture on
+every ground set with at most $n+1$ points. The determinant can vanish at both orientations of one $T$-pair (Hole-1
+families at $(5,8)$ built from counterexamples to Conjecture~K), and at $(6,7)$ at two $T$-pairs at once. It never
+failed at three in the exact searches, which are evidence only. Every structural shortcut tried was refuted, including
+Conjecture~K, Conjecture~T, and simple rules for choosing the $T$-pair (\S10.3 of the full notes).
+
+\paragraph{Problem 2: $A$-side compression.} For a point $y$ and an order $t_1,t_2,\dots$ of $X\setminus y$, the pushed
+set $A_i^*$ replaces $y$, if $y\in A_i$, by the first $t_k$ not in $A_i$.
+
+\begin{conjecture*}[compression conjecture, 10.2]
+Every maximal valid family with $|X|\ge n+2$ has a point $y$, an order of $X\setminus y$, and $b$-sets
+$B'_i\subseteq X\setminus y$ such that $\{(A_i^*,B'_i)\}$ is a valid family with $|I|$ distinct items.
+\end{conjecture*}
+
+With Lemma~L11 this lowers the excess by one, so by induction Conjectures D$'$ and compression together give
+independence of the $c$-vectors for every valid family, and hence the conjecture (Theorem~10.3(d)). That induction was
+written for the full notes and has not been refereed; its only non-trivial step is Lemma~L11, which has. The evidence for
+the compression conjecture is weak. The excess-reducing chains close all $245$ stored excess cores at the level of the
+$c$-vectors (each of these cores already satisfies the bound by direct evaluation), but on maximal adversarial families a valid completion was found in only $8$ of $72$ cases, and in
+none of $48$ at $(6,6)$. It may be as hard as the conjecture itself (Remark~10.4).
+
+\paragraph{The smallest open case.} Since $a\le4$ is settled and Hole-1 families need $a+b$ odd, the smallest open type
+for ground sets of at most $n+1$ points is $(5,6)$ on $10$ points. There the maximum size of a Hole-1 family is between
+$69$ and $79$ (solver bounds), against $f(5,6)=75$, and Lemma~K1$'$ gives $|I|\le74+\min_Pt_P$, where $t_P$ is the number of
+items with $T_i=P$. Every family of size $69$ found consists of $68$ items with a common missing point $z$ plus one item
+whose $T$-pair contains $z$.
+
+\section{Conjecture N and the computational evidence}
+
+A last round of work, done after the full notes were written and recorded in \texttt{notes/CALBET\_N.md}, tested a
+certificate from an outside note. In the perfect-matching case on $n+1$ points it replaces Conjecture~D$'$ by one cleaner
+statement, with no $T$-pair to choose. For $x\in X$ let $E_x$ be the $0/1$ matrix indexed by the items with
+$(E_x)_{ii}=[x\notin T_i]$, $(E_x)_{ij}=[x\in A_i\cap B_j]$ when $i\ne j$ and $|A_i\cap B_j|=2$, and $0$ otherwise.
+\emph{Conjecture~N} says that some linear combination of the $E_x$, over a large field of characteristic $2$, is
+non-singular; by Lemma~V this would give the bound in that case. It holds on all $26\,915$ stored saturated families and on
+every family where D$'$ fails. A local version of the test fails exactly where D$'$ fails in the hard families, so a
+proof still needs a global argument. The round-N lemma on the corank of $E_x$ has a hand proof and has not been refereed.
+(It is called Lemma~N1 in those notes, and is a different statement from the earlier Lemma~N1, which the full notes list
+as refuted.)
+
+No counterexample turned up in about $2\times10^5$ adversarially generated families, found with SAT and CP-SAT models
+and greedy and random searches. Every family quoted was re-checked by a deliberately naive checker
+(\texttt{code/check.py}) that tests (H2) literally for all $i\ne j$ and all $k$. Exact maxima were computed where the
+solvers finished, and they always equal $f$. On small ground sets, the largest families that do not fit on $n$ points came
+out $2$ to $4$ below $f$ in every case computed. Determinants were evaluated at random points over $\mathrm{GF}(2^{16})$.
+A non-zero value is an exact certificate for that family, while a zero value is only evidence, so the scripts try several
+points before reporting one. Details are in \S11 of the full notes and in \texttt{notes/CALBET\_DATA.md}.
+
+\section{Where to find the rest}
+
+The full notes, \full{}, have complete proofs of everything in Table~\ref{tab:results}, with the status of each result in
+their Table~1 and \S1.4. Sections~3--5 cover the algebra and the general criteria (including Theorems U$^*$, C1, O$'$, O3,
+H1 and Proposition~4), \S6 the reductions, \S7 the ground sets of size $n+1$ (Theorems $\Qs$, $\Qs{}^{+}$, C, D$'$, D and
+Lemmas V, K1, K1$'$, K3), \S8 excess two or more (the J and L results), \S9 the results proved by hand only, \S10 the
+reduction theorem and everything known about the two open problems, including the refuted strengthenings, \S11 the
+computations, \S12 the methods that failed, and \S13 a list of open problems. The working notes for each round are
+\texttt{notes/CALBET.md} and \texttt{notes/CALBET\_C.md} to \texttt{CALBET\_N.md}, the five referee reports are
+\texttt{notes/CALBET\_REFEREE*.md}, and \texttt{code/README.md} says which code folder goes with which notes.
+
+\section*{Acknowledgements}
+The computations reported here, and the independent re-checking of the proofs and of the computational claims, were
+carried out with the assistance of AI tools.
+
+\end{document}

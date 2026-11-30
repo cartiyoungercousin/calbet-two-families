@@ -1,0 +1,4 @@
+{"s": 3, "t": 4, "N": 8, "items": 280, "status": "OPTIMAL", "obj": 32.0, "bound": 32.0, "full": 35, "secs": 0.4}
+{"s": 2, "t": 5, "N": 8, "items": 168, "status": "OPTIMAL", "obj": 19.0, "bound": 19.0, "full": 21, "secs": 0.0}
+{"s": 3, "t": 5, "N": 9, "items": 504, "status": "OPTIMAL", "obj": 53.0, "bound": 53.0, "full": 56, "secs": 4.1}
+{"s": 2, "t": 4, "N": 8, "items": 420, "status": "OPTIMAL", "obj": 13.0, "bound": 13.0, "full": 15, "secs": 0.4}

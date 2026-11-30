@@ -1,0 +1,1 @@
+{"set": "pmnodisj", "shard": 0, "np1UX": 1, "invalid": 0, "pm": 1, "free": 1, "saturated": 0, "qplus_iff_fail": 0, "qplus_special_fail": 0, "qplus_generic_zero": 0, "mu_found": 0, "sat_no_mu": 0, "C_fail": 0, "C_zero": 0, "literal": 1, "literal_fail": 0, "nonpm": 0, "nonpm_C_hyp": 0, "nonpm_C_fail": 0, "sat_types": {}, "secs": 0.0, "bad": []}

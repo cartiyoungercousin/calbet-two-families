@@ -1,0 +1,14 @@
+{"crosscheck": "I_nonsat_failures.jsonl#0:pm_4_5.jsonl#25", "x": 1, "agree": true}
+{"fam": "I_nonsat_failures.jsonl#0:pm_4_5.jsonl#25", "m": 12, "x": 1, "t": 4, "generic_rank": 3, "dim_span": 4, "nK": 6, "AL_threshold": 10, "FLR_threshold": 11, "Dieudonne_max": 12, "Z": [7], "acyclic": [7], "structurally_singular": true, "comp": [2, 1], "common_left": 1, "common_right": 0, "V_coord": true, "W_coord": true}
+{"crosscheck": "I_nonsat_failures.jsonl#1:pm_4_5.jsonl#285", "x": 0, "agree": true}
+{"fam": "I_nonsat_failures.jsonl#1:pm_4_5.jsonl#285", "m": 11, "x": 0, "t": 3, "generic_rank": 2, "dim_span": 3, "nK": 6, "AL_threshold": 5, "FLR_threshold": 6, "Dieudonne_max": 6, "Z": [], "acyclic": [], "structurally_singular": false, "comp": [2, 1], "common_left": 1, "common_right": 0, "V_coord": true, "W_coord": false}
+{"crosscheck": "I_nonsat_failures.jsonl#2:pm_4_5.jsonl#476", "x": 7, "agree": true}
+{"fam": "I_nonsat_failures.jsonl#2:pm_4_5.jsonl#476", "m": 10, "x": 7, "t": 3, "generic_rank": 2, "dim_span": 4, "nK": 6, "AL_threshold": 5, "FLR_threshold": 6, "Dieudonne_max": 6, "Z": [8], "acyclic": [], "structurally_singular": false, "comp": [3, 2], "common_left": 1, "common_right": 0, "V_coord": true, "W_coord": false}
+{"crosscheck": "I_nonsat_failures.jsonl#3:pm_4_5.jsonl#1590", "x": 1, "agree": true}
+{"fam": "I_nonsat_failures.jsonl#3:pm_4_5.jsonl#1590", "m": 12, "x": 1, "t": 3, "generic_rank": 2, "dim_span": 5, "nK": 6, "AL_threshold": 5, "FLR_threshold": 6, "Dieudonne_max": 6, "Z": [8], "acyclic": [8], "structurally_singular": true, "comp": [3, 2], "common_left": 1, "common_right": 0, "V_coord": true, "W_coord": true}
+{"crosscheck": "I_nonsat_failures.jsonl#4:pm_4_5.jsonl#2443", "x": 2, "agree": true}
+{"fam": "I_nonsat_failures.jsonl#4:pm_4_5.jsonl#2443", "m": 11, "x": 2, "t": 3, "generic_rank": 2, "dim_span": 5, "nK": 6, "AL_threshold": 5, "FLR_threshold": 6, "Dieudonne_max": 6, "Z": [], "acyclic": [], "structurally_singular": false, "comp": [3, 2], "common_left": 1, "common_right": 0, "V_coord": true, "W_coord": false}
+{"crosscheck": "I_nonsat_failures.jsonl#5:adv_pm_only.jsonl#7418", "x": 2, "agree": true}
+{"fam": "I_nonsat_failures.jsonl#5:adv_pm_only.jsonl#7418", "m": 10, "x": 2, "t": 3, "generic_rank": 2, "dim_span": 2, "nK": 6, "AL_threshold": 5, "FLR_threshold": 6, "Dieudonne_max": 6, "Z": [], "acyclic": [], "structurally_singular": false, "comp": [2, 1], "common_left": 1, "common_right": 0, "V_coord": true, "W_coord": false}
+{"fam": "I_nonsat_failures.jsonl#6:adv_pm_only.jsonl#11240", "m": 11, "x": 7, "t": 5, "generic_rank": 4, "dim_span": 5, "nK": 6, "AL_threshold": 17, "FLR_threshold": 18, "Dieudonne_max": 20, "Z": [], "acyclic": [], "structurally_singular": false, "comp": [3, 2], "common_left": 1, "common_right": 0, "V_coord": false, "W_coord": false}
+done

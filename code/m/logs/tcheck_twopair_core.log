@@ -1,0 +1,11 @@
+{"crosscheck": "twopair_core_6_7.jsonl#0:twopair_core_m20", "x": 0, "agree": true}
+{"fam": "twopair_core_6_7.jsonl#0:twopair_core_m20", "m": 20, "x": 0, "t": 1, "generic_rank": 0, "dim_span": 0, "nK": 10, "AL_threshold": 1, "FLR_threshold": 2, "Dieudonne_max": 0, "Z": [0], "acyclic": [0], "structurally_singular": true, "comp": [1, 0], "common_left": 1, "common_right": 1, "V_coord": true, "W_coord": true}
+{"crosscheck": "twopair_core_6_7.jsonl#0:twopair_core_m20", "x": 1, "agree": true}
+{"fam": "twopair_core_6_7.jsonl#0:twopair_core_m20", "m": 20, "x": 1, "t": 1, "generic_rank": 0, "dim_span": 0, "nK": 10, "AL_threshold": 1, "FLR_threshold": 2, "Dieudonne_max": 0, "Z": [0], "acyclic": [0], "structurally_singular": true, "comp": [1, 0], "common_left": 1, "common_right": 1, "V_coord": true, "W_coord": true}
+{"crosscheck": "twopair_core_6_7.jsonl#0:twopair_core_m20", "x": 2, "agree": true}
+{"fam": "twopair_core_6_7.jsonl#0:twopair_core_m20", "m": 20, "x": 2, "t": 1, "generic_rank": 0, "dim_span": 0, "nK": 10, "AL_threshold": 1, "FLR_threshold": 2, "Dieudonne_max": 0, "Z": [1], "acyclic": [1], "structurally_singular": true, "comp": [1, 0], "common_left": 1, "common_right": 1, "V_coord": true, "W_coord": true}
+{"crosscheck": "twopair_core_6_7.jsonl#0:twopair_core_m20", "x": 3, "agree": true}
+{"fam": "twopair_core_6_7.jsonl#0:twopair_core_m20", "m": 20, "x": 3, "t": 1, "generic_rank": 0, "dim_span": 0, "nK": 10, "AL_threshold": 1, "FLR_threshold": 2, "Dieudonne_max": 0, "Z": [1], "acyclic": [1], "structurally_singular": true, "comp": [1, 0], "common_left": 1, "common_right": 1, "V_coord": true, "W_coord": true}
+{"double": "twopair_core_6_7.jsonl#0:twopair_core_m20", "P": [0, 1], "t": 1, "A_x": [0], "A_xp": [0], "Z_x": [0], "Z_xp": [0], "T_holds": true, "K4": [{"p": 0, "Fprime_m": 20, "fails_x": true, "fails_xp": true, "fails_x_tlib": true, "fails_xp_tlib": true}]}
+{"double": "twopair_core_6_7.jsonl#0:twopair_core_m20", "P": [2, 3], "t": 1, "A_x": [1], "A_xp": [1], "Z_x": [1], "Z_xp": [1], "T_holds": true, "K4": [{"p": 1, "Fprime_m": 20, "fails_x": true, "fails_xp": true, "fails_x_tlib": true, "fails_xp_tlib": true}]}
+done
